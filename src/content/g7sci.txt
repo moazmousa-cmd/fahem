@@ -1,0 +1,358 @@
+# g7-sci | 7 | Science | علوم | en
+## Unit 1: Matter | Atomic structure | تركيب الذرة
+? If an atom were as big as a football stadium, its nucleus would be like a grain of sand in the middle. So what is the rest?
+> The **nucleus** has protons (+) and neutrons (neutral). **Electrons** (−) move around it in energy levels.
+> **Atomic number Z** = protons = electrons (in a neutral atom). **Mass number A** = protons + neutrons.
+> A level holds `2n²` electrons: `K=2` , `L=8` , `M=18`. The outermost level never holds more than **8**.
+w1 ;; The first scientific theory about the atom. ;; Dalton's theory ~ Dalton theory ;; John Dalton made the first **scientific** theory about the atom.
+w1 ;; Everything that has a mass and occupies a space. ;; Matter ;; Matter is anything that has mass and takes up space. Light, for example, is not matter.
+w1 ;; Positively charged particles located inside the nucleus. ;; Protons ;; **P**roton and **p**ositive both start with P.
+w1 ;; The space that contains protons and neutrons. ;; Nucleus ;; The nucleus is the center of the atom and holds almost all its mass.
+w2 ;; Particles that include protons, neutrons and electrons. ;; Subatomic particles ;; "Sub" means under, so these particles are smaller than the atom.
+w1 ;; Paths in which electrons revolve around the nucleus. ;; Energy levels ;; They are named from K to Q.
+w1 ;; The number of protons found inside the nucleus of the atom. ;; Atomic number ;; The atomic number is the identity card of an element.
+w1 ;; The sum of the numbers of protons and neutrons. ;; Mass number ;; Mass number = protons + neutrons.
+w2 ;; Different forms of an element having the same atomic number and different atomic masses. ;; Isotopes ;; They have the same number of protons and different numbers of neutrons.
+m1 ;; The atom consists of a positively charged ... ;; electrons ~ neutrons ~ *nucleus ~ levels ;; The nucleus is positive because it has positive protons and neutral neutrons.
+m2 ;; An element contains 20 nucleons and has 9 negative charges. The number of neutral particles is ... ;; 12 ~ 10 ~ *11 ~ 9 ;; 9 electrons means 9 protons, so the neutrons are `20 − 9 = 11`.
+m3 ;; Three energy levels revolve around an atom and the outermost level contains 2 electrons. Its atomic number is ... ;; *12 ~ 14 ~ 2 ~ 8 ;; `K=2`, `L=8`, `M=2`. The total is 12.
+m3 ;; The outermost level (L) of an element has the same number of electrons as level (K). Its atomic number is ... ;; *4 ~ 6 ~ 8 ~ 12 ;; `K=2` and `L=2`, so the total is 4.
+m2 ;; Deuterium is an isotope of ... ;; oxygen ~ nitrogen ~ *hydrogen ~ carbon ;; Hydrogen has three isotopes: protium, deuterium and tritium.
+m1 ;; The number of protons represents the ... ;; *atomic number ~ mass number ~ number of levels ~ number of elements ;; The number of protons is the atomic number.
+m1 ;; The mass of subatomic particles is measured in atomic mass units. Its symbol is ... ;; *u ~ Y ~ W ~ H ;; It comes from atomic mass **u**nit.
+m2 ;; ... made the first model of the atom on an experimental basis. ;; Bohr ~ Mendeleev ~ Moseley ~ *Rutherford ;; Rutherford did the famous gold foil experiment. Look it up, it is amazing!
+m2 ;; Inside the nucleus, mostly the number of ... is more than or equal to the number of protons. ;; levels ~ electrons ~ *neutrons ~ atoms ;; Neutrons help to keep the nucleus stable.
+m1 ;; Negatively charged particles that revolve around the nucleus are ... ;; protons ~ *electrons ~ neutrons ~ nucleons ;; Electrons are negative and move around the nucleus.
+m2 ;; The outermost level (M) of an element contains one electron. Its atomic number is ... ;; 3 ~ 9 ~ *11 ~ 19 ;; `2 + 8 + 1 = 11`, which is sodium (Na).
+f1 ;; A nucleus contains 27 nucleons and 14 neutrons. The number of electrons is ... ;; 13 ;; Protons: `27 − 14 = 13`, and electrons are equal to protons.
+f1 ;; The outermost energy level of any atom doesn't contain more than ... electrons. ;; 8 ~ eight ;; The exception is K, which holds only 2.
+f2 ;; An element has two energy levels, the outermost has 4 electrons, and its nucleus has 6 neutrons. Its mass number is ... ;; 12 ;; Protons: `2 + 4 = 6`. Mass number: `6 + 6 = 12`. This is carbon!
+t1 ;; Electrons are found inside the nucleus. ;; F ;; Electrons are **around** the nucleus. Protons and neutrons are inside it.
+t2 ;; Four main energy levels revolve around the nucleus. ;; F ;; There are **7** main energy levels, from K to Q.
+t2 ;; The charge of the proton is larger than the charge of the electron. ;; F ;; The two charges are equal in amount and opposite in sign.
+t3 ;; The atomic mass is larger than the atomic number for all elements. ;; F ;; Ordinary hydrogen is the exception. It has one proton and no neutrons, so both numbers are 1.
+t1 ;; The third energy level is saturated with 18 electrons. ;; T ;; `2 × 3² = 18`.
+t2 ;; Energy level K is the highest level in energy. ;; F ;; K is the nearest level to the nucleus and has the **lowest** energy.
+t2 ;; The electrons of an element with 14 protons and 15 neutrons are distributed in three levels. ;; T ;; 14 electrons are arranged as `2 , 8 , 4`, which is three levels.
+s1 ;; Give a reason: The atom is electrically neutral. ;; Because the number of positive protons inside the nucleus equals the number of negative electrons around it. ;; The key word is **equals**.
+s2 ;; Give a reason: The mass of the atom is concentrated in its nucleus. ;; Because the mass of the electrons is negligible compared to the mass of protons and neutrons. ;; The key word is **negligible**, which means very, very small.
+s2 ;; Give a reason: Energy level (L) is saturated with 8 electrons. ;; By applying the relation 2n²: 2 × 2² = 8. ;; L is level number 2, so n = 2.
+s2 ;; Give a reason: Atoms of the same element may have different atomic masses. ;; Due to the difference in the number of neutrons. ;; These atoms are called isotopes.
+## Unit 1: Matter | Symbols and fertilizers | رموز العناصر والأسمدة
+? Why is the symbol of gold Au and not Go? Because it comes from the Latin word Aurum.
+> Many symbols come from **Latin**: Na sodium, K potassium, Ag silver, Au gold, Pb lead, Hg mercury.
+> **NPK** fertilizer: `N` for green leaves, `P` for strong roots, `K` for healthy growth.
+w1 ;; An element necessary for the greening of plant leaves. ;; Nitrogen ;; N helps the leaves become green.
+w1 ;; An element necessary for strengthening roots. ;; Phosphorus ;; P makes the roots strong.
+w1 ;; An element necessary for healthy plant growth. ;; Potassium ;; K keeps the plant healthy and growing.
+w2 ;; Fertilizers that contain nitrogen, phosphorus and potassium. ;; NPK fertilizers ~ NPK ;; The name is made of the symbols of the three elements.
+m1 ;; The chemical symbol of lead is ... ;; Bp ~ *Pb ~ Rn ~ Ra ;; It comes from the Latin word Plumbum.
+m2 ;; The Sphinx statue consists of rocks made up of ... ;; *limestone ~ sandstone ~ granite ~ basalt ;; The Sphinx was carved from limestone.
+m1 ;; In NPK fertilizer, the element that helps make the leaves green is ... ;; K ~ *N ~ P ~ F ;; N is nitrogen.
+m1 ;; The chemical symbol of potassium is ... ;; B ~ Be ~ *K ~ Al ;; It comes from the Latin word Kalium.
+f1 ;; Write the symbol of zinc. ;; Zn ;; The first letter is a capital and the second is small.
+f1 ;; Write the symbol of silicon. ;; Si ;; Take the first two letters of silicon.
+f1 ;; Write the symbol of gold. ;; Au ;; It comes from the Latin word Aurum.
+f1 ;; Write the symbol of silver. ;; Ag ;; It comes from the Latin word Argentum.
+f1 ;; Write the symbol of copper. ;; Cu ;; It comes from the Latin word Cuprum.
+f1 ;; Write the symbol of phosphorus. ;; P ;; It is one capital letter.
+f2 ;; Write the symbol of mercury. ;; Hg ;; It comes from Hydrargyrum, which means liquid silver.
+f2 ;; Write the symbol of chromium. ;; Cr ;; Don't mix it up with Cu, which is copper.
+f1 ;; Write the symbol of sodium. ;; Na ;; It comes from the Latin word Natrium.
+t1 ;; The chemical symbol of sodium is S. ;; F ;; S is sulfur. Sodium is Na.
+## Unit 1: Matter | Periodic table | الجدول الدوري
+? If you had 118 toys, how would you arrange them so that similar ones are together? Scientists did this with the elements.
+> **Periods** are horizontal rows (**7**). **Groups** are vertical columns (**18**).
+> Period number = number of energy levels. Group A number = electrons in the outermost level.
+> **1A** alkali metals, **2A** alkaline earth metals, **7A** halogens, **0 / 8A** inert gases.
+w2 ;; A table in which elements are arranged ascendingly by their atomic numbers. ;; Moseley's periodic table ~ Moseley's table ;; Moseley used the atomic number. Before him, Mendeleev used the atomic mass.
+w3 ;; A table in which elements are arranged by atomic numbers and the method of filling energy sublevels with electrons. ;; Modern periodic table ;; The new idea is the filling of the **sublevels**.
+w1 ;; The horizontal rows in the modern periodic table. ;; Periods ;; Horizontal means period.
+w1 ;; The vertical columns in the modern periodic table. ;; Groups ;; Vertical means group.
+w1 ;; Metals of group 1A. ;; Alkali metals ;; Examples are sodium and potassium.
+w1 ;; Metals of group 2A. ;; Alkaline earth metals ;; Examples are magnesium and calcium.
+w2 ;; The number of electrons lost, gained or shared by an atom, or the unpaired electrons in its Lewis structure. ;; Valency ;; Valency tells us how many bonds the atom can make.
+w1 ;; The electrons found in the outermost energy level of an element. ;; Valence electrons ;; They decide how the element reacts.
+w2 ;; Elements which contain 5, 6 or 7 electrons in their outermost energy level. ;; Nonmetals ~ Non-metals ;; Nonmetals tend to gain electrons to complete 8.
+f1 ;; The modern periodic table consists of ... periods. ;; 7 ~ seven ;; There are 7 horizontal rows.
+f1 ;; The modern periodic table consists of ... groups. ;; 18 ;; There are 18 vertical columns.
+f1 ;; The number of blocks in the modern periodic table is ... ;; 4 ~ four ;; They are s, p, d and f.
+m2 ;; Halogens and inert gases are in the ... block. ;; s ~ *p ~ d ~ f ;; The p block is on the right side of the table (groups 13 to 18). ;; !نموذج الإجابة كاتب d، والصح p. والنموذج نفسه كاتب في السؤال اللي قبله إن الغازات الخاملة في p.
+m2 ;; The transition elements start to appear from period ... ;; 2 ~ 3 ~ *4 ~ 5 ;; They start from period 4 and have 10 columns.
+m1 ;; Mendeleev classified the elements according to their ... ;; *atomic masses ~ atomic numbers ~ colors ~ densities ;; Mendeleev used mass. Moseley used atomic number.
+m3 ;; Going down the group, the chemical activity of alkali metals ... and that of halogens ... ;; *increases , decreases ~ decreases , increases ~ increases , increases ~ decreases , decreases ;; A bigger metal atom loses its electron more easily. A bigger halogen atom gains one less easily.
+m1 ;; Silicon and germanium are ... ;; metals ~ nonmetals ~ *metalloids ~ inert gases ;; Metalloids have some properties of metals and some of nonmetals.
+m2 ;; Compared with chlorine, the melting point of bromine is ... ;; *higher ~ lower ~ equal ;; In the halogens, the melting point increases going down the group.
+f2 ;; An element has the electron configuration 2 , 8 , 6. Its atomic number is ... ;; 16 ;; `2 + 8 + 6 = 16`, which is sulfur.
+m2 ;; An element has the configuration 2 , 8 , 6. It is located in ... ;; *period 3 , group 6A ~ period 6 , group 3A ~ period 3 , group 2A ~ period 2 , group 6A ;; 3 levels means period 3. 6 outer electrons means group 6A.
+f2 ;; An element has the configuration 2 , 8 , 6. Its valency is ... ;; 2 ;; It needs 2 more electrons to complete 8.
+m2 ;; An element in the third period has 5 electrons in its outermost level. Its type is ... ;; metal ~ *nonmetal ~ inert gas ~ alkali metal ;; It has 5 outer electrons (more than 4), so it is a nonmetal. It is phosphorus (15). ;; !نموذج الإجابة كاتب Metal، والصح Non-metal. راجع المصطلح: 5 أو 6 أو 7 = لافلز.
+t1 ;; The outermost energy level of 12Mg contains 2 electrons. ;; T ;; Its electrons are `2 , 8 , 2`.
+s1 ;; Give a reason: The valency of inert gases is zero. ;; Because their outermost energy level is completely filled with electrons. ;; Inert gases do not need to lose, gain or share electrons.
+s1 ;; Give a reason: 9F is a halogen. ;; Because its outermost energy level contains 7 electrons. ;; Its electrons are `2 , 7`, so it is in group 7A.
+s1 ;; Give a reason: 20Ca is an alkaline earth metal. ;; Because its outermost energy level contains 2 electrons. ;; Its electrons are `2 , 8 , 8 , 2`, so it is in group 2A.
+## Unit 1: Matter | Elements, compounds and mixtures | العناصر والمركبات والمخاليط
+? Is tea with sugar a mixture or a compound? Think: can you get the sugar back?
+> An **element** is the simplest pure form. A **compound** is joined **chemically** in a fixed ratio (H₂O). A **mixture** is not joined chemically.
+> Mixtures are separated **physically**. Compounds are separated **chemically**, as in the electrolysis of water.
+> You can't see the parts of a **homogeneous** mixture (salt solution). You can see the parts of a **heterogeneous** one (sand and water).
+w1 ;; The temperature at which matter starts to change from solid to liquid. ;; Melting point ;; Melting changes a solid into a liquid.
+w1 ;; The temperature at which matter starts to change from liquid to gas. ;; Boiling point ;; Boiling changes a liquid into a gas.
+w1 ;; The simplest pure form of matter that cannot be separated by physical or chemical methods. ;; Element ;; An element cannot be broken into anything simpler by these methods.
+w1 ;; A material composed of two or more substances that are not chemically combined. ;; Mixture ;; In a mixture, each substance keeps its own properties.
+w2 ;; Mixtures whose components can be distinguished with the naked eye. ;; Heterogeneous mixtures ~ Heterogeneous mixture ;; If your eyes can tell the parts apart, it is heterogeneous. A solution is homogeneous. ;; !نموذج الإجابة كاتب Solution، والمحلول متجانس وعكس التعريف ده.
+w2 ;; A semi-metal used in the manufacture of electronic chips. ;; Silicon ;; Silicon Valley got its name from it!
+w2 ;; The simplest organic molecule, in which a carbon atom is bonded to four hydrogen atoms. ;; Methane ;; The formula of methane is CH₄.
+m1 ;; ... is a homogeneous mixture. ;; Iron filings and sawdust ~ *Salt solution ~ Oil with water ~ Sand and water ;; You can't see the dissolved salt.
+m1 ;; Which molecule consists of the same type of atoms? ;; HCl ~ H₂O ~ *O₂ ~ NH₃ ;; O₂ has two oxygen atoms, so it is a molecule of an element.
+m2 ;; ... can be decomposed by electrolysis using Hoffman's voltameter. ;; *Water ~ Mercuric oxide ~ Carbon ~ Nitric acid ;; Water breaks down into hydrogen and oxygen.
+m2 ;; We can distinguish between ... through thermal conductivity. ;; iron and copper ~ rubber and plastic ~ *copper and rubber ~ silver and iron ;; Copper conducts heat and rubber does not. In the other pairs, both materials are similar.
+m1 ;; Salt solution can be separated through ... ;; filtration ~ magnetic attraction ~ *evaporation and condensation ~ precipitation ;; The water evaporates and then condenses, and the salt is left behind.
+m2 ;; A polyatomic element molecule is ... ;; carbon ~ oxygen ~ *ozone ~ iron ;; Ozone is O₃, so it has three atoms.
+m2 ;; Which can be separated by chemical means? ;; *red mercuric oxide ~ table salt solution ~ iron filings and sand ~ oil and water ;; It is a compound. The others are mixtures.
+m1 ;; A compound of one hydrogen, one nitrogen and three oxygen atoms is ... ;; HO₃N ~ *HNO₃ ~ O₃HN ~ NHO₃ ;; This is nitric acid.
+m2 ;; Toothpaste turns litmus paper ... ;; *blue ~ red ~ violet ~ green ;; Toothpaste is basic, and bases turn litmus blue.
+m1 ;; Balloons can be filled with ... gas. ;; oxygen ~ nitrogen ~ chlorine ~ *helium ;; It is lighter than air and does not burn.
+m2 ;; ... is a compound. ;; Ozone ~ Iron ~ Mercury ~ *Indigo dye ;; Indigo dye is a compound. The others are elements.
+m2 ;; The number of atoms in one molecule of H₂SO₄ is ... ;; 5 ~ 8 ~ *7 ~ 6 ;; `2 + 1 + 4 = 7`.
+m2 ;; Which molecule does NOT consist of thousands of atoms? ;; hemoglobin ~ plastic polymer ~ *methane ;; Methane has only 5 atoms.
+f1 ;; Iron and cork can be distinguished by the difference in ... ;; density ;; Iron is denser, so it sinks. Cork floats.
+t1 ;; Methane is an inorganic compound. ;; F ;; Methane is organic. It has carbon and hydrogen.
+t2 ;; Density and melting point are chemical properties of matter. ;; F ;; They are **physical** properties. You can measure them without changing the substance.
+t2 ;; NaHCO₃ is an organic compound. ;; F ;; Sodium bicarbonate is inorganic, although it contains carbon. This is an important exception.
+t1 ;; Nitrogen is used in filling car tires. ;; T ;; Nitrogen is less affected by heat and does not react with rubber.
+s1 ;; Give a reason: Seawater is a homogeneous mixture. ;; Because we can't distinguish its components with the naked eye. ;; Sand and water are the opposite: you can see the sand.
+s1 ;; Give a reason: Wood floats on water while iron sinks. ;; Because the density of wood is less than that of water, while the density of iron is greater than that of water. ;; Compare both of them **with water**.
+s2 ;; Give a reason: Iron filings can be easily separated from flour. ;; Because it is a mixture, and iron is attracted to a magnet while flour is not. ;; This is physical separation.
+s1 ;; Give a reason: Helium is used to fill balloons. ;; Because its density is less than that of air and it is not flammable. ;; Hydrogen is even lighter, but it burns!
+## Unit 1: Matter | Chemical bonding | الروابط الكيميائية
+? Sodium explodes in water and chlorine is a poisonous gas. How do they join to make the salt on your table?
+> Every atom wants a full outer level (**8 electrons**), like the nearest inert gas.
+> **Ionic**: a metal **loses** electrons (+) and a nonmetal **gains** them (−), so they attract.
+> **Covalent**: two nonmetals **share** electrons. Single (1), double (2) or triple (3) from each atom.
+w1 ;; A metal atom that has lost one electron or more. ;; Positive ion ;; It lost negative electrons, so it became positive.
+w1 ;; A nonmetal atom that has gained one electron or more. ;; Negative ion ;; It gained negative electrons, so it became negative.
+w1 ;; A bond that results from electrical attraction between a positive ion and a negative ion. ;; Ionic bond ;; Ion + ion = ionic bond.
+w1 ;; A bond that forms between two nonmetal atoms by sharing electrons. ;; Covalent bond ;; "Co" means together. The atoms share.
+w2 ;; A bond in which each atom shares two electrons. ;; Double covalent bond ;; An example is oxygen, O₂.
+w2 ;; A bond in which each atom shares three electrons. ;; Triple covalent bond ;; An example is nitrogen, N₂.
+w2 ;; A bond in which each atom shares one electron. ;; Single covalent bond ;; An example is hydrogen, H₂.
+m1 ;; An atom of ... changes into a positive ion when it loses an electron. ;; *a metal ~ a nonmetal ~ an inert gas ~ a halogen ;; Metals have 1, 2 or 3 outer electrons, so it is easier to lose them.
+m1 ;; An atom of ... changes into a negative ion when it gains an electron. ;; alkaline earth metals ~ alkali metals ~ inert gases ~ *halogens ;; Halogens have 7 outer electrons and need only one more.
+m2 ;; The number of electrons in the potassium ion (19K) is ... ;; 8 ~ *18 ~ 19 ~ 20 ;; `K⁺` lost one electron: `19 − 1 = 18`.
+m2 ;; The outermost level of the oxygen ion (8O) contains ... electrons. ;; *8 ~ 6 ~ 9 ~ 10 ;; Oxygen is `2 , 6`. It gains 2 and becomes `2 , 8`.
+m2 ;; The number of energy levels in the sulfur ion (16S) is ... the number in its atom. ;; greater than ~ less than ~ *equal to ~ twice ;; It gained electrons in the same outer level, so no level was added.
+m1 ;; The bond between an alkali element and a halogen is ... ;; single covalent ~ double covalent ~ triple covalent ~ *ionic ;; Metal + nonmetal = ionic bond.
+m2 ;; An alkali metal (X) combines with a halogen (Y). The formula is ... ;; YX₂ ~ YX ~ X₂Y ~ *XY ;; One atom loses 1 electron and the other gains 1. Write the metal first.
+m3 ;; The element of atomic number 17 forms a covalent bond with the element of atomic number ... ;; *1 ~ 11 ~ 12 ~ 13 ;; 17 is chlorine, a nonmetal, so it needs another nonmetal: hydrogen (1). The others are metals.
+m2 ;; An atom (A) of group 5A bonds with three hydrogen atoms to form ... ;; AH ~ HA ~ HA₃ ~ *AH₃ ;; It is like ammonia, NH₃.
+m2 ;; The bonds in the molecule AH₃ (A is from group 5A) are ... ;; *single covalent ~ double covalent ~ triple covalent ~ ionic ;; Each hydrogen atom shares one electron.
+m1 ;; The number of single covalent bonds in a methane molecule is ... ;; one ~ two ~ three ~ *four ;; In CH₄, carbon bonds with 4 hydrogen atoms.
+m3 ;; The ion whose nucleus contains 27 nucleons, including 14 neutrons, is ... ;; Si⁴⁺ ~ *Al³⁺ ~ Mg²⁺ ~ Na⁺ ;; Protons: `27 − 14 = 13`, which is aluminum.
+m2 ;; The number of energy levels in a hydrogen ion (H⁺) is ... its atom. ;; greater than ~ *less than ~ equal to ~ twice ;; It lost its only electron, so it has no occupied levels.
+m2 ;; The number of energy levels in the sodium atom is ... than that in its ion. ;; *more ~ less ~ equal ;; `Na = 2,8,1` and `Na⁺ = 2,8`. The atom has 3 levels and the ion has 2. ;; !نموذج الإجابة كاتب less، والصح أكتر.
+f2 ;; The aluminum ion (13Al) contains ... electrons. ;; 10 ;; It loses 3 electrons: `13 − 3 = 10`.
+m1 ;; The closest inert gas to sodium (11) is ... ;; helium ~ *neon ~ argon ~ krypton ;; Neon is 10, which is nearer to 11 than argon (18).
+m1 ;; The closest inert gas to chlorine (17) is ... ;; helium ~ neon ~ *argon ~ krypton ;; Argon is 18.
+m2 ;; Ionic compounds have ... melting points and covalent compounds have ... ones. ;; *high , low ~ low , high ~ high , high ~ low , low ;; The attraction between ions is very strong, so it needs a lot of heat.
+t1 ;; An ionic bond occurs between a nonmetal and a nonmetal. ;; F ;; That is a covalent bond. An ionic bond needs a metal and a nonmetal.
+t1 ;; A covalent bond occurs between two nonmetals. ;; T ;; They share electrons.
+t2 ;; The outermost energy level of the nitrogen ion (7N) contains 5 electrons. ;; F ;; The atom is `2 , 5`, but the **ion** gained 3 electrons and became `2 , 8`. ;; !نموذج الإجابة حاطط ✓، بس 5 دي في الذرة مش في الأيون.
+t1 ;; The closest inert gas to sodium (11Na) is helium. ;; F ;; It is neon (10).
+s2 ;; Give a reason: When a metal loses an electron, it turns into a positive ion. ;; Because the number of positive protons becomes more than the number of negative electrons. ;; Compare the protons with the electrons.
+s1 ;; Give a reason: The bond in sodium chloride is ionic. ;; Because it is formed by the electrical attraction between a positive ion and a negative ion. ;; The ions are Na⁺ and Cl⁻.
+s2 ;; Give a reason: The bond in the oxygen molecule is double covalent. ;; Because it is formed between two nonmetal atoms, each sharing two electrons. ;; Each oxygen atom needs 2 more electrons.
+## Unit 2: Forces and energy | Static electricity | الكهرباء الساكنة
+? Rub a balloon on your hair and bring it near small pieces of paper. What pulls what?
+> Rubbing moves only **electrons**. Protons never move.
+> A body that **loses** electrons becomes **positive** (glass with silk). A body that **gains** electrons becomes **negative** (ebonite).
+> Different charges attract. Similar charges repel.
+w1 ;; The charges accumulated on the surfaces of objects when they lose or gain electrons. ;; Static electricity ;; It is called static because the charges stay in place and do not flow.
+w1 ;; Charging two uncharged objects as a result of friction between them. ;; Charging by rubbing ~ Charging by friction ;; Friction moves electrons from one object to the other.
+w2 ;; The arrangement of materials according to their ease of losing electrons when rubbed. ;; Electrostatic series ;; Materials at the top lose electrons more easily.
+w1 ;; A system used to protect buildings from lightning strikes. ;; Lightning rod ;; It carries the charge safely to the ground.
+w2 ;; The region around an electric charge in which its influence appears without contact. ;; Electric field ;; It is the space where another charge feels a force.
+w3 ;; Imaginary lines showing the path of a small free positive charge placed in the electric field. ;; Electric field lines ~ Electric force lines ;; They leave the positive charge and enter the negative one.
+w2 ;; The instrument used to measure electric charges. ;; Coulombmeter ~ Coulomb meter ;; It measures the **amount** of charge.
+w1 ;; The measuring unit of electric charge. ;; Coulomb ;; Its symbol is C.
+w2 ;; Charging an uncharged object by touching a charged one. ;; Charging by contact ~ Charging by touching ~ Charging by conduction ;; The charge moves from one body to the other by contact.
+w2 ;; An instrument that determines whether an object is electrically charged or not. ;; Electroscope ;; It only tells you if there is a charge or not.
+m1 ;; A positive charge forms on a rod made of ... when rubbed with silk. ;; *glass ~ ebonite ~ copper ~ wood ;; Glass easily loses electrons to silk.
+m2 ;; When we rub an ebonite rod with silk, ... are transferred from silk to ebonite. ;; protons ~ *electrons ~ neutrons ~ atoms ;; Only electrons move from one body to another.
+m3 ;; A rod made of ... is charged by rubbing only if the held part is insulated. ;; *iron ~ glass ~ ebonite ~ plastic ;; Iron is a conductor, so the charge escapes through your hand if it is not insulated.
+m1 ;; To protect buildings from lightning strikes, a ... is used. ;; coulombmeter ~ electroscope ~ *lightning rod ~ voltmeter ;; A lightning rod carries the charge to the ground.
+m1 ;; The device that indicates the electrical state of a body is the ... ;; Hoffman voltameter ~ *electroscope ~ lightning rod ~ voltmeter ;; The electroscope shows if a body is charged.
+m1 ;; Weak electric charge is measured by a ... ;; *coulombmeter ~ lightning rod ~ electroscope ~ voltmeter ;; Coulomb (the unit) + meter (a measuring tool).
+m1 ;; On rubbing an ebonite rod with wool, the rod becomes ... and the wool becomes ... ;; *negative , positive ~ positive , negative ~ negative , negative ~ positive , positive ;; Ebonite gained electrons and wool lost them.
+m1 ;; Different charges ... and similar charges ... ;; *attract , repel ~ repel , attract ~ attract , attract ~ repel , repel ;; Opposites attract and similar charges repel.
+m2 ;; In electrostatic painting, the object is charged ... and the paint is charged ... ;; *negative , positive ~ positive , negative ~ negative , negative ~ positive , positive ;; Opposite charges attract, so the paint sticks well to the object.
+m2 ;; Electric field lines start from the ... charge and end at the ... charge. ;; *positive , negative ~ negative , positive ~ positive , positive ;; The lines go from positive to negative.
+t1 ;; Wood doesn't conduct electricity. ;; T ;; Dry wood is an insulator.
+s1 ;; Give a reason: A glass rod becomes positively charged when rubbed with silk. ;; Because glass loses electrons easily to silk, according to the electrostatic series. ;; Losing electrons makes a body positive.
+## Unit 2: Forces and energy | Magnetism | المغناطيسية
+? Why does a compass always point north? Because the Earth itself is a giant magnet!
+> **Magnetic materials**: iron, nickel and cobalt. **Non-magnetic**: aluminum, copper, gold and silver.
+> A magnet is strongest at its **two poles** and weakest in the middle. The field lines crowd at the poles.
+w1 ;; A device used for determining the four main geographic directions. ;; Compass ;; Its needle points north and south.
+w1 ;; The part of the magnet at which the magnetic force is the highest. ;; Magnetic pole ~ Pole ;; Every magnet has two poles, north and south.
+w1 ;; Substances that are attracted to magnets. ;; Magnetic substances ~ Magnetic materials ;; Examples are iron, nickel and cobalt.
+w1 ;; Substances that are not attracted to magnets. ;; Nonmagnetic substances ~ Non-magnetic substances ~ Nonmagnetic materials ~ Non-magnetic materials ;; Examples are wood and aluminum.
+m1 ;; All of the following are forms of artificial magnets except ... ;; magnetic needle ~ bar magnet ~ horseshoe magnet ~ *aluminum piece ;; Aluminum is not magnetic at all.
+m1 ;; ... is a magnetic material. ;; Gold ~ Silver ~ Copper ~ *Cobalt ;; Cobalt is magnetic, like iron and nickel.
+m1 ;; ... is a non-magnetic material. ;; Iron ~ Nickel ~ *Aluminum ~ Cobalt ;; Not all metals are attracted to a magnet.
+m1 ;; ... is an ancient tool used to determine directions. ;; *Compass ~ Hourglass ~ Sundial ~ Balance ;; The others measure time or weight.
+m2 ;; The magnetic field lines crowd together at ... ;; the north pole only ~ *the north and south poles ~ the middle ~ the south pole only ;; The force is strongest where the lines are crowded: at the poles.
+t1 ;; Magnetism is a visible force which affects some metallic objects. ;; F ;; It is an **invisible** force. We only see its effect.
+t1 ;; By increasing the magnetic force, the ability to attract magnetic substances increases. ;; T ;; A stronger force means stronger attraction.
+s1 ;; Give a reason: Iron is a magnetic material. ;; Because it is attracted to the magnet. ;; Nickel and cobalt are magnetic too.
+## Unit 2: Forces and energy | Gravity | الجاذبية
+? On the Moon, your weight becomes one sixth. Did you lose weight?
+> **Mass** (kg) is the same everywhere. **Weight** (N) changes: `weight = mass × g`.
+> Your weight on the Moon = **one sixth** of your weight on Earth.
+> Gravity **increases** with greater masses and **decreases** with greater distance. It only **attracts**.
+w1 ;; The force that causes all objects to fall toward the Earth's center. ;; Earth's gravitational force ~ Earth's gravity ;; It pulls everything down to the Earth's center.
+w2 ;; The space in which the gravitational force affects objects. ;; Gravitational field ;; Any object inside this space is attracted.
+w2 ;; Lines that represent the Earth's gravitational force. ;; Gravitational field lines ;; They all point to the center of the Earth.
+w1 ;; The mutual force of attraction between two objects, equal in magnitude and opposite in direction. ;; Gravitational force ;; Any two objects with mass attract each other.
+w1 ;; Regions in space formed when a huge star collapses at the end of its life. ;; Black holes ;; Their gravity is so strong that even light can't escape.
+w2 ;; The rotation of an object in space around a central body in a curved path due to gravitational attraction. ;; Orbital motion ;; The Moon moves around the Earth in this way.
+m1 ;; The ratio of an object's mass on the Moon to its mass on the Earth is ... ;; 1 : 6 ~ 6 : 1 ~ *1 : 1 ~ 6 : 5 ;; Be careful: **mass** does not change. The ratio 1 : 6 is for weight.
+m1 ;; When an object moves from one place to another, all the following change except its ... ;; weight ~ *mass ~ gravitational force on it ~ field intensity acting on it ;; Mass is the amount of matter, and it does not change.
+m2 ;; An object of mass 26 kg weighs 200 N on a planet. The gravitational field intensity is ... ;; 5200 N/kg ~ 250 N/kg ~ *7.7 N/kg ~ 0.13 N/kg ;; `g = 200 ÷ 26 ≈ 7.7 N/kg`.
+m1 ;; Earth's gravitational pull on an object is measured in ... ;; coulomb ~ kilogram ~ *newton ~ newton/kilogram ;; It is a force, so its unit is the newton. N/kg is the unit of field intensity.
+f1 ;; An object has a mass of 30 kg. Its weight on Earth (g = 10 N/kg) is ... N. ;; 300 ~ 300 N ;; `30 × 10 = 300 N`.
+f2 ;; An object has a mass of 30 kg. Its weight on the Moon is ... N (Earth g = 10 N/kg). ;; 50 ~ 50 N ;; `300 ÷ 6 = 50 N`.
+m2 ;; Planets Y and Z have equal masses, but Y is nearer to the Sun. Which has the stronger gravitational force with the Sun? ;; *Y ~ Z ~ they are equal ;; A smaller distance means a stronger attraction.
+m2 ;; ... forces may be attractive or repulsive, while ... forces are only attractive. ;; *Electric , gravitational ~ Gravitational , electric ~ Magnetic , electric ~ Electric , magnetic ;; Gravity is the only one of them that never repels. ;; !نموذج الإجابة كاتب إن المغناطيسية تجاذب بس، وده غلط لأن القطبين المتشابهين بيتنافروا.
+t2 ;; The phenomenon of tides occurs once every 24 hours. ;; F ;; High tides happen about **twice** a day.
+t2 ;; Gravitational forces affect objects only when they are in contact. ;; F ;; Gravity is a **field** force. It works without contact. Collision forces need contact.
+t2 ;; Magnetic field lines represent the Earth's gravitational force. ;; F ;; Gravity has its own lines, called gravitational field lines.
+t1 ;; Stars are formed due to the collapse of a massive planet. ;; F ;; It is the other way round: when a huge **star** collapses, it can form a **black hole**.
+s2 ;; Give a reason: Satellites do not deviate from their orbits around Earth. ;; Due to the gravitational attraction between them and the Earth. ;; Gravity holds them like a string holding a ball that you swing around.
+s3 ;; Give a reason: There are two types of field forces in an atom. ;; Electrostatic force and gravitational force, both acting between the nucleus and the electrons. ;; Here the electrostatic force is very much stronger than gravity.
+## Unit 3: Living organisms | Cells and classification | الخلية وتصنيف الكائنات
+? Your body has trillions of cells and an amoeba has only one. Yet both of you eat and move!
+> The order is: **cell → tissue → organ → system → organism**.
+> **Prokaryotes** have no nuclear membrane (bacteria). **Eukaryotes** have a true nucleus.
+> Plant cells have a cell wall and chloroplasts. Animal cells have a centrosome.
+w1 ;; The building unit of a living organism. ;; Cell ;; The cell is the unit of living things. The atom is the unit of matter.
+w1 ;; A group of similar cells that perform one function. ;; Tissue ;; An example is muscle tissue.
+w1 ;; A group of different tissues that perform one function. ;; Organ ;; An example is the heart.
+w1 ;; A group of different organs that work together. ;; System ;; An example is the digestive system.
+w1 ;; Arranging living organisms into groups according to similarities and differences. ;; Classification ;; It makes living things easier to study.
+w2 ;; Undifferentiated cells that can transform into other types of body cells. ;; Stem cells ;; They are not specialized yet.
+w1 ;; Simple organisms whose body consists of a single cell. ;; Unicellular organisms ;; "Uni" means one.
+w1 ;; Complex organisms consisting of many specialized cells. ;; Multicellular organisms ;; "Multi" means many.
+m1 ;; ... is a multicellular organism. ;; Bacteria ~ Paramecium ~ Amoeba ~ *Mushroom fungus ;; You can see a mushroom with your eyes, so it has many cells.
+m1 ;; Unicellular organisms include all the following except ... ;; bacteria ~ Paramecium ~ Amoeba ~ *mushroom fungus ;; A mushroom has many cells.
+m2 ;; Unicellular organisms ... ;; consist of many cells ~ have specialized cells ~ *are microscopic and not visible to the naked eye ~ are large organisms ;; You need a microscope to see them.
+m2 ;; All the following are found in a bird's cells except ... ;; *cell wall ~ nucleus ~ Golgi apparatus ~ centrosome ;; Plants, bacteria and fungi have a cell wall. Animals do not.
+m2 ;; All the following are found in the bean plant's cells except ... ;; cell wall ~ nucleus ~ Golgi apparatus ~ *centrosome ;; The centrosome is found in animal cells.
+m2 ;; All the following are found in bacterial cells except ... ;; cell wall ~ cytoplasm ~ *Golgi apparatus ~ plasma membrane ;; Bacteria are simple and do not have many organelles.
+m2 ;; Which cell structure is found in both plant and bacterial cells but not in animal cells? ;; *cell wall ~ centrosome ~ chloroplast ~ Golgi apparatus ;; Animal cells have no cell wall.
+m2 ;; Cross out the odd one: ;; *Bacteria ~ Euglena ~ Paramecium ~ Amoeba ;; Bacteria are prokaryotes. The others are eukaryotes.
+m2 ;; Cross out the odd one: ;; *Yeast ~ Mushroom ~ Bread mold ~ Penicillium ;; Yeast has one cell. The others have many cells.
+m2 ;; Cross out the odd one: ;; White blood cells ~ Red blood cells ~ *Stem cells ~ Nerve cells ;; Stem cells are not specialized. The others are.
+m2 ;; Euglena moves by ... ;; cilia ~ *flagellum ~ pseudopodia ~ fins ;; It has one long flagellum.
+m1 ;; Amoeba moves by ... ;; cilia ~ flagellum ~ *pseudopodia ~ fins ;; Pseudopodia means false feet.
+m1 ;; Paramecium moves by ... ;; *cilia ~ flagellum ~ pseudopodia ~ fins ;; Many small cilia cover its body.
+s2 ;; Give a reason: Bacteria differ from Euglena although both are unicellular. ;; Because bacteria are prokaryotes while Euglena is a eukaryote. ;; The difference is in the nucleus.
+s2 ;; Give a reason: Prokaryotes can't be stem cells. ;; Because they consist of a single unspecialized cell that performs all vital processes. ;; They have no different types of cells to change into.
+s1 ;; Give a reason: Living organisms are classified. ;; To make their study and identification easier. ;; It is like arranging books in a library.
+## Unit 3: Living organisms | Life processes | العمليات الحيوية
+? A plant never goes to the supermarket. So where does it get its food?
+> **Photosynthesis**: carbon dioxide + water + light → glucose + oxygen (in the chloroplasts).
+> **Cellular respiration** is the opposite: glucose + oxygen → carbon dioxide + water + **energy** (in the mitochondria).
+> **Xylem** carries water up. **Phloem** carries food.
+w1 ;; The process by which an organism obtains the materials needed for building its body and energy. ;; Nutrition ;; Food gives the body energy and building materials.
+w1 ;; The substance that the plant makes and from which it obtains energy. ;; Glucose ;; Glucose is a kind of sugar.
+w1 ;; The process by which a plant converts light energy into chemical energy. ;; Photosynthesis ;; "Photo" means light and "synthesis" means building.
+w1 ;; The process of getting rid of harmful waste and excess materials. ;; Excretion ;; Sweating and breathing out are examples.
+w2 ;; Specialized cells that open and close the stomata in plants. ;; Guard cells ;; They guard the small openings in the leaf.
+w2 ;; Organisms that breathe through skin and lungs. ;; Amphibians ;; An example is the adult frog.
+w1 ;; The organ that gets rid of excess water, salts and urea as urine. ;; Kidney ;; It filters the blood.
+m1 ;; All the following are consumers except ... ;; human ~ birds ~ fish ~ *plants ;; Plants make their own food, so they are producers.
+m1 ;; All the following are producers except ... ;; beans ~ *cat ~ green algae ~ wheat ;; A cat eats other living things, so it is a consumer.
+m1 ;; Chloroplasts contain ... which absorbs light energy from the sun. ;; *chlorophyll ~ nucleus ~ bacteria ~ mitochondria ;; It is the green pigment.
+m1 ;; The adult frog breathes by ... ;; lungs ~ skin ~ *skin and lungs ~ tracheal tubes ;; A frog is an amphibian, so it uses both.
+m1 ;; Insects breathe by ... ;; lungs ~ skin ~ skin and lungs ~ *tracheal tubes ;; These are tiny air tubes in the body.
+m1 ;; Dogs breathe by ... ;; *lungs ~ skin ~ skin and lungs ~ tracheal tubes ;; Mammals breathe with lungs.
+m1 ;; Plants get oxygen from the air through ... ;; plastids ~ *stomata ~ mitochondria ~ nucleus ;; Stomata are tiny openings in the leaves.
+m2 ;; Food breakdown and energy release occur in ... ;; plastids ~ stomata ~ *mitochondria ~ nucleus ;; Mitochondria are the power station of the cell.
+m2 ;; ... is used in purifying the blood from toxins. ;; Hoffman voltameter ~ electroscope ~ *dialysis ~ coulombmeter ;; It helps people whose kidneys do not work well.
+m1 ;; The ... plant opens its leaves during the day and closes them at night. ;; *Gazania ~ Mimosa ~ sunflower ~ cotton ;; Gazania flowers open in the light.
+m1 ;; The leaves of the ... plant droop when you touch them. ;; Gazania ~ *Mimosa ~ sunflower ~ cotton ;; It is also called the "touch-me-not" plant.
+m1 ;; The plant that moves with the movement of the sun is ... ;; Gazania ~ Mimosa ~ *sunflower ~ cotton ;; Its name tells you: it follows the sun.
+m2 ;; ... carry blood with oxygen and digested food from the heart to the rest of the body. ;; *Arteries ~ Veins ~ Stomata ~ Nodules ;; **A**rteries carry blood **a**way from the heart.
+m2 ;; Carbon dioxide + water + sunlight → ... ;; *glucose + oxygen ~ glucose + nitrogen ~ oxygen + salts ~ energy + water ;; This is photosynthesis.
+m2 ;; The tissue that transports water and mineral salts from the roots to the leaves is ... ;; phloem ~ *xylem ~ stomata ~ skin ;; Xylem is for water. Phloem is for food.
+s1 ;; Give a reason: Green algae are producers. ;; Because they make their own food by photosynthesis. ;; They have chlorophyll.
+s1 ;; Give a reason: Rabbits are consumers. ;; Because they depend on other organisms to obtain their food. ;; They can't make their own food.
+## Unit 3: Living organisms | Microbes | الميكروبات
+? Yogurt, bread and penicillin are all made by living things we can't see. Not all microbes are enemies!
+> **Useful**: lactic acid bacteria (yogurt), yeast (bread), Penicillium (antibiotic), root nodule bacteria (nitrogen for the soil).
+> **Harmful**: Entamoeba histolytica causes dysentery and Salmonella typhi causes typhoid. Clean hands and clean food protect you.
+m1 ;; Yogurt bacteria convert lactose into ... ;; glucose ~ *lactic acid ~ alcohol ~ penicillin ;; This gives yogurt its sour taste.
+m1 ;; Who discovered penicillin? ;; *Alexander Fleming ~ Rutherford ~ Mendeleev ~ Dalton ;; He noticed by chance that a mold killed the bacteria. Careful observation can change the world!
+m2 ;; Root nodule bacteria live on the roots of ... plants. ;; *leguminous ~ water ~ desert ~ flowering ;; Leguminous plants are plants like beans.
+f1 ;; Yeast is used in the production of ... (a food) ;; bread ;; Yeast gives off CO₂, so the dough rises.
+m2 ;; The plant needs nitrogen to form ... ;; *protein ~ water ~ oxygen ~ light ;; Proteins build new cells and tissues.
+m2 ;; Dysentery is caused by ... ;; Salmonella typhi ~ *Entamoeba histolytica ~ yeast ~ Penicillium ;; It lives in the large intestine.
+m2 ;; Typhoid is caused by ... ;; *Salmonella typhi ~ Entamoeba histolytica ~ yeast ~ Penicillium ;; It is a type of bacteria. Doctors treat it with antibiotics.
+m2 ;; High fever, headache and abdominal swelling are symptoms of ... ;; dysentery ~ *typhoid ~ tonsillitis ;; High fever is a sign of typhoid. Bloody diarrhea is a sign of dysentery.
+m3 ;; The green color in blue cheese is caused by ... ;; Penicillium notatum ~ *Penicillium roqueforti ~ yeast ~ Salmonella ;; The name comes from Roquefort cheese.
+m2 ;; Yogurt is rich in calcium, which is necessary for ... ;; *bones and teeth ~ eyes ~ hair ~ skin ;; Calcium makes bones and teeth strong.
+## Unit 4: Earth and space | Solar system | المجموعة الشمسية
+? The Sun is only one star, and our galaxy has billions of stars. Where are we in all this?
+> Order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.
+> The first 4 are **inner and rocky**. The last 4 are **outer and gaseous**. Their orbits are **elliptical**.
+w1 ;; Rocky planets with solid surfaces. ;; Inner planets ;; They are Mercury, Venus, Earth and Mars.
+w1 ;; Gaseous planets with no volcanoes. ;; Outer planets ;; They are Jupiter, Saturn, Uranus and Neptune.
+m1 ;; The solar system contains ... ;; eight stars ~ millions of stars ~ thousands of stars ~ *one star ;; The star is the Sun. The other eight are planets.
+m1 ;; Earth is the ... planet from the Sun. ;; *third ~ fourth ~ fifth ~ sixth ;; Mercury, Venus, then Earth.
+m2 ;; Within the outer planets, Uranus is the ... planet in distance from the Sun. ;; first ~ *third ~ fourth ~ last ;; Jupiter, Saturn, **Uranus**, Neptune.
+m1 ;; The Earth's atmosphere is mainly composed of ... ;; oxygen and carbon dioxide ~ *oxygen and nitrogen ~ hydrogen and helium ~ hydrogen and methane ;; It has about 78% nitrogen and 21% oxygen.
+m2 ;; The planets that have many active volcanoes are ... ;; Mercury and Mars ~ *Venus and Earth ~ Neptune and Mercury ~ Earth and Jupiter ;; Gaseous planets have no solid surface, so Jupiter and Neptune are not possible.
+m1 ;; The closest celestial body to Earth is ... ;; the Sun ~ Venus ~ Mercury ~ *the Moon ;; The Moon orbits the Earth.
+m1 ;; The red planet is ... ;; *Mars ~ Neptune ~ Venus ~ Jupiter ;; Iron oxide (rust) gives Mars its red color.
+m2 ;; Which planets contain methane gas in their atmospheres? ;; *Uranus and Neptune ~ Mercury and Venus ~ Earth and Mars ~ Venus and Earth ;; Methane gives them their blue color.
+f1 ;; The planets revolve around the Sun in ... shaped orbits. ;; elliptical ~ ellipse ~ oval ;; An ellipse is like a slightly flattened circle.
+m2 ;; The fifth planet in distance from the Sun is ... ;; Saturn ~ *Jupiter ~ Mars ~ Uranus ;; Jupiter is also the largest planet.
+## Unit 4: Earth and space | The Sun, day and seasons | حركة الشمس والفصول
+? The Sun moves across the sky every day. Are you sure that the Sun is the one moving?
+> **The Earth's rotation on its axis** makes day and night. **Its revolution around the Sun, with a tilted axis,** makes the seasons.
+> The Sun looks highest **at noon** and **in summer**. That is when shadows are shortest.
+w1 ;; The imaginary line from the North Pole to the South Pole passing through the Earth's center. ;; Earth's axis ;; The Earth rotates around it.
+w2 ;; The Sun's appearance as if it moves from east to west while the Earth rotates. ;; Apparent motion of the Sun ~ The apparent motion of the Sun ;; Apparent means it only looks that way.
+w1 ;; An ancient solar clock based on the length and direction of the shadow. ;; Sundial ;; People used it before clocks.
+m1 ;; The day and night cycle occurs due to ... ;; the apparent height of the Sun ~ *Earth's rotation on its axis ~ Earth's revolution around the Sun ~ the motion of the Sun ;; One rotation takes 24 hours.
+m1 ;; The apparent height of the Sun is at its maximum during ... ;; winter ~ spring ~ *summer ~ autumn ;; This is why summer is hotter.
+m2 ;; The apparent level of the Sun gradually rises between ... ;; *sunrise and noon ~ noon and sunset ~ sunset and midnight ;; After noon, it goes down.
+m2 ;; In winter, the day length is ... the night length. ;; greater than ~ *less than ~ equal to ;; In summer it is the opposite.
+m2 ;; The summer solstice occurs on ... ;; March 21st ~ *June 21st ~ September 22nd ~ December 22nd ;; It is the longest day of the year in the northern half of the Earth.
+m2 ;; The vernal equinox occurs on ... ;; *March 21st ~ June 21st ~ December 22nd ;; Spring begins, and day and night are equal.
+s1 ;; Give a reason: The shadow length at noon is the shortest. ;; Because the Sun's apparent height is at its maximum at noon. ;; Try it: put a pencil in the sun in the morning and at noon.
+s2 ;; Give a reason: The four seasons alternate. ;; Due to the Earth's revolution around the Sun once every 365.25 days, with its axis tilted. ;; The tilt is the secret. Without it there would be no seasons.
+## Unit 4: Earth and space | Moon phases and eclipse | أطوار القمر والخسوف
+? The Moon does not make its own light. So what do we see at night?
+> We see phases because **the Moon orbits the Earth** (a month is about 29.5 days).
+> Order: new moon → waxing crescent → first quarter → waxing gibbous → **full moon (day 14)** → waning gibbous → last quarter → waning crescent.
+> **Lunar eclipse**: the Earth is between the Sun and the Moon. It happens only at full moon.
+w1 ;; An opaque body orbiting the Earth. ;; Moon ~ The Moon ;; It is opaque and reflects the light of the Sun.
+w1 ;; The phase in which the right half of the Moon's face is illuminated. ;; First quarter ;; It is seen at about day 7.
+w2 ;; The phase of the Moon on the 11th day of the Arabic month. ;; Waxing gibbous ;; Day 11 is between the first quarter (7) and the full moon (14).
+w2 ;; The phase of the Moon on the 26th day of the Arabic month. ;; Waning crescent ~ Second crescent ;; It is near the end of the month. Some books call it the second crescent.
+w1 ;; The phase in which the Moon is completely dark. ;; New moon ;; The lit side faces away from us.
+w1 ;; The dark area formed behind an opaque object in the path of light. ;; Shadow ;; It is behind the object, where no light arrives.
+w2 ;; The partially illuminated area surrounding the shadow. ;; Penumbra ;; Some of the light reaches it.
+w1 ;; An object that allows light to pass through it. ;; Transparent ;; An example is clear glass.
+w1 ;; An object that doesn't allow light to pass through it. ;; Opaque ;; An example is a book.
+w1 ;; The Earth blocks sunlight partially or completely from reaching the Moon. ;; Lunar eclipse ;; The Earth's shadow falls on the Moon.
+w2 ;; The Moon appears as a dark disc because it is entirely in the Earth's shadow. ;; Total lunar eclipse ;; The whole Moon is in the shadow.
+w2 ;; Part of the Moon is in the Earth's shadow and the other part is in the penumbra. ;; Partial lunar eclipse ;; Only part of the Moon is in the shadow.
+m1 ;; The phases of the Moon occur as a result of ... ;; the Sun orbiting the Moon ~ the Moon orbiting the Sun ~ the Earth orbiting the Moon ~ *the Moon orbiting the Earth ;; Every night we see it from a different angle.
+m2 ;; When the Moon completes 1/2 of its orbit around the Earth, it appears as a ... ;; first quarter ~ *full moon ~ last quarter ~ new moon ;; Half an orbit is half a month, so it is a full moon.
+m3 ;; On the night of mid-Sha'ban, a student did not see the Moon at all in a clear sky. The Moon is in the ... ;; new moon phase ~ partial eclipse ~ no eclipse ~ *total eclipse ;; In the middle of the month the Moon should be full. If it disappears, it is a total eclipse.
+s1 ;; Give a reason: The Moon can't be seen during the new moon phase. ;; Because the side of the Moon facing the Earth is completely dark. ;; The lit side is on the other side.
+s3 ;; Give a reason: A lunar eclipse doesn't occur at every full moon. ;; Because the Moon's orbit is tilted about 5 degrees relative to the Earth's orbit around the Sun. ;; The Moon usually passes above or below the Earth's shadow.
+s1 ;; Give a reason: Shadow is formed. ;; Due to the presence of an opaque object in the path of light rays. ;; Light travels in straight lines, so the object blocks it.

@@ -1,0 +1,101 @@
+# g2-eng | 2 | English | لغة إنجليزية | en
+## Unit 1: Phonics | Sounds: ng, nk, ou, qu | الأصوات
+? Say "king" and "pink" out loud and touch your nose. What do you feel?
+> **ng**: ring, king. **nk**: pink, bank. **ou**: cloud, mouse. **qu**: queen, quill.
+> The letter **q** never walks alone. It always holds hands with **u**.
+m1 ;; 💍 ri__ ;; *ng ~ nk ~ ou ;; You wear a ri**ng** on your finger.
+m1 ;; ☁️ cl__d ;; ng ~ *ou ~ qu ;; A cl**ou**d is in the sky.
+m1 ;; 🪶 __ill ;; *qu ~ ou ~ nk ;; A **qu**ill is a big feather. Remember: q and u go together.
+m1 ;; 🩷 pi__ (a color) ;; ng ~ *nk ~ ou ;; Pi**nk** is a color.
+m1 ;; 🤴 ki__ ;; *ng ~ nk ~ qu ;; A ki**ng** wears a crown.
+m1 ;; 🐭 m__se ;; qu ~ *ou ~ ng ;; A m**ou**se is a small animal.
+m2 ;; ¼ a __arter ;; ou ~ *qu ~ ng ;; A **qu**arter is one of 4 equal parts.
+m2 ;; 📢 sh__t ;; *ou ~ qu ~ nk ;; You sh**ou**t with a loud voice.
+f2x ;; 👸 Write the word: __een ;; queen ~ qu ;; A **qu**een wears a crown.
+f2x ;; 🏦 Write the word: ba__ ;; bank ~ nk ;; We keep money in a ba**nk**.
+f2x ;; 🏠 Write the word: h__se ;; house ~ ou ;; We live in a h**ou**se.
+m1x ;; 🎵 I like to si__ a song. ;; *ng ~ nk ~ ou ;; We si**ng** with our voice.
+m1x ;; 🥛 I dri__ milk. ;; ng ~ *nk ~ qu ;; We dri**nk** milk and water.
+m2x ;; Which word is correct? ;; qick ~ *quick ~ kuick ;; The letter q needs u: **qu**ick. Quick means fast.
+## Unit 2: Words | Sports words | كلمات الرياضة
+? If you were the coach, what would you say to your team before the match?
+> A **coach** teaches the team. A **referee** has a whistle. A **goalkeeper** stops the ball.
+> An **athlete** plays sports. A winner gets a **medal**. A **team** plays together.
+m1 ;; The ... has a whistle. ;; *referee ~ medal ~ chess ;; The referee blows a whistle in the match.
+m1 ;; The ... stops the ball. ;; *goalkeeper ~ coach ~ mushroom ;; The goalkeeper stands in the goal and stops the ball.
+m1 ;; The ... tells us how to play. ;; team ~ *coach ~ medal ;; The coach teaches us how to play.
+m1 ;; Our ... cheers when we score a goal. ;; *team ~ bakery ~ jar ;; A team is a group of players. They cheer for a goal.
+m2 ;; The boy lifts a heavy ... ;; whistle ~ *weight ~ change ;; A weight is heavy. We lift it.
+m1 ;; We use this to jump. ;; *a skipping rope ~ a loaf ~ a referee ;; We jump over a skipping rope.
+m2 ;; The pupils ... for the show. ;; *rehearse ~ medal ~ athlete ;; Rehearse means to practice before a show.
+m2 ;; A quick ... wins the race. ;; medal ~ rehearse ~ *athlete ;; An athlete is a person who plays sports.
+m2 ;; He gets a shiny ... at the celebration. ;; *medal ~ coach ~ goal ;; A medal is a prize for the winner.
+m1 ;; ♟️ This is ... ;; karate ~ *chess ~ tennis ;; We play chess on a board.
+m1 ;; 🥋 This is ... ;; *karate ~ chess ~ football ;; We wear white clothes and a belt in karate.
+m1x ;; 🏓 This is ... ;; chess ~ *table tennis ~ karate ;; We play table tennis with a small ball and a bat.
+## Unit 2: Words | Food and shopping | الأكل والتسوق
+? We say "a loaf of bread". Why don't we say "a bottle of bread"?
+> a **bottle** of oil, a **carton** of eggs, a **jar** of jam
+> a **loaf** of bread, a **bag** of sugar, a **stick** of butter
+m1 ;; She buys a ... of oil. ;; carton ~ *bottle ~ loaf ;; Oil is a liquid. It comes in a bottle.
+m1 ;; She buys a ... of eggs. ;; *carton ~ bottle ~ jar ;; Eggs come in a carton.
+m1 ;; My dad buys a ... of jam. ;; *jar ~ loaf ~ stick ;; Jam comes in a jar.
+m1 ;; I need a ... of bread. ;; bottle ~ *loaf ~ bag ;; One big piece of bread is a loaf.
+m2 ;; We need a ... of butter. ;; *stick ~ jar ~ bottle ;; Butter comes in a stick.
+m1 ;; We need a ... of sugar. ;; stick ~ loaf ~ *bag ;; Sugar comes in a bag.
+m1 ;; We buy bread in a ... ;; *bakery ~ sports club ~ school ;; A baker makes bread in a bakery.
+m2 ;; The shop assistant gives us our ... ;; medal ~ *change ~ coach ;; Change is the money you get back.
+m1 ;; 🍄 These are ... ;; *mushrooms ~ medals ~ eggs ;; Mushrooms look like small umbrellas.
+m1 ;; 🥚 This is a carton of ... ;; *eggs ~ jam ~ oil ;; A carton has eggs in it.
+## Unit 3: Grammar | How many, how much, a, some, any | العد والكمية
+? You can count eggs. Can you count milk?
+> **How many** is for things we can count: eggs. **How much** is for prices and things we can't count: milk.
+> Use **some** in a normal sentence. Use **any** with "don't" and in questions.
+m1 ;; I need ... loaf of bread, please. ;; *a ~ an ~ any ;; Loaf starts with the sound "l", so we say "a loaf".
+m2 ;; ... is a kilo of cheese? It is 80 pounds. ;; How many ~ *How much ~ Where ;; The answer is a price, so we ask "How much".
+m2 ;; I have some apples, but I don't have ... bananas. ;; a ~ some ~ *any ;; We use "any" after "don't".
+m2 ;; ... eggs are in the carton? There are six eggs. ;; How much ~ *How many ~ What ;; We can count eggs, so we say "How many".
+m1x ;; ... pencils do you have? I have three. ;; *How many ~ How much ~ Where ;; We can count pencils, so we say "How many".
+m2x ;; ... milk do you need? ;; How many ~ *How much ;; We can't count milk, so we say "How much".
+m1x ;; I eat ... apple every day. ;; a ~ *an ~ any ;; Apple starts with "a", so we say "an apple".
+m2x ;; There are ... oranges on the table. ;; *some ~ any ~ a ;; This is a normal sentence, so we say "some".
+## Unit 3: Grammar | Now: am, is, are + ing | الحدث دلوقتي
+? Look around you now. Who is doing what? Say it in English!
+> For **now** and **Look!** we use: `am / is / are + verb + ing`.
+> I **am**. He, she, it **is**. We, you, they **are**.
+> After **Let's**, the verb does not change: Let's play.
+m2 ;; The boy ... karate now. ;; *is doing ~ do ~ doing ;; "Now" needs two words: "is" and "doing". "Doing" alone is not enough.
+m1 ;; Look! The players ... running. ;; am ~ is ~ *are ;; "The players" means "they", so we say "are".
+m1 ;; Let's ... football after school. ;; *play ~ playing ~ plays ;; After "Let's", the verb does not change.
+m1x ;; I ... reading a story now. ;; *am ~ is ~ are ;; We always say "I am".
+m1x ;; Sara ... jumping now. ;; am ~ *is ~ are ;; Sara is "she", so we say "is".
+m2x ;; They ... chess now. ;; play ~ *are playing ~ is playing ;; "They" goes with "are", and "now" needs "ing".
+m2x ;; My mother ... now. ;; cooking ~ cook ~ *is cooking ;; Don't forget "is" before "cooking".
+## Unit 3: Grammar | Make sentences | ترتيب الجمل والترقيم
+? A sentence is like a train. Who is the engine at the front?
+> A sentence starts with a **capital letter** and ends with a **full stop**. A question ends with **?**
+> Sentence: who, then the verb, then the rest. Question: **How much does it cost?**
+o1 ;; Reorder: ;; I ~ want ~ some ~ milk. ;; Who? I. What do I do? Want. Want what? Some milk.
+o1 ;; Reorder: ;; They ~ are ~ playing ~ chess. ;; "They" comes first. Then "are playing" stay together.
+o3 ;; Reorder the question: ;; How ~ much ~ does ~ it ~ cost? ;; Start with "How much". Then "does", then "it". The verb "cost" comes last.
+o2 ;; Reorder: ;; The athlete ~ is ~ training ~ now. ;; "Now" comes at the end.
+o1x ;; Reorder: ;; We ~ are ~ buying ~ fruit. ;; "We" goes with "are".
+o2x ;; Reorder the question: ;; How ~ many ~ eggs ~ are ~ there? ;; Say "How many" first. Then say the thing we count.
+m1 ;; Which sentence is correct? ;; sara likes table tennis ~ *Sara likes table tennis. ~ Sara likes Table tennis ;; Names and the first word start with a capital letter. The full stop is at the end.
+m1 ;; Which sentence is correct? ;; we are buying fresh fruit ~ We are buying fresh fruit ~ *We are buying fresh fruit. ;; It needs a capital letter at the start **and** a full stop at the end.
+f2 ;; Write it correctly: sara likes table tennis ;; =Sara likes table tennis. ;; Use a capital S and a full stop.
+f2 ;; Write it correctly: we are buying fresh fruit ;; =We are buying fresh fruit. ;; Use a capital W and a full stop.
+## Unit 4: Reading | Reading and understanding | القراءة والفهم
+? The answer is hiding in the story. Can you find it like a detective?
+> Read the story. Read the question. Then **go back and find** the sentence.
+> **True** means it is the same as the story. **False** means it is not the same.
+m1 ;; {y}Youssef goes to the ... ;; market ~ *sports club ;; The first sentence says he goes to the sports club.
+m1 ;; {y}They play ... ;; *table tennis ~ chess ;; The story says they play table tennis after school.
+t1 ;; {y}The coach helps the boys. ;; T ;; The story says "Their coach helps them". So it is True.
+t1 ;; {y}His cousin is angry. ;; F ;; His cousin claps for him. He is happy, not angry. So it is False.
+t2x ;; {y}Youssef wins the match today. ;; T ;; The story says he wins a match today.
+m1 ;; {f}Farida gets a bag of ... ;; *rice ~ sugar ;; The story says they buy a bag of rice.
+m1 ;; {f}The shop assistant is ... ;; lazy ~ *friendly ;; Friendly means kind and nice.
+t1 ;; {f}They buy fish. ;; F ;; The story says they do **not** buy any fish. Look for the word "not".
+t1 ;; {f}Farida helps her mother. ;; T ;; Farida helps carry the shopping bag. So it is True.
+t2x ;; {f}They buy fresh vegetables. ;; T ;; The story says they buy some fresh vegetables.

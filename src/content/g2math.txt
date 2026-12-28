@@ -1,0 +1,150 @@
+# g2-math | 2 | Math | رياضيات | en
+## Unit 1: Data | Tables and graphs | الجداول والرسوم
+? You ask all your friends about their favorite fruit. How can you find the winner in one look?
+> Each **circle** in the graph means **1**. Count from the bottom to the top.
+> **altogether** = add. **difference** = subtract.
+m1 ;; [[fruit]]Which fruit has the smallest number? ;; Banana ~ *Strawberry ;; Strawberry has only one circle.
+m1 ;; [[fruit]]Which fruit has the largest number? ;; *Grapes ~ Apple ;; Grapes have the tallest column: 5 circles.
+m1 ;; [[fruit]]How many students chose oranges? ;; 2 ~ *3 ~ 4 ;; Count the orange circles: 1, 2, 3.
+m2 ;; [[fruit]]How many students chose apple and strawberry? ;; *5 ~ 6 ~ 8 ;; Apple is 4 and strawberry is 1. `4 + 1 = 5`.
+m1 ;; [[fruit]]How many students chose bananas? ;; *2 ~ 3 ~ 5 ;; Banana has 2 circles.
+m1 ;; [[class1]]Which item has the smallest number in Class 1? ;; Pencil ~ *Eraser ;; There are 2 erasers and 4 pencils.
+m1 ;; [[class2]]Which item has the largest number in Class 2? ;; Marker ~ *Notebook ;; Notebook has 5 circles.
+m2 ;; [[class12]]How many pencils are there in both classes altogether? ;; 1 ~ 3 ~ *7 ;; Altogether means add: `4 + 3 = 7`.
+m2 ;; [[class12]]Which class has more erasers? ;; Class 1 ~ *Class 2 ;; Class 1 has 2 erasers. Class 2 has 4.
+m3 ;; [[class12]]What is the difference between the number of rulers in the two classes? ;; *3 ~ 4 ~ 9 ;; Difference means subtract: `5 − 2 = 3`.
+f1 ;; [[veg]]How many tomatoes? ;; 8 ;; Count the tomatoes. Touch each one as you count.
+f1 ;; [[veg]]How many peppers? ;; 7 ;; There are 7 green peppers.
+f1 ;; [[veg]]How many potatoes? ;; 6 ;; There are 6 potatoes.
+f1 ;; [[veg]]How many corn cobs? ;; 9 ;; There are 9 corn cobs.
+## Unit 2: Numbers | Addition | الجمع
+? You have 9 marbles and you get 7 more. Is it faster to count them all, or to make 10 first?
+> Start with the **ones** (on the right). If you get 10 or more, **carry 1** to the tens.
+> The order does not matter: `32 + 67 = 67 + 32`.
+> Add inside the **brackets** first.
+f1 ;; 138 + 14 = ... ;; 152 ;; `8 + 4 = 12`. Write 2 and carry 1. Then `3 + 1 + 1 = 5`. The answer is 152.
+f1 ;; 63 + 25 = ... ;; 88 ;; `3 + 5 = 8` and `6 + 2 = 8`.
+f1 ;; 247 + 33 = ... ;; 280 ;; `7 + 3 = 10`. Write 0 and carry 1. Then `4 + 3 + 1 = 8`.
+f1 ;; 51 + 26 = ... ;; 77 ;; `1 + 6 = 7` and `5 + 2 = 7`.
+f2 ;; 31 + 88 = ... ;; 119 ;; `1 + 8 = 9`. Then 3 tens + 8 tens = 11 tens.
+f2 ;; 343 + 66 = ... ;; 409 ;; `3 + 6 = 9`. Then 4 tens + 6 tens = 10 tens, so carry 1 to the hundreds.
+f1 ;; 72 + 35 = ... ;; 107 ;; `2 + 5 = 7`. Then 7 tens + 3 tens = 10 tens = 100.
+f2 ;; 27 + 84 = ... ;; 111 ;; `7 + 4 = 11`. Write 1 and carry 1. Then `2 + 8 + 1 = 11`.
+f1 ;; 27 + 61 = ... ;; 88 ;; `7 + 1 = 8` and `2 + 6 = 8`.
+f2 ;; 42 + 66 = ... ;; 108 ;; `2 + 6 = 8`. Then 4 tens + 6 tens = 10 tens.
+f1 ;; 19 + 7 = ... ;; 26 ;; Take 1 from the 7 to make 20: `20 + 6 = 26`. Try it in your head!
+f1 ;; 9 + 34 = ... ;; 43 ;; Take 1 from the 34 to make 10: `10 + 33 = 43`.
+m1 ;; 3 + 15 + 4 = 3 + ( ... + 4 ) ;; 3 ~ *15 ~ 4 ;; The numbers are the same. We only added brackets. 15 is missing.
+m1 ;; 2 + 11 + 7 = 2 + ( ... + 7 ) ;; 2 ~ *11 ~ 7 ;; 11 is missing.
+f2 ;; (8 + 34) + 16 = ... ;; 58 ;; Brackets first: `42`. Then `42 + 16 = 58`.
+f2 ;; 8 + (34 + 26) = ... ;; 68 ;; Brackets first: `60`. Then `8 + 60 = 68`.
+f2 ;; (7 + 15) + 19 = ... ;; 41 ;; `22 + 19 = 41`.
+f2 ;; (5 + 27) + 9 = ... ;; 41 ;; `32 + 9 = 41`.
+f1 ;; 79 + ... = 41 + 79 ;; 41 ;; No need to count. Only the order changed, so the answer is 41.
+f1 ;; 32 + 67 = ... + 32 ;; 67 ;; The same two numbers changed places.
+## Unit 2: Numbers | Subtraction | الطرح
+? You have 5 one-pound coins, and you must pay 8. You need to change a ten first. That is regrouping!
+> Start with the **ones**. If the top number is smaller, **take 10** from the next place.
+> Check by adding: if `54 − 27 = 27`, then `27 + 27 = 54`.
+f2 ;; 327 − 18 = ... ;; 309 ;; 7 is less than 8, so take a ten: `17 − 8 = 9`. Now the tens are `1 − 1 = 0`.
+f1 ;; 39 − 17 = ... ;; 22 ;; `9 − 7 = 2` and `3 − 1 = 2`.
+f2 ;; 445 − 18 = ... ;; 427 ;; Take a ten: `15 − 8 = 7`. Now the tens are `3 − 1 = 2`.
+f1 ;; 28 − 12 = ... ;; 16 ;; `8 − 2 = 6` and `2 − 1 = 1`.
+f2 ;; 169 − 98 = ... ;; 71 ;; `9 − 8 = 1`. Then 16 tens − 9 tens = 7 tens.
+f3 ;; 234 − 66 = ... ;; 168 ;; Take a ten two times: `14 − 6 = 8` and `12 − 6 = 6`. There is 1 hundred left.
+f2 ;; 105 − 71 = ... ;; 34 ;; `5 − 1 = 4`. Then 10 tens − 7 tens = 3 tens.
+f2 ;; 108 − 34 = ... ;; 74 ;; `8 − 4 = 4`. Then 10 tens − 3 tens = 7 tens.
+f1 ;; 158 − 78 = ... ;; 80 ;; `8 − 8 = 0`. Then 15 tens − 7 tens = 8 tens.
+f2 ;; 105 − 34 = ... ;; 71 ;; `5 − 4 = 1`. Then 10 tens − 3 tens = 7 tens.
+f1 ;; 45 − 8 = ... ;; 37 ;; Take away 5 to get 40. Then take away 3 more: 37.
+f1 ;; 33 − 9 = ... ;; 24 ;; Take away 10 to get 23. Then give 1 back: 24.
+f2 ;; 54 − 27 = ... ;; 27 ;; Take a ten: `14 − 7 = 7` and `4 − 2 = 2`.
+f1 ;; 87 − 37 = ... ;; 50 ;; `7 − 7 = 0` and `8 − 3 = 5`.
+f1 ;; 64 − 63 = ... ;; 1 ;; They are neighbors on the number line. The difference is 1.
+## Unit 2: Numbers | Numbers to 1000 | الأعداد حتى 1000
+? How many ten-pound notes make 100 pounds?
+> `10 tens = 1 hundred` and `10 hundreds = 1 thousand`.
+> **<** means less than. **>** means greater than. The open side always faces the **bigger** number.
+m1 ;; 10 Tens = ... Hundred ;; *1 ~ 10 ~ 20 ;; 10 ten-pound notes make 100 pounds.
+m2 ;; 100 Tens = ... Thousand ;; *1 ~ 100 ~ 12 ;; Every 10 tens make 100, so 100 tens make 1000.
+m1 ;; 254 ... 328 ;; *< ~ = ~ > ;; Look at the hundreds: 2 is less than 3.
+m1 ;; 521 ... 201 ;; < ~ = ~ *> ;; Look at the hundreds: 5 is greater than 2.
+m1 ;; 240 = ... + 40 ;; 2 ~ 20 ~ *200 ;; 240 is 200 and 40.
+m1 ;; 130 = ... + 30 ;; 2 ~ *100 ~ 200 ;; 130 is 100 and 30.
+f1 ;; [[line]]What number is at (a)? ;; 147 ;; Each mark is 1. Count 7 marks after 140.
+f1 ;; [[line]]What number is at (b)? ;; 154 ;; Count 4 marks after 150.
+f2 ;; [[line]]What number is at (c)? ;; 168 ;; Go back from 170. Count 2 marks back.
+f2 ;; What number is less than 1000 by 400? ;; 600 ;; Less means subtract: `1000 − 400 = 600`.
+f2 ;; What number is over 408 by 5? ;; 413 ;; Over means add: `408 + 5 = 413`.
+f1 ;; 1000 − 100 = ... ;; 900 ;; 10 hundreds − 1 hundred = 9 hundreds.
+f1 ;; 320 = ... + 20 ;; 300 ;; 320 is 300 and 20.
+f3 ;; 320 = ... − 80 ;; 400 ;; Put the 80 back: `320 + 80 = 400`.
+## Unit 3: Measurement | Length | الطول
+? We measure an eraser in centimeters. How do we measure something very thin, like a notebook?
+> `1 cm = 10 mm`. From cm to mm, **add a zero**. From mm to cm, **take a zero away**.
+m1 ;; 2 cm + 7 cm = ... cm ;; *9 ~ 10 ~ 12 ;; Same unit, so just add.
+m2 ;; 9 cm + 2 mm = ... mm ;; *92 ~ 99 ~ 22 ;; `9 cm = 90 mm`, and `90 + 2 = 92`.
+f2 ;; 5 cm + 4 cm = ... mm ;; 90 ;; `9 cm = 90 mm`. Look: the question asks for mm.
+f1 ;; 90 mm = ... cm ;; 9 ;; Every 10 mm make 1 cm.
+m1 ;; Centimeters is a unit of measuring ... ;; *length ~ time ~ water ;; We use centimeters to measure length.
+f1 ;; 1 centimeter = ... millimeters ;; 10 ;; Look at your ruler: there are 10 small spaces between two numbers.
+m2 ;; 76 mm = ... ;; *7 cm , 6 mm ~ 6 cm , 7 mm ~ 70 cm , 6 mm ;; 70 mm make 7 cm, and 6 mm are left.
+## Unit 3: Measurement | Liters and deciliters | اللتر والديسيلتر
+? How many small cups can fill a one-liter bottle?
+> `1 L = 10 dL` and `1 dL = 100 mL`.
+> Add liters to liters, and deciliters to deciliters.
+m1 ;; 5 liters = ... deciliters ;; 5 ~ 10 ~ *50 ;; Each liter is 10 dL, so 5 liters are 50 dL.
+m1 ;; 2 liters = ... deciliters ;; 2 ~ *20 ~ 40 ;; `10 + 10 = 20`.
+m2 ;; 2 L , 3 dL = ... dL ;; *23 ~ 203 ~ 20 ;; 2 L is 20 dL, and `20 + 3 = 23`.
+m2 ;; 3 L , 4 dL = ... dL ;; 40 ~ 30 ~ *34 ;; `30 + 4 = 34`.
+f2 ;; 6 L , 4 dL = ... dL ;; 64 ;; `60 + 4 = 64`.
+m2 ;; 23 dL = ... ;; *2 L , 3 dL ~ 3 L , 2 dL ~ 20 L , 3 dL ;; 20 dL make 2 L, and 3 dL are left.
+m1 ;; [[cups23]]How much water? ;; *2 L , 3 dL ~ 3 L , 2 dL ~ 5 L ;; There are 2 big liters and 3 small deciliters.
+f1 ;; [[cups4]]... dL ;; 4 ;; There are 4 cups. Each cup is 1 dL.
+f1 ;; [[cups2]]... dL ;; 2 ;; There are 2 cups. Each cup is 1 dL.
+m1 ;; A big water bottle for the water cooler is measured in ... ;; *liter ~ deciliter ;; We measure big things in liters.
+m1 ;; A small yogurt cup is measured in ... ;; liter ~ *deciliter ;; We measure small things in deciliters.
+m2 ;; 8 L , 2 dL − 3 L = ... ;; *5 L , 2 dL ~ 5 L ~ 11 L , 2 dL ;; Only the liters change: `8 − 3 = 5`.
+m2 ;; 3 L , 1 dL + 4 L , 5 dL = ... ;; *7 L , 6 dL ~ 6 L , 7 dL ~ 7 L , 5 dL ;; `3 + 4 = 7` and `1 + 5 = 6`.
+m2 ;; 14 L , 2 dL + 3 L , 7 dL = ... ;; *17 L , 9 dL ~ 9 L , 17 dL ~ 17 L , 5 dL ;; `14 + 3 = 17` and `2 + 7 = 9`.
+m2 ;; 19 L , 9 dL − 14 L , 3 dL = ... ;; *5 L , 6 dL ~ 6 L , 5 dL ~ 33 L , 12 dL ;; `19 − 14 = 5` and `9 − 3 = 6`.
+m1 ;; 1 dL + 3 L , 2 dL = ... ;; *3 L , 3 dL ~ 4 L , 2 dL ~ 6 L ;; Add deciliters to deciliters: `1 + 2 = 3`.
+m2 ;; 5 L , 2 dL + 3 L , 7 dL = ... ;; *8 L , 9 dL ~ 9 L , 8 dL ~ 8 L , 5 dL ;; `5 + 3 = 8` and `2 + 7 = 9`.
+m1 ;; 1 dL + 3 L , 4 dL = ... ;; *3 L , 5 dL ~ 4 L , 4 dL ~ 8 L ;; `1 + 4 = 5` deciliters.
+m2 ;; 5 L , 2 dL + 2 L , 5 dL = ... ;; *7 L , 7 dL ~ 10 L , 4 dL ~ 7 L , 3 dL ;; `5 + 2 = 7` and `2 + 5 = 7`.
+m2 ;; 2 liters ... 15 deciliters ;; < ~ = ~ *> ;; 2 L is 20 dL, and 20 is greater than 15.
+m2 ;; 3 liters ... 50 deciliters ;; *< ~ = ~ > ;; 3 L is 30 dL, and 30 is less than 50.
+m3 ;; 413 mL ... 3 dL ;; < ~ = ~ *> ;; 3 dL is 300 mL, and 413 is greater.
+m3 ;; 313 mL ... 3 dL ;; < ~ = ~ *> ;; 3 dL is 300 mL, and 313 is greater.
+## Unit 3: Measurement | Time | الوقت
+? A cartoon started at 2:00 and ended at 2:30. How long did you watch?
+> `1 hour = 60 minutes`.
+> From one number to the next on the clock, the long hand takes **5 minutes**.
+m1 ;; 70 minutes = ... hour and ... minutes ;; 1 , 5 ~ *1 , 10 ~ 1 , 15 ;; `70 − 60 = 10`.
+m1 ;; 90 minutes = ... hour and ... minutes ;; 1 , 15 ~ *1 , 30 ~ 1 , 20 ;; `90 − 60 = 30`.
+m2 ;; 100 minutes = ... hour and ... minutes ;; 1 , 30 ~ *1 , 40 ~ 1 , 50 ;; `100 − 60 = 40`.
+f2 ;; One hour and 45 minutes = ... minutes ;; 105 ;; `60 + 45 = 105`.
+m1 ;; [[clk2]]The duration from 2:00 to 2:30 is ... minutes. ;; 15 ~ *30 ~ 60 ;; The long hand moved half a turn. That is 30 minutes.
+m1 ;; [[clk8]]The duration from 8:00 to 8:45 is ... minutes. ;; *45 ~ 15 ~ 60 ;; From 12 to 9 on the clock is 45 minutes.
+m2 ;; [[clk6]]What time will it be in 25 minutes? ;; *6:25 ~ 6:05 ~ 5:35 ;; It is 6:00 now. After 25 minutes it is 6:25.
+m2 ;; [[clk6]]What time will it be in 45 minutes? ;; 6:15 ~ *6:45 ~ 7:45 ;; It is 6:00 now. After 45 minutes it is 6:45.
+## Unit 4: Story problems | Add or subtract? | أجمع ولا أطرح؟
+? Before you count, ask yourself: will the number get bigger or smaller?
+> **Add**: together, altogether, total, more arrived.
+> **Subtract**: left, got off, difference, how many more.
+f1 ;; Selim picked 20 apples and Anas picked 40 apples. How many apples altogether? ;; 60 ;; Altogether means add: `20 + 40 = 60`.
+f1 ;; Mona has 600 pounds and her brother has 200 pounds. What is the difference? ;; 400 ;; Difference means subtract: `600 − 200 = 400`.
+f1 ;; Osama picked 47 apples and Haitham picked 3 apples. How many apples together? ;; 50 ;; `47 + 3 = 50`.
+f1 ;; There are 40 Arabic books and 50 math books. What is the total number of books? ;; 90 ;; `40 + 50 = 90`, and `50 + 40` is 90 too!
+f2 ;; A team scored 45 points in the first game and 38 in the second. What is the total? ;; 83 ;; `5 + 8 = 13`, so carry 1. Then `4 + 3 + 1 = 8`.
+f1 ;; A pen + a notebook = 50 pounds. How much is the notebook + the pen? ;; 50 ;; They are the same two things. The order does not change the price.
+m2 ;; A pot has 5 L , 2 dL of water and a bottle has 5 dL. What is the total? ;; *5 L , 7 dL ~ 10 L , 2 dL ~ 7 L , 5 dL ;; Add the 5 dL to the 2 dL.
+f1 ;; There are 25 students in a class. 9 of them went on a journey. How many are left? ;; 16 ;; Left means subtract: `25 − 9 = 16`.
+f3 ;; 5 students from grade 1 and 12 from grade 2 are playing. Then 9 more arrived. What is the total? ;; 26 ;; `(5 + 12) + 9 = 17 + 9 = 26`.
+f2 ;; There are 155 people in the train car. 82 people left the train. How many are there now? ;; 73 ;; `155 − 82 = 73`.
+f3 ;; There are 987 people on the train. 69 people got off. How many are there now? ;; 918 ;; Take a ten: `17 − 9 = 8` and `7 − 6 = 1`. The answer is 918.
+f1 ;; Sara has 900 pounds and Hazem has 400 pounds. What is the difference? ;; 500 ;; `900 − 400 = 500`.
+f2 ;; Khaled had 50 pounds. He bought a book for 18 pounds. How many pounds are left? ;; 32 ;; `50 − 18 = 32`.
+f2 ;; There are 25 boys and 19 girls. What is the difference? ;; 6 ;; Count from 19 up to 25: that is 6.
+f2 ;; There are 45 pupils in the class and 23 of them are girls. How many boys? ;; 22 ;; `45 − 23 = 22`. Check: `22 + 23 = 45`.
+f2 ;; 55 people got on the train at the first station and 82 at the second. How many people are there now? ;; 137 ;; More people got on, so add: `55 + 82 = 137`.

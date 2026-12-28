@@ -1,0 +1,213 @@
+# g7-math | 7 | Math | رياضيات | en
+## Unit 1: Ratio & numbers | Ratio and proportion | النسبة والتناسب
+? If 3 kg of apples cost 60 pounds, can you work out the price of 5 kg without asking the seller?
+> A **ratio** compares two quantities. A **proportion** says that two ratios are equal.
+> If `a/b = c/d`, then **cross products are equal**: `a × d = b × c`.
+> To share in a ratio: add the parts, find the value of one part, then multiply.
+m1 ;; If `x/20 = 3/4`, then x = ... ;; 5 ~ 10 ~ *15 ~ 30 ;; Cross multiply: `4x = 20 × 3 = 60`, so `x = 15`.
+m2 ;; If `1/2 = 3/(x − 2)`, then x = ... ;; *8 ~ 6 ~ 2 ~ 4 ;; Cross multiply: `x − 2 = 2 × 3 = 6`, so `x = 8`. If you chose 6, you forgot to add the 2.
+m2 ;; The third proportional to the values 2 , 5 , ... , 15 is ... ;; *6 ~ 30 ~ 25 ~ 45 ;; `2/5 = x/15`. The 5 was multiplied by 3 to get 15, so multiply 2 by 3 as well: 6.
+m1 ;; If the ratio 8 : 3 is equal to the ratio 16 : x, then x = ... ;; 9 ~ 3 ~ *6 ~ 24 ;; 8 was doubled to get 16, so double 3 to get 6.
+m2 ;; The sum of two numbers is 264 and the ratio between them is 4 : 7, so the larger number = ... ;; 132 ~ 96 ~ *168 ~ 100 ;; Total parts: `4 + 7 = 11`. One part: `264 ÷ 11 = 24`. Larger number: `7 × 24 = 168`. (96 is the smaller number.)
+m1 ;; If 100 grams of chocolate provide 300 calories, then 30 grams of the same chocolate provide ... calories. ;; 9 ~ *90 ~ 10 ~ 900 ;; Each gram gives `300 ÷ 100 = 3` calories, so `30 × 3 = 90`.
+m2 ;; If the ratio of the side lengths of a triangle with a perimeter of 150 cm is 3 : 5 : 7, then the length of its longest side is ... ;; 30 cm ~ 50 cm ~ *70 cm ~ 150 cm ;; Total parts: `3 + 5 + 7 = 15`. One part: `150 ÷ 15 = 10 cm`. Longest side: `7 × 10 = 70 cm`.
+f1 ;; A factory produces 1,500 light bulbs in 3 hours. How many bulbs does it produce in 2 hours? ;; 1000 ~ 1,000 ;; In one hour: `1500 ÷ 3 = 500`. In two hours: `500 × 2 = 1000`.
+m3 ;; Three people share a capital of 75,000 pounds in the ratio 4 : 5 : 6. How much did each one pay? ;; *20,000 , 25,000 , 30,000 ~ 15,000 , 25,000 , 35,000 ~ 25,000 , 25,000 , 25,000 ~ 18,750 , 25,000 , 31,250 ;; There are 15 parts, and one part is `75000 ÷ 15 = 5000`. Multiply by 4, 5 and 6. Check: the total must be 75,000.
+f1 ;; If `x/15 = 12/30`, then x = ... ;; 6 ;; `x = 15 × 12 ÷ 30 = 6`.
+f1 ;; A person writes 150 words in 30 minutes. In two hours he writes ... words. ;; 600 ;; Two hours = 120 minutes, which is 4 times 30 minutes, so `150 × 4 = 600`. Always use the same unit first.
+f3 ;; If `(N − 2)/3 = 3/18`, then N = ... ;; 2.5 ~ 5/2 ~ 2 1/2 ;; `18(N − 2) = 9`, so `N − 2 = 0.5` and `N = 2.5`.
+f3 ;; If the quantities a , 2 , 5 and b are proportional, then a × b = ... ;; 10 ;; `a/2 = 5/b`, so by cross multiplication `a × b = 2 × 5 = 10`. You don't need to know a or b separately.
+## Unit 1: Ratio & numbers | Scale drawing | مقياس الرسم
+? How can the whole map of Egypt fit on one sheet of paper without changing its shape?
+> **Drawing scale = length in the drawing ÷ real length**. Both must be in **the same unit**.
+> A scale less than 1 is a **reduction** (a map). A scale greater than 1 is an **enlargement** (an insect under a microscope).
+> `1 m = 100 cm` and `1 km = 100,000 cm`.
+m1 ;; If the length in the drawing is 2 cm and the actual length is 6 meters, then the drawing scale is ... ;; 1 : 3 ~ 1 : 30 ~ *1 : 300 ~ 1 : 3000 ;; Convert first: `6 m = 600 cm`. Then `2 : 600 = 1 : 300`. If you chose 1 : 3, you forgot to convert.
+m1 ;; On a map, every 1 cm represents 5 km. If the distance between two villages is 25 km, then the distance on the map in centimeters is ... ;; 3 ~ *5 ~ 10 ~ 15 ;; `25 ÷ 5 = 5 cm`.
+m1 ;; If a drawing scale > 1, then it represents ... ;; *magnification ~ minimization ;; Greater than 1 means the drawing is bigger than the real object: magnification.
+m1 ;; Which of the following drawing scales expresses magnification? ;; 1 : 700 ~ *7,000 : 1 ~ 1 : 500 ~ 1 : 7,000 ;; The first number (drawing) is greater than the second (real length), so it is an enlargement.
+m2 ;; If the scale of a map is 1 : 600,000, then each 1 cm on the map represents ... km. ;; 0.6 ~ *6 ~ 60 ~ 600 ;; `600,000 cm ÷ 100,000 = 6 km`.
+m3 ;; A butterfly has a real length of 3 cm. Its length in a picture is 3 meters. Find the drawing scale. ;; 1 : 300 ~ *100 : 1 ~ 1 : 100 ~ 3 : 1 ;; Drawing: `3 m = 300 cm`. Real length: `3 cm`. So `300 : 3 = 100 : 1`. The picture is bigger than the butterfly, so the scale must be an enlargement. ;; !نموذج الإجابة كاتب 1:300، وده تصغير وماينفعش لأن الصورة أكبر من الفراشة.
+f2 ;; The scale of a map is 1 : 300,000 and the real distance between two cities is 18,000 meters. Find the distance on the map in cm. ;; 6 ~ 6 cm ;; `18,000 m = 1,800,000 cm`, and `1,800,000 ÷ 300,000 = 6 cm`.
+f2 ;; If the real length is 30 meters and the scale is 1 : 10,000, then the length in the drawing is ... cm. ;; 0.3 ~ .3 ;; `30 m = 3000 cm`, and `3000 ÷ 10,000 = 0.3 cm`.
+m2 ;; The length of an insect in an enlarged picture is 12 cm and its real length is 3 mm. The scale of the picture is ... ;; 4 : 1 ~ *40 : 1 ~ 1 : 40 ~ 120 : 1 ;; `12 cm = 120 mm`, and `120 : 3 = 40 : 1`. ;; !نموذج الإجابة كاتب 120:1 ونسي يقسم على 3.
+## Unit 1: Ratio & numbers | Percentage applications | تطبيقات النسبة المئوية
+? With a 40% discount, what percentage do you actually pay? Knowing this saves you half the work.
+> **After a 20% discount** you pay `80%` of the price. **After a 20% increase** you pay `120%`.
+> **Rate of increase = increase ÷ original price × 100**. Always divide by the **original** price.
+m2 ;; If the price of a blender increases from 700 LE to 840 LE, then the rate of increase is ... ;; 10% ~ 15% ~ 18% ~ *20% ;; Increase: `840 − 700 = 140`, and `140 ÷ 700 = 20%`. Divide by the old price, not the new one.
+m2 ;; Manar deposited 50,000 pounds in a bank with an annual interest rate of 18%. The total amount she will receive after one year is ... pounds. ;; 9,000 ~ *59,000 ~ 41,000 ~ 68,000 ;; Interest: `50,000 × 18% = 9,000`. Total: `59,000`. The question asks for the total, not only the interest.
+m1 ;; A television costs 12,000 LE. After a 20% discount, its price becomes ... ;; 2,400 LE ~ *9,600 LE ~ 14,400 LE ~ 12,020 LE ;; You pay 80%: `12,000 × 0.8 = 9,600`. (2,400 is only the discount.)
+f1 ;; An item costs 320 pounds. After a 40% discount, its price is ... pounds. ;; 192 ;; You pay 60%: `320 × 0.6 = 192`.
+## Unit 1: Ratio & numbers | Sets | المجموعات
+? Think of your friends at school and your friends at the club. Who is in both groups? That is exactly an intersection.
+> **∈** links an **element** to a set: `7 ∈ {5, 4, 7}`. **⊂** links a **set** to a set: `{3} ⊂ {2, 3}`.
+> **∩ intersection** = only the common elements. **∪ union** = all the elements, without repeating.
+> **∅** is a subset of every set. A set with n elements has `2ⁿ` subsets.
+m1 ;; {3} ... {2 , 3 , 4 , 6} ;; ∈ ~ *⊂ ~ ∉ ~ ⊄ ;; `{3}` has braces, so it is a set and we use ⊂. Its element 3 is in the other set.
+m1 ;; 7 ... {5 , 4 , 7} ;; *∈ ~ ⊂ ~ ∉ ~ ⊄ ;; 7 has no braces, so it is an element and we use ∈.
+m2 ;; {3} ... {6 , 2 , 33} ;; ∈ ~ ⊂ ~ ∉ ~ *⊄ ;; 33 is a different number from 3, so `{3}` is not a subset.
+m1 ;; If the sets A and B are disjoint, then A ∩ B = ... ;; A ~ B ~ *∅ ~ otherwise ;; Disjoint sets have no common elements, so their intersection is empty.
+m2 ;; ∅ ... {6 , 2} ;; ∈ ~ *⊂ ~ ∉ ~ ⊄ ;; The empty set is a subset of every set.
+m2 ;; If A = {2 , 3 , 4}, the number of all subsets of A is ... ;; 4 ~ 6 ~ *8 ~ 16 ;; There are 3 elements, so `2³ = 8`.
+f2 ;; If x ∈ {2 , 5} ∩ {5 , 7 , 8}, then x = ... ;; 5 ;; The only element in both sets is 5. ;; !الاختيارات في الورقة (4، 6، 8، 16) مافيهاش الإجابة الصحيحة 5، فخليناه سؤال إكمال.
+m2 ;; If {x + 1 , 5} = {7 , 5}, then x = ... ;; 4 ~ 5 ~ *6 ~ 7 ;; The sets are equal, so `x + 1 = 7` and `x = 6`.
+f2 ;; If {3 , 1 , x} = {5 , y , 3}, find x + y. ;; 6 ;; Find the missing element on each side: `x = 5` and `y = 1`. The sum is 6.
+m1 ;; [[venn]]From the Venn diagram, A ∩ B = ... ;; *{6} ~ {1 , 4} ~ {3 , 5} ~ {1 , 3 , 4 , 5 , 6} ;; The intersection is the shared region in the middle. It contains only 6.
+m2 ;; [[venn]]From the Venn diagram, A = ... ;; {1 , 4} ~ *{1 , 4 , 6} ~ {6} ~ {3 , 5 , 6} ;; Take the whole circle A, including the shared part. A common mistake is to forget the 6.
+m2 ;; [[venn]]From the Venn diagram, A ∪ B = ... ;; {6} ~ {1 , 4 , 6} ~ *{1 , 3 , 4 , 5 , 6} ~ {3 , 5 , 6} ;; The union is everything in both circles. Write each element once.
+m2 ;; A = {1 , 5 , 3 , 7}, B = {1 , 2 , 5 , 9}. A ∩ B = ... ;; {1} ~ *{1 , 5} ~ {1 , 2 , 3 , 5 , 7 , 9} ~ ∅ ;; 1 and 5 are in both sets.
+f3 ;; If {1 , 3 , x} = {7 , 1 , y}, then 2x + y = ... ;; 17 ;; `x = 7` and `y = 3`, so `2 × 7 + 3 = 17`.
+## Unit 1: Ratio & numbers | Integers and operations | الأعداد الصحيحة والعمليات
+? If the temperature is 6 below zero and it rises by 6, what is it now?
+> **Additive inverse**: `a + (−a) = 0`. **Absolute value** is the distance from zero, so it is never negative.
+> In multiplication and division, different signs give a negative answer and like signs give a positive one.
+> Work out the brackets first.
+f1 ;; If a = 5 , b = 3, find the value of b (a + b). ;; 24 ;; Brackets first: `5 + 3 = 8`, then `3 × 8 = 24`.
+f2 ;; If a = `7/4`, b = `2/5`, c = `−7/4`, find (a + c) ÷ b. ;; 0 ~ zero ;; `a` and `c` are additive inverses, so their sum is 0. Zero divided by any non-zero number is 0.
+f1 ;; Use the properties of addition to find: −6 + (−13) + 6 ;; -13 ;; Change the order: `−6 + 6 = 0`, which leaves `−13`. Properties make the work shorter.
+m2 ;; −6 + (−13) + 6 = −6 + 6 + (−13). The property used is ... ;; *commutative ~ associative ~ additive identity ~ distributive ;; Only the **order** changed, so it is commutative. If the brackets had moved, it would be associative.
+f1 ;; |15 ÷ (−5)| = ... ;; 3 ;; `15 ÷ (−5) = −3`, and its absolute value is 3.
+m2 ;; Two integers have a product of −25 and a sum of zero. The two numbers are ... ;; *−5 and 5 ~ −25 and 1 ~ 25 and −1 ~ −5 and −5 ;; A sum of zero means they are additive inverses, and `5 × (−5) = −25`.
+## Unit 2: Algebra | Algebraic terms and expressions | الحدود والمقادير الجبرية
+? 2 apples + 4 apples = 6 apples. What about 2 apples + 4 oranges? That is the secret of like terms.
+> **Degree of a term** = the sum of the powers of its variables. The **constant term** has no variable.
+> **Like terms** have the same letters with the same powers. Only like terms can be added. Add the coefficients and **keep the power**.
+m1 ;; The algebraic term `6x²y²` is of ... degree. ;; first ~ second ~ third ~ *fourth ;; Add the powers: `2 + 2 = 4`.
+m1 ;; `2x³ + 4x³` = ... ;; *6x³ ~ 2x⁶ ~ 6x⁶ ~ 8x³ ;; They are like terms: `2 + 4 = 6`, and the power stays the same. Powers change in multiplication only.
+m2 ;; A cube has an edge length of (2b) cm. Its volume is ... cm³. ;; 2b³ ~ 4b³ ~ 4b² ~ *8b³ ;; `(2b)³ = 2³ × b³ = 8b³`. Remember to cube the 2 as well.
+m2 ;; The algebraic term `3xyⁿ` is of the third degree, then n = ... ;; 1 ~ *2 ~ 3 ~ 4 ;; The power of x is 1, so `1 + n = 3` and `n = 2`.
+m1 ;; What is the expression for subtracting (−5) from x? ;; x − 5 ~ 5 − x ~ *x + 5 ~ x − 10 ;; `x − (−5) = x + 5`. Subtracting a negative is adding.
+m1 ;; Which of the following is equal to 7a? ;; *a + 6a ~ 2a + 7a ~ 7a − 2a ~ 5a − 2a ;; `a` means `1a`, and `1 + 6 = 7`.
+m1 ;; The constant term in the expression `2xy + 3y + 5` is ... ;; 2 ~ 3 ~ *5 ~ 1 ;; The constant term is the one with no variable.
+m1 ;; The number of algebraic terms in `3a + 2b − c` is ... ;; 2 ~ *3 ~ 5 ~ 1 ;; Terms are separated by + or −: `3a`, `2b` and `−c`.
+m2 ;; The like term to `a²b` in the expression `b²a − 3ab + 7ba²` is ... ;; b²a ~ −3ab ~ *7ba² ~ none ;; `ba²` is the same as `a²b`, because order does not matter in multiplication. In `b²a` the powers are swapped.
+m1 ;; a + a + a = ... ;; a³ ~ *3a ~ 6a ~ 3b ;; Adding a three times gives `3a`. But `a × a × a` is `a³`.
+f1 ;; The value of the expression (4x − 10) at x = −1 is ... ;; -14 ;; `4 × (−1) − 10 = −4 − 10 = −14`.
+f1 ;; The number which is equal to its additive inverse is ... ;; 0 ~ zero ;; Only zero works: `0 = −0`.
+m2 ;; The result of subtracting (−3a) from 2a is ... ;; −a ~ *5a ~ −5a ~ a ;; `2a − (−3a) = 2a + 3a = 5a`. Write what comes after "from" first.
+f1 ;; The multiplicative identity is ... ;; 1 ~ one ;; Any number multiplied by 1 stays the same. (The additive identity is 0.)
+m3 ;; Simplify: `3x² + 2xy + 9xy − 5x² − 4xy` ;; *−2x² + 7xy ~ 8x² + 7xy ~ −2x² + 15xy ~ 5x²y ;; `3x² − 5x² = −2x²`, and `2 + 9 − 4 = 7`, which gives `7xy`.
+## Unit 2: Algebra | Solving equations | حل المعادلات
+? An equation is a balance. Whatever you do to one side, you must do to the other.
+> Open the brackets, move the variables to one side and the numbers to the other, then divide by the coefficient.
+> **Always check**: put your answer back into the original equation.
+> `N` is the set of natural numbers (0, 1, 2 ...). `Q` also includes fractions.
+f2 ;; The solution of 2(3x − 1) = 10 in N is x = ... ;; 2 ~ {2} ;; Divide by 2: `3x − 1 = 5`, so `3x = 6` and `x = 2`.
+f1 ;; Solve in Q: 3(x − 5) = −18 , x = ... ;; -1 ~ {-1} ;; Divide by 3: `x − 5 = −6`, so `x = −1`.
+f2 ;; Solve in Q: 3(x − 1) + 4 = 3 , x = ... ;; 2/3 ~ {2/3} ;; `3x − 3 + 4 = 3`, so `3x = 2` and `x = 2/3`.
+f2 ;; Solve in Q: 4(x − 3) = 2(x + 4) , x = ... ;; 10 ~ {10} ;; `4x − 12 = 2x + 8`, so `2x = 20` and `x = 10`.
+f3 ;; Solve in Q: 5(x − 3) = 2(x − 1) , x = ... (write a fraction) ;; 13/3 ~ {13/3} ~ 4 1/3 ;; `5x − 15 = 2x − 2`, so `3x = 13` and `x = 13/3`.
+m3 ;; Two natural numbers: one is three times the other and their sum is 60. The numbers are ... ;; *15 and 45 ~ 20 and 40 ~ 10 and 50 ~ 12 and 48 ;; Let the smaller number be `x` and the larger `3x`: `4x = 60`, so `x = 15` and the other number is 45.
+## Unit 3: Geometry | Angles and parallel lines | الزوايا والتوازي
+? When you close a pair of scissors, why do the two opposite angles shrink by the same amount?
+> **Complementary** angles add up to 90°, **supplementary** angles to 180°, and angles **around a point** to 360°.
+> **Vertically opposite** angles are equal.
+> With parallel lines: **alternate** angles (Z) are equal, **corresponding** angles (F) are equal, and **co-interior** angles (C) add up to 180°.
+m1 ;; If a straight line intersects two parallel lines, then any two alternate angles are ... ;; supplementary ~ *equal in measure ~ complementary ;; Alternate angles make a Z shape, and they are equal.
+m1 ;; What is the type of the angle that supplements an obtuse angle? ;; obtuse ~ *acute ~ right ;; An obtuse angle is more than 90°, so what is left to reach 180° is less than 90°.
+m2 ;; What is the type of the angle that complements a right angle? ;; *zero ~ acute ~ right ;; `90° − 90° = 0°`.
+m1 ;; The sum of the accumulative angles around a point is ... ;; 180° ~ 90° ~ *360° ;; One full turn is 360°.
+m1 ;; The measure of the angle vertically opposite to an angle of 75° is ... ;; *75° ~ 105° ~ 15° ;; Vertically opposite angles are equal.
+m1 ;; What is the type of the angle that supplements a right angle? ;; *right ~ zero ~ straight ;; `180° − 90° = 90°`.
+m1 ;; The angle of measure 80° supplements an angle of measure ... ;; 60° ~ 150° ~ 120° ~ *100° ;; `180° − 80° = 100°`.
+m1 ;; The angle of measure 65° complements an angle of measure ... ;; *25° ~ 115° ~ 35° ~ 90° ;; `90° − 65° = 25°`. (115° is its supplement, not its complement.)
+m2 ;; What is the type of the angle that supplements the straight angle? ;; acute ~ obtuse ~ *zero ~ straight ;; `180° − 180° = 0°`.
+m2 ;; [[cross3x]]AB ∩ CD = {M}. The value of x is ... ;; *40 ~ 150 ~ 140 ~ 100 ;; Vertically opposite angles: `3x = 120`, so `x = 40`.
+m2 ;; [[xplus20]]The value of x is ... ;; 12 ~ *30 ~ 50 ~ 70 ;; Vertically opposite angles: `x + 20 = 50`, so `x = 30`.
+f3 ;; [[q3]]Find the value of x. ;; 60 ;; Around the point: `360 − (150 + 90) = 120°`. Then co-interior angles: `x = 180 − 120 = 60°`.
+f3 ;; [[q5a]]AB // CD. Find the value of x. ;; 34 ;; Co-interior angles: `(3x + 10) + 2x = 180`, so `5x = 170` and `x = 34`.
+f2 ;; [[q5c]]Find the value of x. ;; 5 ;; Alternate angles: `5x + 15 = 9x − 5`, so `4x = 20` and `x = 5`.
+f3 ;; [[q5b]]Find the value of x. ;; 56 ;; Around the point: `90 + (2x + 15) + (3x − 25) = 360`, so `5x = 280` and `x = 56`.
+f2 ;; [[q5d]]Find the value of x. ;; 40 ;; Vertically opposite angles: `2x = 80`, so `x = 40`.
+f3 ;; [[q5e]]Find the value of x. ;; 24 ;; Around the point: `3x + 3x + 3x + 6x = 15x = 360`, so `x = 24`.
+f3 ;; [[q11]]AB // CD and EF // CD, m(∠A) = 42°, m(∠C) = 117°. Find m(∠AEC). ;; 105 ;; `∠AEF = 42°` (alternate) and `∠FEC = 180 − 117 = 63°` (co-interior). Add them: 105°.
+f2 ;; [[q12]]The two lines are parallel. Find the value of x. ;; 17 ;; Alternate exterior angles are equal: `3x − 1 = 50`, so `x = 17`.
+## Unit 3: Geometry | Triangles | المثلثات
+? Can you build a triangle from sticks of length 2, 3 and 7? Try it with pencils.
+> The angles of a triangle add up to **180°**.
+> An **exterior angle** = the sum of the two opposite interior angles = 180° − the angle next to it.
+> **Triangle inequality**: the sum of any two sides is **greater than** the third. Quick test: compare the two short sides with the long one.
+m1 ;; The sum of 2 angles of a triangle is 120°. What is the measure of the third angle? ;; *60° ~ 120° ~ 80° ;; `180° − 120° = 60°`.
+m1 ;; Which of the following can be the side lengths of a triangle? ;; 2 , 3 , 7 ~ *2 , 4 , 5 ~ 3 , 3 , 8 ;; `2 + 4 = 6 > 5`, so it works. In the other sets, the two short sides are too short.
+m1 ;; [[ext110]]What is the value of x? ;; *40 ~ 180 ~ 60 ;; The exterior angle equals the two opposite interior angles: `110 = x + 70`, so `x = 40`.
+m2 ;; The lengths of two sides of an isosceles triangle are 4 and 8. What is the length of the third side? ;; 4 ~ *8 ~ 6 ;; If the third side were 4, then `4 + 4 = 8` is not greater than 8, so no triangle is possible. It must be 8.
+m1 ;; If the sum of two angles in a triangle is 130°, then the third angle is ... ;; 20° ~ 30° ~ *50° ~ 60° ;; `180° − 130° = 50°`.
+m1 ;; In triangle ABC, m(∠A) + m(∠B) = 110°. m(∠C) = ... ;; 110° ~ 90° ~ *70° ~ 55° ;; `180° − 110° = 70°`.
+m3 ;; Two angles in a triangle are 30° and 70°. Which of the following cannot be an exterior angle of the triangle? ;; 150° ~ *130° ~ 110° ~ 100° ;; The third angle is 80°. The exterior angles are `180 − 30 = 150`, `180 − 70 = 110` and `180 − 80 = 100`. So 130° is impossible.
+m2 ;; Which of the following cannot be the side lengths of a triangle? ;; 4 , 7 , 7 cm ~ *3 , 4 , 7 cm ~ 7 , 7 , 7 cm ~ 9 , 7 , 5 cm ;; `3 + 4 = 7` is equal, not greater, so the two sides would lie flat on the third.
+m1 ;; The sum of the lengths of any two sides in a triangle is ... the length of the third side. ;; smaller than ~ *greater than ~ equal to ~ half ;; This is the triangle inequality.
+m1 ;; The sum of the interior angles of a triangle equals the measure of ... ;; a right angle ~ *a straight angle ~ an acute angle ~ a reflex angle ;; The sum is 180°, which is a straight angle.
+f2 ;; [[q2]]Find the value of x. ;; 21 ;; `(3x+4) + (4x−8) + (2x−5) = 180`, so `9x − 9 = 180` and `x = 21`.
+f3 ;; In triangle ABC, AB = 5 cm and BC = 3 cm. How many integers can be the length of AC? ;; 5 ;; `5 − 3 < AC < 5 + 3`, so AC is between 2 and 8: 3, 4, 5, 6, 7. That is five integers.
+f3 ;; In triangle ABC, AB = 5 cm and BC = 3 cm. The smallest possible integer length of AC is ... cm. ;; 3 ~ 3 cm ;; AC must be greater than `5 − 3 = 2`, and the smallest integer greater than 2 is 3.
+f3 ;; [[q10]]DE // CB, m(∠D) = 73°, m(∠C) = 42°. Find x. ;; 65 ;; `∠B = 73°` (alternate angles), so `x = 180 − (73 + 42) = 65°`.
+## Unit 3: Geometry | Quadrilaterals and polygons | الرباعيات والمضلعات
+? Why are honeycombs made of hexagons and floor tiles of squares? Because their angles close up to 360° with no gaps.
+> Sum of interior angles = `(n − 2) × 180°`. The exterior angles always add up to **360°**.
+> A **rectangle** has equal diagonals, a **rhombus** has perpendicular diagonals, and a **square** has both.
+> In a parallelogram, consecutive angles add up to 180°, opposite angles are equal, and the diagonals bisect each other.
+m1 ;; The diagonals of a rectangle are ... ;; perpendicular ~ *equal in length ~ equal and perpendicular ~ bisectors of the interior angles ;; They are only equal. If they were also perpendicular, it would be a square.
+m1 ;; The diagonals of a square are ... ;; only perpendicular ~ only equal in length ~ *perpendicular and equal in length ~ neither ;; A square has the properties of both a rectangle and a rhombus.
+m1 ;; In which set do all the shapes have equal sides? ;; {square , rectangle} ~ {trapezium , rhombus} ~ *{square , rhombus} ~ {rectangle , rhombus} ;; Only the square and the rhombus have four equal sides.
+m2 ;; ABCD is a parallelogram in which AC = BD and AC ⊥ BD. Then ABCD is ... ;; a trapezium ~ a rhombus ~ a rectangle ~ *a square ;; Equal diagonals (rectangle) + perpendicular diagonals (rhombus) = square.
+m1 ;; The sum of the interior angles of a quadrilateral equals ... ;; *360° ~ 180° ~ 90° ~ 540° ;; `(4 − 2) × 180 = 360°`.
+m1 ;; The ... is a quadrilateral that has only two parallel sides. ;; rectangle ~ *trapezium ~ square ~ rhombus ;; A trapezium has only one pair of parallel sides.
+m1 ;; The sum of each 2 consecutive angles in a parallelogram equals ... ;; 360° ~ *180° ~ 90° ~ 540° ;; They are co-interior angles between two parallel sides.
+m2 ;; The ... is a parallelogram whose diagonals are equal, perpendicular and bisect its interior angles. ;; rectangle ~ trapezium ~ *square ~ rhombus ;; All three properties together describe a square.
+f1 ;; ABCD is a parallelogram and m(∠B) = 120°. Find m(∠A). ;; 60 ;; Consecutive angles: `180 − 120 = 60°`. Angle C is also 60°.
+f3 ;; [[q8]]DE // BC, m(∠A) = 130°, m(∠B) = 90°. Find m(∠E). ;; 140 ;; A pentagon has 540°, and `∠C + ∠D = 180°`. So `540 − (130 + 90 + 180) = 140°`.
+f3 ;; [[q9]]Find the value of x. ;; 25 ;; `∠ECF = 60°`, and the opposite angle `∠DCB = 60°`. So `3x + 5x + 4x + 60 = 360` and `x = 25`.
+f2 ;; [[q13]]m(∠A) = m(∠B). Find m(∠C). ;; 110 ;; `x = 2x − 70`, so `x = 70`, and `∠C = 180 − 70 = 110°`.
+f3 ;; [[q14]]ABCD is a rhombus. Find m(∠C). ;; 118 ;; `DC = BC`, so the triangle is isosceles with two angles of 31°. Then `180 − 62 = 118°`.
+f2 ;; ABCD is a quadrilateral where m(∠A) = m(∠B) = 50° and m(∠C) = 70°. Find m(∠D). ;; 190 ;; `360 − (50 + 50 + 70) = 190°`.
+m2 ;; A quadrilateral has an interior angle of 190°. It is ... ;; convex ~ *concave ~ regular ~ a parallelogram ;; Any interior angle greater than 180° makes the shape concave.
+f1 ;; ABCDEF is a regular hexagon. The measure of its exterior angle at E is ... ;; 60 ;; `360 ÷ 6 = 60°`.
+f2 ;; A regular polygon has an interior angle of 144°. The number of its sides is ... ;; 10 ;; Exterior angle: `180 − 144 = 36°`. Number of sides: `360 ÷ 36 = 10`.
+f3 ;; [[q18]]Find the value of x. ;; 35 ;; One interior angle is `180 − 55 = 125`. A hexagon has 720°, so the missing angle is `720 − (130+135+120+100+125) = 110`. Then `2x = 70` and `x = 35`.
+f2 ;; [[q20]]ABCDE is a regular pentagon. Find the value of x. ;; 24 ;; Exterior angle: `360 ÷ 5 = 72`, so `3x = 72` and `x = 24`.
+f3 ;; [[q21]]Find the value of x. ;; 44 ;; A pentagon has 540°: `12x + 12 = 540`, so `x = 44`.
+m2 ;; How many axes of symmetry does a parallelogram have? ;; *0 ~ 1 ~ 2 ~ 4 ;; However you fold it, the two halves do not match. Try it with paper!
+m1 ;; How many axes of symmetry does a square have? ;; 1 ~ 2 ~ *4 ~ 0 ;; The two diagonals and the two middle lines.
+m2 ;; How many axes of symmetry does a rectangle have? ;; 4 ~ *2 ~ 1 ~ 0 ;; Only two lines. The diagonal of a rectangle is **not** an axis of symmetry. This is a very common mistake.
+m1 ;; How many axes of symmetry does a regular hexagon have? ;; 3 ~ 4 ~ *6 ~ 12 ;; A regular polygon has as many axes of symmetry as sides.
+m2 ;; How many axes of symmetry does a rhombus have? ;; *2 ~ 4 ~ 0 ~ 1 ;; Only its two diagonals.
+m1 ;; How many axes of symmetry does an isosceles triangle have? ;; 0 ~ *1 ~ 2 ~ 3 ;; One line, from the vertex to the middle of the base.
+## Unit 3: Geometry | Coordinate plane | المستوى الإحداثي
+? GPS finds you anywhere on Earth with only two numbers. How can two numbers be enough?
+> Quadrants: 1 `(+,+)` , 2 `(−,+)` , 3 `(−,−)` , 4 `(+,−)`.
+> On the X-axis `y = 0`. On the Y-axis `x = 0`.
+> **Midpoint** = the average of the x values and the average of the y values. **Projection on the X-axis**: make y = 0.
+m1 ;; In which quadrant is the point (3, −4)? ;; 1st ~ 2nd ~ 3rd ~ *4th ;; `(+,−)` is the fourth quadrant.
+m1 ;; The point (−6, 0) is located ... ;; in the 1st quadrant ~ on the Y-axis ~ *on the X-axis ~ in the 4th quadrant ;; `y = 0`, so it is on the X-axis.
+m1 ;; Which of the following points does not lie on the Y-axis? ;; (0, −5) ~ *(3, 0) ~ (0, 0) ~ (0, 2) ;; On the Y-axis x must be 0. The origin is on both axes.
+m2 ;; If the point (3, k − 2) lies on the X-axis, then k = ... ;; −3 ~ −2 ~ *2 ~ 3 ;; On the X-axis: `k − 2 = 0`, so `k = 2`.
+m1 ;; The projection of the point (−3, 5) on the X-axis is ... ;; (0, 5) ~ *(−3, 0) ~ (3, −5) ~ (−3, 5) ;; Make `y = 0` and keep x as it is.
+m1 ;; The projection of the point (−3, 5) on the Y-axis is ... ;; *(0, 5) ~ (−3, 0) ~ (3, −5) ~ (−3, 5) ;; Make `x = 0` and keep y as it is.
+m3 ;; If the point (a, b) is in the 3rd quadrant, then the point (−2a, b − 6) lies in the ... ;; 1st quadrant ~ 2nd quadrant ~ 3rd quadrant ~ *4th quadrant ;; `a` and `b` are negative. So `−2a` is positive and `b − 6` stays negative: `(+,−)` is the fourth quadrant.
+f1 ;; The projection of the point (5, 3) on the X-axis is ... ;; (5,0) ~ 5,0 ;; `y = 0`, so the point is `(5, 0)`.
+f1 ;; The projection of the point (4, 3) on the Y-axis is ... ;; (0,3) ~ 0,3 ;; `x = 0`, so the point is `(0, 3)`.
+f1 ;; If A(3, 3) and B(3, −3), the midpoint of AB is ... ;; (3,0) ~ 3,0 ;; `(3+3)/2 = 3` and `(3−3)/2 = 0`.
+m3 ;; ABCD is a parallelogram: A(−1, 1), B(2, 4), D(4, 1). The intersection point of its diagonals is ... ;; *(3, 2.5) ~ (0.5, 2.5) ~ (1.5, 1) ~ (6, 5) ;; The diagonals bisect each other, so the point is the midpoint of BD: `((2+4)/2 , (4+1)/2) = (3, 2.5)`.
+m3 ;; ABCD is a parallelogram: A(−1, 1), B(2, 4), D(4, 1). Vertex C is ... ;; (5, 5) ~ *(7, 4) ~ (3, 2.5) ~ (1, −2) ;; The midpoint of AC is also `(3, 2.5)`: `(−1 + x)/2 = 3` gives `x = 7`, and `(1 + y)/2 = 2.5` gives `y = 4`.
+f3 ;; M(4, 3) is the midpoint of AB where A(X, 5) and B(2, Y). Find X + Y. ;; 7 ;; `(X + 2)/2 = 4` gives `X = 6`, and `(5 + Y)/2 = 3` gives `Y = 1`. The sum is 7.
+## Unit 4: Statistics | Mean, median, mode and charts | الإحصاء وتمثيل البيانات
+? Nine people have 100 pounds each and one has a million. Does the average describe them fairly?
+> **Mean** = sum ÷ number of values. **Median** = the middle value after ordering (for an even count, average the two middle values). **Mode** = the most frequent value. **Range** = largest − smallest.
+> Angle of a pie sector = `part ÷ whole × 360°`.
+> **Stem and leaf**: `1 | 2` means 12.
+m1 ;; The mode of the values 1 , 9 , 1 , 3 , 1 , 3 is ... ;; *1 ~ 3 ~ 8 ~ 9 ;; 1 appears three times, more than any other value.
+m1 ;; The easiest way to find the first quartile and the third quartile is to use a ... ;; *box plot ~ histogram ~ dot plot ~ bar graph ;; The box starts at Q1 and ends at Q3.
+m1 ;; If the range of a set of values is 16 and the minimum value is 8, then the maximum value is ... ;; 16 ~ 8 ~ 32 ~ *24 ;; `largest − 8 = 16`, so the largest value is 24.
+m1 ;; If the sum of 5 numbers is 90, then their arithmetic mean is ... ;; 8 ~ 10 ~ 16 ~ *18 ;; `90 ÷ 5 = 18`.
+m3 ;; [[stem1]]What is the median? ;; 16 ~ 20 ~ 17 ~ *18 ;; There are 20 values (even). The 10th is 16 and the 11th is 20, so their average is 18.
+m2 ;; [[drinks]]When representing the table in a pie chart, the central angle of the tea sector is ... ;; 240° ~ 150° ~ *210° ~ 120° ;; The total is 600, and `350 ÷ 600 × 360 = 210°`.
+m2 ;; [[stem2]]What is the median? ;; 12 ~ *13 ~ 14 ~ 15 ;; There are 15 values, so the median is the 8th value: 13.
+m2 ;; [[stem2]]The range of these values is ... ;; 10 ~ 13 ~ *20 ~ 15 ;; `27 − 7 = 20`.
+m2 ;; [[pie]]The chart shows 500 athletes. The number of students who play football is ... ;; 40 ~ 150 ~ 80 ~ *200 ;; Football = `100 − (25 + 15 + 20) = 40%`, and `40% × 500 = 200`.
+f1 ;; [[stem3]]The mode is ... ;; 42 ;; Leaf 2 appears three times with stem 4, which is 42.
+f2 ;; [[stem3]]The median is ... ;; 42 ;; There are 11 values, so the median is the 6th value: 42.
+f1 ;; [[stem3]]The range is ... ;; 16 ;; `54 − 38 = 16`.
+f3 ;; [[mass]]Find the arithmetic mean of the masses (kg). ;; 74.35 ;; Multiply each mass by its frequency and add: 1487. Then divide by the total frequency 20 to get 74.35.
+f1 ;; Favorite sports: Handball 15%, Basketball 25%, Football 45%, Volleyball ...% ;; 15 ~ 15% ;; `100 − (15 + 25 + 45) = 15%`.
+f2 ;; Football is 45% of a survey. Its central angle in the pie chart is ...° ;; 162 ;; `45% × 360 = 162°`.
