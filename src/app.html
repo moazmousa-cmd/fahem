@@ -49,6 +49,9 @@ dialog{border:0;border-radius:24px;padding:22px;width:min(94vw,440px);max-height
 #toast{position:fixed;inset:auto 16px 20px;margin:auto;width:fit-content;max-width:90vw;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 18px;z-index:99;opacity:0;pointer-events:none;transition:opacity .2s}#toast.on{opacity:1}
 .nxt{justify-self:center;display:grid;place-items:center;width:96px;min-height:72px!important;min-width:96px!important;border-radius:24px;margin:auto}.pk{display:grid;gap:12px}.pk button{padding:8px;background:var(--card);border:2px solid var(--line);color:var(--ink);border-radius:22px;display:grid;gap:4px;justify-items:center;font-size:22px}.pk svg{max-width:min(54vw,240px)}.pk.two{grid-template-columns:1fr 1fr}.pk.two span{display:flex}
 .wp{width:150px;margin:auto}.wp svg{display:block;width:100%;overflow:visible}.slots,.tiles{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;direction:rtl}.slots span,.tiles button{min-width:72px;min-height:80px;display:grid;place-items:center;border-radius:18px;font:700 40px/1.7 Tahoma,"Readex Pro",sans-serif}.slots span{border:3px dashed var(--line);color:#0000}.slots span.in{border:3px solid var(--sun);background:#fff2c9;color:#1c1a2b}.slots .big{min-width:200px;font-size:52px}.tiles button{background:var(--al);color:var(--at)}.tiles .nxt{background:var(--a)}.tiles.col{display:grid;gap:12px}.tiles .yes{background:var(--okb);color:var(--ok);opacity:1!important}.wig{animation:wig .35s}@keyframes wig{25%{transform:translateX(8px)}75%{transform:translateX(-8px)}}
+.fb.hi bdi.c{background:#fff9}.fb.hi summary::before{color:inherit}.wide{max-width:1240px}.sh{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);align-items:start}@media(min-width:960px){.sh{grid-template-columns:repeat(2,minmax(0,1fr))}}.sh article{display:grid;gap:12px;scroll-margin-top:70px}.sh .qt{font-size:19px}.sh input,.sh textarea{font-size:18px;min-height:52px}.sh textarea{min-height:92px}.sh .qnm{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;background:var(--a);color:#fff;font-size:17px}.sh .ch{justify-self:start}.sh .xp:empty{display:none}.sh .fb,.how{font-size:17px}.sh .fb .m{color:inherit;opacity:.85}.sh ol,.how ol{margin:0;padding-inline-start:24px;display:grid;gap:6px}.sh hr{border:0;border-top:1px solid #0002;width:100%;margin:2px 0}.how{background:var(--al);color:var(--ink);border-radius:14px;padding:14px;display:grid;gap:8px}.sh .op button:disabled{opacity:.75}
+.bar2{position:sticky;bottom:0;z-index:4;display:flex;gap:14px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:20px 20px 0 0;padding:10px 16px;margin-top:18px}.bar2 .p{font-size:18px;min-height:50px}.rvb{display:block;border:2px solid var(--a);padding:18px}.rvb h3{font-size:22px}.prt{border-top:1px solid var(--line);padding-top:10px}
+@media(max-height:480px){header{position:static}.bar2{padding:4px 12px}}
 </style></head><body>
 <div id="app"><p class="w" style="padding-top:40px">بيفتح منصة فاهم…</p></div><dialog id="dlg"></dialog><div id="toast" role="status"></div>
 <script src="config.js"></script>
@@ -154,9 +157,9 @@ const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
 const wire=(r=app)=>$$('[data-go]',r).forEach(b=>b.onclick=()=>go(b.dataset.go));
 const ICON={math:'2+x',sci:'H₂O',eng:'Aa',ar:'ض',rel:'<svg width="34" height="34" viewBox="0 0 34 34"><path d="M22 4a14 14 0 1 0 8 20A12 12 0 0 1 22 4z" fill="#fff"/></svg>'},icon=s=>{const k=Object.keys(ICON).find(k=>s.id.endsWith('-'+k));return k?ICON[k]:esc((s.ar||s.en)[0])};
 function route(){if(!me)return login();const h=location.hash.slice(1)||'home';
- if(h!=='run'&&sess&&!sess.done&&sess.mode==='exam')LS.set('cur_'+me.id,pack());
+ if(h!=='run'&&sess&&!sess.done&&sess.mode!=='practice')LS.set('cur_'+me.id,pack());
  if(me.r==='p')return h.startsWith('pv-')?story(h.slice(3)):parent(h);
- if(h==='run')return sess?(sess.done?result():ask()):go('home');
+ if(h==='run')return sess?(sess.mode==='sheet'?sheet():sess.done?result():ask()):go('home');if(h.startsWith('r-'))return revision(h);
  if(h.startsWith('v-'))return story(h.slice(2));if(h.startsWith('s-'))return subject(h.slice(2));if(h.startsWith('l-'))return lesson(h.slice(2));home()}
 addEventListener('hashchange',route);
 
@@ -170,20 +173,21 @@ function home(){const u=me.id,d=due(u),L=logs(u),days=new Set(L.map(x=>dk(x.u)))
  ${(x=>x?`<div style="margin-top:14px">${x}</div>`:'')(taleCard())}
  <h2 class="un" style="margin-bottom:12px">موادي</h2><div class="g g2">${all.map(s=>{const q=lessons(s.id).flatMap(l=>qsOf(l.id)),m=mastery(u,q);return`<button class="sub" data-go="s-${esc(s.id)}"><span class="ic">${icon(s)}</span><span><h3>${esc(nm(s))}</h3><span class="m">الدروس: ${lessons(s.id).length} · الأسئلة: ${q.length} · أتقنتَ ${m}%</span><span class="bar" style="display:block;margin-top:6px"><i style="width:${m}%"></i></span></span></button>`}).join('')||'<p>لا توجد مواد لهذا الصف بعد. يستطيع ولي الأمر أن يضيفها.</p>'}</div>`);
  $('#rev')&&($('#rev').onclick=()=>start({mode:'practice',title:'مراجعة الأسئلة السابقة',qs:d.slice(0,10),fixed:1}));
- $('#res')&&($('#res').onclick=()=>{sess={...cur,qs:cur.ids.map(i=>C.Q.get(i)).filter(Boolean)};go('run')})}
+ $('#res')&&($('#res').onclick=()=>resume(cur))}
 const units=ls=>{const m=new Map;for(const l of ls)m.has(l.unit)?m.get(l.unit).push(l):m.set(l.unit,[l]);return m};
-function subject(i){const s=C.S.get(i);if(!s||s.g!=me.g)return go('home');const ls=lessons(i),all=ls.flatMap(l=>qsOf(l.id)).filter(auto),T=TL(s.lang);
- shell(nm(s),`${[...units(ls)].map(([u,x],n)=>`<section${n?' class="un"':''}><div class="row sp"><h2 dir="auto">${esc(u)}</h2>${x.length>1?`<button data-ex="u${n}">${T.unitT}</button>`:''}</div>${x.map(l=>{const m=mastery(me.id,qsOf(l.id));return`<button class="ls" data-go="l-${esc(l.id)}"><span class="ring" style="--p:${m}">${m}%</span><span><b dir="auto">${esc(l.t)}</b><br><span class="m">${s.lang==='en'?'':esc(l.ta)+' · '}${T.qn(qsOf(l.id).length)}</span></span></button>`}).join('')}</section>`).join('')}
- <section class="hero un"><h2>${T.final}</h2><p>${T.finalP}</p><div class="row">${[10,20,40].filter((n,k)=>!k||n<=all.length).map(n=>`<button class="${n===20?'p':''}" data-ex="${n}">${T.qn(Math.min(n,all.length))}</button>`).join('')}</div></section>`,'home',s.lang);
- const us=[...units(ls)];$$('[data-ex]').forEach(b=>b.onclick=()=>{const e=b.dataset.ex;e[0]==='u'?exam(us[+e.slice(1)][0],us[+e.slice(1)][1].flatMap(l=>qsOf(l.id)),12,i):exam(T.final+': '+nm(s),all,+e,i)})}
+function subject(i){const s=C.S.get(i);if(!s||s.g!=me.g)return go('home');const ls=lessons(i),T=TL(s.lang),X=SX[s.lang==='en'?'en':'ar'],G=big();
+ const list=[...units(ls)].map(([u,x],n)=>`<section${n?' class="un"':''}><div class="row sp"><h2 dir="auto">${esc(u)}</h2>${x.length>1&&!G?`<button data-ex="${n}">${T.unitT}</button>`:''}</div>${x.map(l=>{const m=mastery(me.id,qsOf(l.id));return`<button class="ls" data-go="l-${esc(l.id)}"><span class="ring" style="--p:${m}">${m}%</span><span><b dir="auto">${esc(l.t)}</b><br><span class="m">${s.lang==='en'?'':esc(l.ta)+' · '}${T.qn(qsOf(l.id).length)}</span></span></button>`}).join('')}</section>`).join('');
+ const rv=['m','f'].map(k=>`<button class="sub rvb" data-go="r-${esc(i)}-${k}"><h3>${k==='m'?X.mid:X.fin}</h3><span class="m">${X.nl(scope(i,k).length)}</span></button>`).join('');
+ shell(nm(s),`${G?`<section class="hero"><h2>${X.mix}</h2><p>${X.mixP}</p><div class="row"><button class="p" id="mx">${X.start}</button></div></section>`:''}<div class="g g2" style="margin:${G?'14px':'0'} 0 22px">${rv}</div>${G?`<details><summary><b>${X.one}</b></summary><div style="padding-top:10px">${list}</div></details>`:list}`,'home',s.lang);
+ $('#mx')&&($('#mx').onclick=()=>mixSheet(i));const us=[...units(ls)];$$('[data-ex]').forEach(b=>b.onclick=()=>{const[u,x]=us[+b.dataset.ex];exam(u,x.flatMap(l=>qsOf(l.id)),12,i)})}
 function lesson(i){const l=C.L.get(i);if(!l)return go('home');const q=qsOf(i),m=mastery(me.id,q),s=C.S.get(l.s),n=[1,2,3].map(v=>q.filter(x=>x.v===v)),T=TL(s.lang);
  shell(lt(l),`<div class="q" style="gap:20px"><div><h1 dir="auto">${esc(l.t)}</h1><p class="m">${esc(nm(s))} · ${esc(l.unit)}</p></div>${l.hook?`<p class="hook" dir="${dirOf(l.hook)}">${rich(l.hook)}</p>`:''}
- ${l.notes?.length?`<section class="g"><div class="row sp"><h2>${T.idea}</h2>${say&&s.lang==='en'?`<button id="spk">${T.hear}</button>`:''}</div><ul class="notes">${l.notes.map(x=>`<li dir="${dirOf(x)}">${rich(x)}</li>`).join('')}</ul></section>`:''}
+ ${l.notes?.length?`<section class="g"><div class="row sp"><h2>${T.idea}</h2>${say&&s.lang==='en'?`<button id="spk">${T.hear}</button>`:''}</div><ul class="notes">${l.notes.map(x=>`<li dir="${dirOf(x)}">${rich(x)}</li>`).join('')}</ul>${howHtml(l)}</section>`:''}
  ${/^https?:/.test(l.link||'')?`<a href="${esc(l.link)}" target="_blank" rel="noopener">${T.book}</a>`:''}
  <section class="card g"><div class="row sp"><h2>${T.und} ${m}%</h2><span class="m">${T.ans(seen(me.id,q),q.length)}</span></div><div class="bar"><i style="width:${m}%"></i></div>
  <p class="m">${T.lv.slice(1).map((t,k)=>n[k].length?`${t} ${mastery(me.id,n[k])}%`:'').filter(Boolean).join(' · ')}</p>
- <div class="row"><button class="p" id="pr">${seen(me.id,q)?T.cont:T.begin}</button><button id="ex">${T.test}</button></div></section></div>`,'s-'+l.s,s.lang);
- $('#pr').onclick=()=>practice(l);$('#ex').onclick=()=>exam(lt(l),q,10,l.s);$('#spk')&&($('#spk').onclick=()=>speak(l.notes.join('. '),s.lang))}
+ <div class="row">${big()?`<button class="p" id="ws">${SX[s.lang==='en'?'en':'ar'].mix}</button><button id="pr">${seen(me.id,q)?T.cont:T.begin}</button>`:`<button class="p" id="pr">${seen(me.id,q)?T.cont:T.begin}</button><button id="ex">${T.test}</button>`}</div></section></div>`,'s-'+l.s,s.lang);
+ $('#pr').onclick=()=>practice(l);$('#ws')&&($('#ws').onclick=()=>mixSheet(l.s,l.id));$('#ex')&&($('#ex').onclick=()=>exam(lt(l),q,10,l.s));$('#spk')&&($('#spk').onclick=()=>speak(l.notes.join('. '),s.lang))}
 
 /* ============ مواقف وحكايات: اختيار بيكمّل الحكاية، من غير صح وغلط ولا درجات قدام الطالب ============ */
 const tales=g=>STORIES.filter(s=>s.g===(g<5?2:7)),shown=g=>tales(g).filter(s=>!DB.get('extra')['h:'+s.id]?.off);
@@ -216,12 +220,13 @@ function listen(s){let first=true,miss=0;const ord=shuf([0,1,2]),bg=s.id==='a9'?
   $$('[data-r]').forEach(b=>b.onclick=()=>{save({rd:+b.dataset.r,b:miss});toast('برافو عليكي!');go(hm())})};
  const run=i=>see(...s.p[i],()=>i+1<s.p.length?run(i+1):pick());run(0)}
 
+/*SHEET*/
 /* صوت */
 const say=self.speechSynthesis&&self.SpeechSynthesisUtterance;
 function speak(t,l){if(!say)return;if(l!=='en')return;speechSynthesis.cancel();const x=new SpeechSynthesisUtterance(t.replace(/[*`]/g,'').replace(/_+/g,' … ').replace(/\p{Extended_Pictographic}/gu,''));x.lang='en-US';x.rate=.85;speechSynthesis.speak(x)}
 
 /* ============ الجلسات ============ */
-const pack=()=>({mode:sess.mode,title:sess.title,ids:sess.qs.map(q=>q.id),i:sess.i,ans:sess.ans,ord:sess.ord,t0:sess.t0,s:sess.s});
+const pack=()=>({mode:sess.mode,title:sess.title,ids:sess.qs.map(q=>q.id),i:sess.i,ans:sess.ans,ord:sess.ord,t0:sess.t0,s:sess.s,l:sess.l,help:sess.help,ch:sess.ch,rv:sess.rv,part:sess.part});
 function start(o){sess={i:0,ans:{},ord:{},st:[],t0:now(),pool:[],...o};go('run')}
 function practice(l){const p=prog(me.id),q=qsOf(l.id),m=mastery(me.id,q),n=Math.min(me.g<4?8:10,q.length);
  if(!q.length)return toast(TL(langOf({l:l.id})).noQ);
@@ -234,7 +239,7 @@ function exam(t,qs,n,sid){const by={};for(const q of shuf(qs.filter(auto)))(by[q
  pick.sort((a,b)=>a.v-b.v);sess=null;start({mode:'exam',title:t,qs:pick,s:sid})}
 /* المصطلحات: اختيار في الأول، وكتابة لما يتقن */
 function view(q){if(q.k!=='w')return q;const k=sess.mode+q.id;if(sess.ord[k]==='f')return{...q,k:'f'};
- if(!sess.ord[k]){if(sess.mode!=='exam'&&(prog(me.id)['q:'+q.id]?.b||0)>=2&&me.g>3){sess.ord[k]='f';return{...q,k:'f'}}
+ if(!sess.ord[k]){if(sess.mode==='practice'&&(prog(me.id)['q:'+q.id]?.b||0)>=2&&me.g>3){sess.ord[k]='f';return{...q,k:'f'}}
   const s=C.L.get(q.l).s,o=shuf([...new Set([...qsOf(q.l),...shuf(lessons(s).flatMap(l=>qsOf(l.id)))].filter(x=>x.k==='w'&&x.id!==q.id&&!x.a.some(y=>q.a.includes(y))).map(x=>x.a[0]))].slice(0,6)).slice(0,3);sess.ord[k]=shuf([q.a[0],...o])}
  const o=sess.ord[k];return{...q,k:'m',o,a:o.indexOf(q.a[0])}}
 const order=q=>q.k==='m'?(sess.ord['o'+q.id]??=q.o.every(x=>/^[<>=]$/.test(x))?q.o.map((_,i)=>i):shuf(q.o.map((_,i)=>i))):q.k==='o'?(sess.ord['o'+q.id]??=(()=>{let s,n=0;do s=shuf(q.a.map((_,i)=>i));while(s.every((x,i)=>x===i)&&n++<9);return s})()):null;
@@ -248,7 +253,7 @@ function ask(){const s=sess,raw=s.mode==='exam'?s.qs[s.i]:nextQ();if(!raw)return
  shell(s.title,`<div class="q"><div class="seg" role="img" aria-label="${T.q(s.i+1,tot)}">${[...Array(tot)].map((_,i)=>`<i class="${ex?(s.ans[s.qs[i].id]!=null?'d':''):s.st[i]===2?'o':s.st[i]!=null?'x':''}"></i>`).join('')}</div>
  <div class="row sp"><span class="m">${T.q(s.i+1,tot)} · ${kn} · ${T.lv[raw.v]}${raw.x?' · '+T.extra:''}</span>${say&&ltr(raw)?`<button class="t" id="spk">${T.hear}</button>`:''}</div>
  ${qHead(q)}${body}<div id="fb"></div><div class="row" id="act"></div></div>`,'quit',lang);
- $('[data-go=quit]').onclick=()=>{if(ex)LS.set('cur_'+me.id,pack());const t=s.l?'l-'+s.l:s.s?'s-'+s.s:'home';if(!ex&&s.st.length)return finish();sess=null;go(t)};
+ $('[data-go=quit]').onclick=()=>{if(ex)LS.set('cur_'+me.id,pack());const t=s.rv?`r-${s.s}-${s.rv}`:s.l?'l-'+s.l:s.s?'s-'+s.s:'home';if(!ex&&s.st.length)return finish();sess=null;go(t)};
  $('#spk')&&($('#spk').onclick=()=>speak((q.p?q.p+' ':'')+q.q+(q.k==='m'?'. '+wo.map(i=>q.o[i]).join('. '):''),d==='ltr'?'en':'ar'));
  const act=$('#act');let val=ex?s.ans[raw.id]??null:null;
  const read=()=>{if($('#ansF'))val=$('#ansF').value};
@@ -269,12 +274,12 @@ function ask(){const s=sess,raw=s.mode==='exam'?s.qs[s.i]:nextQ();if(!raw)return
 function submit(){const left=sess.qs.filter(q=>sess.ans[q.id]==null||sess.ans[q.id]==='').length;const f=()=>{dlg.close();finish()},T=TL(langOf(sess));dlg.dir=langOf(sess)==='en'?'ltr':'rtl';dlg.onclose=()=>dlg.dir='rtl';if(!left)return finish();dlg.className='';dlg.innerHTML=`<div class="g"><h2>${T.left(left)}</h2><p>${T.leftP}</p><div class="row"><button class="p" id="dn">${T.keep}</button><button id="dy">${T.yes}</button></div></div>`;dlg.showModal();$('#dn').onclick=()=>{dlg.close();const k=sess.qs.findIndex(q=>sess.ans[q.id]==null||sess.ans[q.id]==='');sess.i=k;ask()};$('#dy').onclick=f}
 function finish(){const s=sess;if(s.mode==='exam'){s.res=s.qs.map(q=>{const vq=view(q),a=s.ans[q.id],v=vq.k==='m'?(a==null?-1:vq.o.indexOf(a)):a??(vq.k==='o'?[]:'');const ok=a!=null&&check(vq,v).ok;mark(me.id,q,ok?2:0);return{q,ok,a}});s.sc=s.res.filter(r=>r.ok).length;s.tot=s.qs.length;LS.del('cur_'+me.id)}
  else{if(!s.st.length){sess=null;return go(s.l?'l-'+s.l:'home')}s.sc=s.st.filter(x=>x===2).length;s.tot=s.st.length}
- s.done=1;const lid=s.l||'';DB.put('p_'+me.id,'t:'+id(),{t:s.title,m:s.mode,sc:s.sc,tot:s.tot,sec:Math.min(7200,Math.round((now()-s.t0)/1e3)),s:s.s||C.L.get(lid)?.s||''});result()}
+ s.done=1;if(s.rv&&s.part!=null){const k='r:'+s.s+s.rv,e=prog(me.id)[k];if(e)DB.put('p_'+me.id,k,{ids:e.ids,n:e.n,d:{...e.d,[s.part]:[s.sc,s.tot]}})}const lid=s.l||'';DB.put('p_'+me.id,'t:'+id(),{t:s.title,m:s.mode,sc:s.sc,tot:s.tot,sec:Math.min(7200,Math.round((now()-s.t0)/1e3)),s:s.s||C.L.get(lid)?.s||''});result()}
 function result(){const s=sess,lang=langOf(s)||'ar',T=TL(lang),p=Math.round(100*s.sc/s.tot),msg=T.msg[p>=90?0:p>=75?1:p>=50?2:3];
  let weak=[];if(s.mode==='exam'){const m={};for(const r of s.res){const x=m[r.q.l]??={n:0,ok:0};x.n++;x.ok+=r.ok}weak=Object.entries(m).filter(([,x])=>x.ok<x.n).sort((a,b)=>a[1].ok/a[1].n-b[1].ok/b[1].n).slice(0,3)}
  shell(T.res,`<div class="q"><section class="hero"><div class="sc"><b>${p}%</b><span>${T.of(s.sc,s.tot,s.mode==='exam')}</span></div><h2>${msg}</h2></section>
  ${weak.length?`<section class="card"><h3>${T.focus}</h3>${weak.map(([l,x])=>`<button class="ls" data-go="l-${esc(l)}"><span><b dir="auto">${esc(C.L.get(l).t)}</b><br><span class="m">${T.fx(x.ok,x.n)}</span></span></button>`).join('')}</section>`:''}
- <div class="row"><button class="p" data-go="${s.l?'l-'+s.l:s.s?'s-'+s.s:'home'}">${T.toL}</button><button data-go="home">${T.home}</button></div>
+ <div class="row"><button class="p" data-go="${s.rv?`r-${s.s}-${s.rv}`:s.l?'l-'+s.l:s.s?'s-'+s.s:'home'}">${s.rv?SX[lang==='en'?'en':'ar'].back:T.toL}</button><button data-go="home">${T.home}</button></div>
  <div dir="rtl">${taleCard()}</div>
  ${s.mode==='exam'?`<section><h2>${T.fix}</h2>${s.res.map((r,i)=>{const d=ltr(r.q)?'ltr':'rtl';return`<div class="it" style="gap:10px"><div class="row"><b style="color:var(--${r.ok?'ok':'no'})">${i+1}. ${r.ok?T.R:T.W}</b></div>${qHead(r.q).replace('class="qt"','class="qt" style="font-size:17px"')}<div class="fb ${r.ok?'ok':'no'}">${r.ok?'':`<p>${T.yours}: <bdi dir="${d}">${esc(r.a==null||r.a===''?T.none:r.q.k==='t'?tf(r.q)[r.a?0:1]:Array.isArray(r.a)?r.a.join(' '):r.a)}</bdi></p>`}<p>${T.cor}: <bdi dir="${d}"><b>${rich(ansTxt(r.q))}</b></bdi></p>${r.q.e?`<p dir="${dirOf(r.q.e)}"><b>${T.why}</b> ${rich(r.q.e)}</p>`:''}</div></div>`}).join('')}</section>`:''}</div>`,0,lang)}
 
@@ -289,7 +294,8 @@ function track(el){el.innerHTML=`<div class="g" style="gap:34px">${kids().map(([
  <div class="card g">${S.map(s=>{const q=lessons(s.id).flatMap(l=>qsOf(l.id)),m=mastery(k,q);return`<div><div class="row sp"><b>${esc(s.ar)}</b><span class="m">جاوب ${seen(k,q)} من ${q.length} · فاهم ${m}%</span></div><div class="bar"><i style="width:${m}%"></i></div></div>`}).join('')||'مفيش مواد'}</div>
  ${weak.length?`<div class="card"><h3>دروس محتاجة قعدة معاه</h3>${weak.map(([l,m])=>`<p style="margin-top:6px"><bdi>${esc(l.t)}</bdi> <span class="m">${esc(l.ta)}</span></p>`).join('')}</div>`:''}
  ${hard.length?`<div class="card"><h3>أسئلة بيغلط فيها</h3>${hard.map(([q,e])=>`<div class="it"><p dir="auto">${rich(q.q)}</p><p class="m">الصح: ${ansB(q)} · مرات الغلط: ${e.w}</p>${q.e?`<p class="m">${rich(q.e)}</p>`:''}</div>`).join('')}</div>`:''}
- ${L.length?`<details><summary>آخر النتايج</summary>${L.slice(0,20).map(x=>`<div class="it row sp"><span>${esc(x.t)} <span class="m">${x.m==='exam'?'اختبار':'تدريب'} · ${new Date(x.u).toLocaleDateString('ar-EG',{day:'numeric',month:'long'})}</span></span><b>${esc(x.sc)}/${esc(x.tot)}</b></div>`).join('')}</details>`:''}</section>`}).join('')}<p class="m">${esc(Sync.st)}</p></div>`}
+ ${(W=>W.length?`<details><summary>إجاباته المكتوبة</summary><p class="m">المنصة بتصححها بالكلمات والأفكار، فبص عليها كل فترة.</p>${W.map(w=>{const q=C.Q.get(w.q);return`<div class="it"><p dir="auto"><b>${rich(q.q)}</b></p><p dir="auto">${esc(w.a)}</p><p class="m">${['المنصة شايفاها ناقصة','نص الدرجة','اتحسبت صح','هو قال إنها نفس المعنى'][w.r]} · النموذجية: <bdi>${rich(q.a)}</bdi></p></div>`}).join('')}</details>`:'')(L.flatMap(x=>x.wa||[]).filter(w=>C.Q.has(w.q)).slice(0,15))}
+ ${L.length?`<details><summary>آخر النتايج</summary>${L.slice(0,20).map(x=>`<div class="it row sp"><span>${esc(x.t)} <span class="m">${x.m==='exam'?'اختبار':x.m==='sheet'?'شيت':'تدريب'} · ${new Date(x.u).toLocaleDateString('ar-EG',{day:'numeric',month:'long'})}</span></span><b>${esc(x.sc)}/${esc(x.tot)}</b></div>`).join('')}</details>`:''}</section>`}).join('')}<p class="m">${esc(Sync.st)}</p></div>`}
 
 /* المعاني: اختياراته في الحكايات + اللي شافه الأب والأم بنفسهم */
 function meanings(el){const X=DB.get('extra');el.innerHTML=`<div class="g" style="gap:34px"><p>كل يوم بيظهر للولد حكاية واحدة. اختياره بيكمّلها ومابيشوفش درجات. حكايات الصغيرين بالصور: النجمة هي البنت، والوردة ماما، والكتاب بابا، والكورة الأخ الكبير، والقلب المنوّر أو اللي عليه غيمة هو النتيجة. الاختيار بيقول هو فاهم إيه، واللي بتشوفه في البيت هو التقييم الحقيقي.</p>${kids().map(([k,v])=>{const p=prog(k),T=tales(+v.g),ms=[...new Set(T.map(s=>s.m))];
@@ -391,7 +397,8 @@ async function copy(t){try{await navigator.clipboard.writeText(t);toast('اتن�
 const backup=()=>JSON.stringify({app:'fahem',v:1,at:new Date().toISOString(),docs:Object.fromEntries(['users','extra',...kids().map(([k])=>'p_'+k)].map(n=>[n,DB.get(n)]))});
 function settings(el){const art=!!self.claude||/claude/.test(location.hostname);el.innerHTML=`<div class="g" style="gap:26px"><section class="card g"><h2>الحفظ</h2><p>${esc(Sync.st)}</p><p class="m">الأكواد مكتوبة في الشيت بتاعك، صفحة Codes. لو غيّرت كود هناك، الأجهزة اللي بالكود القديم هتطلب الجديد.</p>
  <div class="row"><button class="p" id="bc">انسخ نسخة احتياطية</button>${art?'':'<button id="bd">نزّلها ملف</button>'}</div><label>استرجاع: الصق النسخة هنا<textarea id="br" dir="ltr"></textarea></label><label>أو افتح ملف النسخة<input type="file" id="bf" accept=".json,.txt"></label><div class="row"><button id="bg">استرجع</button></div></section>
- <section class="card g"><h2>المستخدمين</h2>${Object.entries(DB.get('users')).filter(([,v])=>!v.del).map(([k,v])=>`<div class="it"><div class="row sp"><b>${esc(v.n)} <span class="m">${v.r==='p'?'ولي أمر':'Grade '+esc(v.g)}</span></b><span class="row"><button data-n="${esc(k)}">تعديل</button>${v.r==='s'||k===me.id?`<button data-p="${esc(k)}">${v.pin||v.hasPin?'غيّر الرقم السري':'حط رقم سري'}</button>`:''}</span></div></div>`).join('')}<div class="row"><button id="nu">أضف طالب</button></div></section><section class="card g"><h2>الجهاز ده</h2><p>امسح الكود والبيانات من الجهاز لو مش هتستخدمه تاني.</p><div class="row"><button id="fg">افصل الجهاز</button></div></section></div>`;
+ <section class="card g"><h2>المستخدمين</h2>${Object.entries(DB.get('users')).filter(([,v])=>!v.del).map(([k,v])=>`<div class="it"><div class="row sp"><b>${esc(v.n)} <span class="m">${v.r==='p'?'ولي أمر':'Grade '+esc(v.g)}</span></b><span class="row"><button data-n="${esc(k)}">تعديل</button>${v.r==='s'||k===me.id?`<button data-p="${esc(k)}">${v.pin||v.hasPin?'غيّر الرقم السري':'حط رقم سري'}</button>`:''}</span></div></div>`).join('')}<div class="row"><button id="nu">أضف طالب</button></div></section><section class="card g"><h2>مراجعة الـ Midterm</h2><p class="m">اختار آخر درس داخل في امتحان نص الترم لكل مادة. الـ Final دايمًا فيها المنهج كله.</p>${[...C.S.values()].map(s=>`<label>${esc(s.ar)} <span class="m">(Grade ${esc(s.g)})</span><select data-md="${esc(s.id)}">${lessons(s.id).map((l,i)=>`<option value="${i+1}"${i+1===midN(s.id)?' selected':''}>${i+1}. ${esc(l.ta||l.t)}</option>`).join('')}</select></label>`).join('')}</section><section class="card g"><h2>الجهاز ده</h2><p>امسح الكود والبيانات من الجهاز لو مش هتستخدمه تاني.</p><div class="row"><button id="fg">افصل الجهاز</button></div></section></div>`;
+ $$('[data-md]',el).forEach(x=>x.onchange=()=>{DB.put('extra','m:'+x.dataset.md,{n:+x.value});toast('اتحفظ')});
  $('#fg').onclick=e=>{const b=e.target;if(b.dataset.sure)forget();else{b.dataset.sure=1;b.textContent='متأكد؟ دوس تاني'}};
  $('#bc').onclick=()=>copy(backup());$('#bd')&&($('#bd').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([backup()],{type:'application/json'}));a.download='fahem-backup.json';a.click()});
  $('#bf').onchange=async e=>{if(e.target.files[0])$('#br').value=await e.target.files[0].text()};

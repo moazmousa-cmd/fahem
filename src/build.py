@@ -89,4 +89,4 @@ js=lambda x:json.dumps(x,ensure_ascii=False,separators=(',',':')).replace('</','
 if len(sys.argv)>1:
     h=open('app.html',encoding='utf8').read()
     data='const BASE='+js(D)+';\nconst FIG='+js(F)+';'+open('stories.js',encoding='utf8').read()
-    h=h.replace('/*DATA*/',data); open('../index.html','w',encoding='utf8').write(h); print(len(h.encode())//1024,'KB')
+    h=h.replace('/*DATA*/',data).replace('/*SHEET*/',open('sheet.js',encoding='utf8').read()); open('../index.html','w',encoding='utf8').write(h); print(len(h.encode())//1024,'KB')

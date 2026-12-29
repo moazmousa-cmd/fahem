@@ -49,6 +49,9 @@ dialog{border:0;border-radius:24px;padding:22px;width:min(94vw,440px);max-height
 #toast{position:fixed;inset:auto 16px 20px;margin:auto;width:fit-content;max-width:90vw;background:var(--ink);color:var(--bg);border-radius:14px;padding:12px 18px;z-index:99;opacity:0;pointer-events:none;transition:opacity .2s}#toast.on{opacity:1}
 .nxt{justify-self:center;display:grid;place-items:center;width:96px;min-height:72px!important;min-width:96px!important;border-radius:24px;margin:auto}.pk{display:grid;gap:12px}.pk button{padding:8px;background:var(--card);border:2px solid var(--line);color:var(--ink);border-radius:22px;display:grid;gap:4px;justify-items:center;font-size:22px}.pk svg{max-width:min(54vw,240px)}.pk.two{grid-template-columns:1fr 1fr}.pk.two span{display:flex}
 .wp{width:150px;margin:auto}.wp svg{display:block;width:100%;overflow:visible}.slots,.tiles{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;direction:rtl}.slots span,.tiles button{min-width:72px;min-height:80px;display:grid;place-items:center;border-radius:18px;font:700 40px/1.7 Tahoma,"Readex Pro",sans-serif}.slots span{border:3px dashed var(--line);color:#0000}.slots span.in{border:3px solid var(--sun);background:#fff2c9;color:#1c1a2b}.slots .big{min-width:200px;font-size:52px}.tiles button{background:var(--al);color:var(--at)}.tiles .nxt{background:var(--a)}.tiles.col{display:grid;gap:12px}.tiles .yes{background:var(--okb);color:var(--ok);opacity:1!important}.wig{animation:wig .35s}@keyframes wig{25%{transform:translateX(8px)}75%{transform:translateX(-8px)}}
+.fb.hi bdi.c{background:#fff9}.fb.hi summary::before{color:inherit}.wide{max-width:1240px}.sh{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);align-items:start}@media(min-width:960px){.sh{grid-template-columns:repeat(2,minmax(0,1fr))}}.sh article{display:grid;gap:12px;scroll-margin-top:70px}.sh .qt{font-size:19px}.sh input,.sh textarea{font-size:18px;min-height:52px}.sh textarea{min-height:92px}.sh .qnm{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;background:var(--a);color:#fff;font-size:17px}.sh .ch{justify-self:start}.sh .xp:empty{display:none}.sh .fb,.how{font-size:17px}.sh .fb .m{color:inherit;opacity:.85}.sh ol,.how ol{margin:0;padding-inline-start:24px;display:grid;gap:6px}.sh hr{border:0;border-top:1px solid #0002;width:100%;margin:2px 0}.how{background:var(--al);color:var(--ink);border-radius:14px;padding:14px;display:grid;gap:8px}.sh .op button:disabled{opacity:.75}
+.bar2{position:sticky;bottom:0;z-index:4;display:flex;gap:14px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:20px 20px 0 0;padding:10px 16px;margin-top:18px}.bar2 .p{font-size:18px;min-height:50px}.rvb{display:block;border:2px solid var(--a);padding:18px}.rvb h3{font-size:22px}.prt{border-top:1px solid var(--line);padding-top:10px}
+@media(max-height:480px){header{position:static}.bar2{padding:4px 12px}}
 </style></head><body>
 <div id="app"><p class="w" style="padding-top:40px">بيفتح منصة فاهم…</p></div><dialog id="dlg"></dialog><div id="toast" role="status"></div>
 <script src="config.js"></script>
@@ -298,9 +301,9 @@ const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
 const wire=(r=app)=>$$('[data-go]',r).forEach(b=>b.onclick=()=>go(b.dataset.go));
 const ICON={math:'2+x',sci:'H₂O',eng:'Aa',ar:'ض',rel:'<svg width="34" height="34" viewBox="0 0 34 34"><path d="M22 4a14 14 0 1 0 8 20A12 12 0 0 1 22 4z" fill="#fff"/></svg>'},icon=s=>{const k=Object.keys(ICON).find(k=>s.id.endsWith('-'+k));return k?ICON[k]:esc((s.ar||s.en)[0])};
 function route(){if(!me)return login();const h=location.hash.slice(1)||'home';
- if(h!=='run'&&sess&&!sess.done&&sess.mode==='exam')LS.set('cur_'+me.id,pack());
+ if(h!=='run'&&sess&&!sess.done&&sess.mode!=='practice')LS.set('cur_'+me.id,pack());
  if(me.r==='p')return h.startsWith('pv-')?story(h.slice(3)):parent(h);
- if(h==='run')return sess?(sess.done?result():ask()):go('home');
+ if(h==='run')return sess?(sess.mode==='sheet'?sheet():sess.done?result():ask()):go('home');if(h.startsWith('r-'))return revision(h);
  if(h.startsWith('v-'))return story(h.slice(2));if(h.startsWith('s-'))return subject(h.slice(2));if(h.startsWith('l-'))return lesson(h.slice(2));home()}
 addEventListener('hashchange',route);
 
@@ -314,20 +317,21 @@ function home(){const u=me.id,d=due(u),L=logs(u),days=new Set(L.map(x=>dk(x.u)))
  ${(x=>x?`<div style="margin-top:14px">${x}</div>`:'')(taleCard())}
  <h2 class="un" style="margin-bottom:12px">موادي</h2><div class="g g2">${all.map(s=>{const q=lessons(s.id).flatMap(l=>qsOf(l.id)),m=mastery(u,q);return`<button class="sub" data-go="s-${esc(s.id)}"><span class="ic">${icon(s)}</span><span><h3>${esc(nm(s))}</h3><span class="m">الدروس: ${lessons(s.id).length} · الأسئلة: ${q.length} · أتقنتَ ${m}%</span><span class="bar" style="display:block;margin-top:6px"><i style="width:${m}%"></i></span></span></button>`}).join('')||'<p>لا توجد مواد لهذا الصف بعد. يستطيع ولي الأمر أن يضيفها.</p>'}</div>`);
  $('#rev')&&($('#rev').onclick=()=>start({mode:'practice',title:'مراجعة الأسئلة السابقة',qs:d.slice(0,10),fixed:1}));
- $('#res')&&($('#res').onclick=()=>{sess={...cur,qs:cur.ids.map(i=>C.Q.get(i)).filter(Boolean)};go('run')})}
+ $('#res')&&($('#res').onclick=()=>resume(cur))}
 const units=ls=>{const m=new Map;for(const l of ls)m.has(l.unit)?m.get(l.unit).push(l):m.set(l.unit,[l]);return m};
-function subject(i){const s=C.S.get(i);if(!s||s.g!=me.g)return go('home');const ls=lessons(i),all=ls.flatMap(l=>qsOf(l.id)).filter(auto),T=TL(s.lang);
- shell(nm(s),`${[...units(ls)].map(([u,x],n)=>`<section${n?' class="un"':''}><div class="row sp"><h2 dir="auto">${esc(u)}</h2>${x.length>1?`<button data-ex="u${n}">${T.unitT}</button>`:''}</div>${x.map(l=>{const m=mastery(me.id,qsOf(l.id));return`<button class="ls" data-go="l-${esc(l.id)}"><span class="ring" style="--p:${m}">${m}%</span><span><b dir="auto">${esc(l.t)}</b><br><span class="m">${s.lang==='en'?'':esc(l.ta)+' · '}${T.qn(qsOf(l.id).length)}</span></span></button>`}).join('')}</section>`).join('')}
- <section class="hero un"><h2>${T.final}</h2><p>${T.finalP}</p><div class="row">${[10,20,40].filter((n,k)=>!k||n<=all.length).map(n=>`<button class="${n===20?'p':''}" data-ex="${n}">${T.qn(Math.min(n,all.length))}</button>`).join('')}</div></section>`,'home',s.lang);
- const us=[...units(ls)];$$('[data-ex]').forEach(b=>b.onclick=()=>{const e=b.dataset.ex;e[0]==='u'?exam(us[+e.slice(1)][0],us[+e.slice(1)][1].flatMap(l=>qsOf(l.id)),12,i):exam(T.final+': '+nm(s),all,+e,i)})}
+function subject(i){const s=C.S.get(i);if(!s||s.g!=me.g)return go('home');const ls=lessons(i),T=TL(s.lang),X=SX[s.lang==='en'?'en':'ar'],G=big();
+ const list=[...units(ls)].map(([u,x],n)=>`<section${n?' class="un"':''}><div class="row sp"><h2 dir="auto">${esc(u)}</h2>${x.length>1&&!G?`<button data-ex="${n}">${T.unitT}</button>`:''}</div>${x.map(l=>{const m=mastery(me.id,qsOf(l.id));return`<button class="ls" data-go="l-${esc(l.id)}"><span class="ring" style="--p:${m}">${m}%</span><span><b dir="auto">${esc(l.t)}</b><br><span class="m">${s.lang==='en'?'':esc(l.ta)+' · '}${T.qn(qsOf(l.id).length)}</span></span></button>`}).join('')}</section>`).join('');
+ const rv=['m','f'].map(k=>`<button class="sub rvb" data-go="r-${esc(i)}-${k}"><h3>${k==='m'?X.mid:X.fin}</h3><span class="m">${X.nl(scope(i,k).length)}</span></button>`).join('');
+ shell(nm(s),`${G?`<section class="hero"><h2>${X.mix}</h2><p>${X.mixP}</p><div class="row"><button class="p" id="mx">${X.start}</button></div></section>`:''}<div class="g g2" style="margin:${G?'14px':'0'} 0 22px">${rv}</div>${G?`<details><summary><b>${X.one}</b></summary><div style="padding-top:10px">${list}</div></details>`:list}`,'home',s.lang);
+ $('#mx')&&($('#mx').onclick=()=>mixSheet(i));const us=[...units(ls)];$$('[data-ex]').forEach(b=>b.onclick=()=>{const[u,x]=us[+b.dataset.ex];exam(u,x.flatMap(l=>qsOf(l.id)),12,i)})}
 function lesson(i){const l=C.L.get(i);if(!l)return go('home');const q=qsOf(i),m=mastery(me.id,q),s=C.S.get(l.s),n=[1,2,3].map(v=>q.filter(x=>x.v===v)),T=TL(s.lang);
  shell(lt(l),`<div class="q" style="gap:20px"><div><h1 dir="auto">${esc(l.t)}</h1><p class="m">${esc(nm(s))} · ${esc(l.unit)}</p></div>${l.hook?`<p class="hook" dir="${dirOf(l.hook)}">${rich(l.hook)}</p>`:''}
- ${l.notes?.length?`<section class="g"><div class="row sp"><h2>${T.idea}</h2>${say&&s.lang==='en'?`<button id="spk">${T.hear}</button>`:''}</div><ul class="notes">${l.notes.map(x=>`<li dir="${dirOf(x)}">${rich(x)}</li>`).join('')}</ul></section>`:''}
+ ${l.notes?.length?`<section class="g"><div class="row sp"><h2>${T.idea}</h2>${say&&s.lang==='en'?`<button id="spk">${T.hear}</button>`:''}</div><ul class="notes">${l.notes.map(x=>`<li dir="${dirOf(x)}">${rich(x)}</li>`).join('')}</ul>${howHtml(l)}</section>`:''}
  ${/^https?:/.test(l.link||'')?`<a href="${esc(l.link)}" target="_blank" rel="noopener">${T.book}</a>`:''}
  <section class="card g"><div class="row sp"><h2>${T.und} ${m}%</h2><span class="m">${T.ans(seen(me.id,q),q.length)}</span></div><div class="bar"><i style="width:${m}%"></i></div>
  <p class="m">${T.lv.slice(1).map((t,k)=>n[k].length?`${t} ${mastery(me.id,n[k])}%`:'').filter(Boolean).join(' · ')}</p>
- <div class="row"><button class="p" id="pr">${seen(me.id,q)?T.cont:T.begin}</button><button id="ex">${T.test}</button></div></section></div>`,'s-'+l.s,s.lang);
- $('#pr').onclick=()=>practice(l);$('#ex').onclick=()=>exam(lt(l),q,10,l.s);$('#spk')&&($('#spk').onclick=()=>speak(l.notes.join('. '),s.lang))}
+ <div class="row">${big()?`<button class="p" id="ws">${SX[s.lang==='en'?'en':'ar'].mix}</button><button id="pr">${seen(me.id,q)?T.cont:T.begin}</button>`:`<button class="p" id="pr">${seen(me.id,q)?T.cont:T.begin}</button><button id="ex">${T.test}</button>`}</div></section></div>`,'s-'+l.s,s.lang);
+ $('#pr').onclick=()=>practice(l);$('#ws')&&($('#ws').onclick=()=>mixSheet(l.s,l.id));$('#ex')&&($('#ex').onclick=()=>exam(lt(l),q,10,l.s));$('#spk')&&($('#spk').onclick=()=>speak(l.notes.join('. '),s.lang))}
 
 /* ============ مواقف وحكايات: اختيار بيكمّل الحكاية، من غير صح وغلط ولا درجات قدام الطالب ============ */
 const tales=g=>STORIES.filter(s=>s.g===(g<5?2:7)),shown=g=>tales(g).filter(s=>!DB.get('extra')['h:'+s.id]?.off);
@@ -360,12 +364,156 @@ function listen(s){let first=true,miss=0;const ord=shuf([0,1,2]),bg=s.id==='a9'?
   $$('[data-r]').forEach(b=>b.onclick=()=>{save({rd:+b.dataset.r,b:miss});toast('برافو عليكي!');go(hm())})};
  const run=i=>see(...s.p[i],()=>i+1<s.p.length?run(i+1):pick());run(0)}
 
+/* ============ الشيت: كل الأسئلة في صفحة واحدة، تصحيح في الآخر، وشرح لأي سؤال ============ */
+const SN=10; // عدد أسئلة الشيت
+const SX={en:{sheet:'Worksheet',mix:'Give me a worksheet',mixP:`${SN} questions from all the lessons. Write your answers, then press Correct.`,mid:'Midterm revision',fin:'Final revision',one:'Choose one lesson',ex:'Explain',hide:'Close',idea:'The idea',steps:'Show me the solution, step by step',stepsM:'It will count as solved with help, and it will come back later.',ch:'Show choices',cor:'Correct my worksheet',write:'Write your answer',ways:'Write it in your own words',yours:'You wrote',ans:'Correct answer',model:'Model answer',miss:'Missing idea',have:'Your answer has the main ideas.',part:'Good start. Part of the idea is missing.',doubt:'I am not sure about this one. Compare it with the model answer.',same:'I wrote the same meaning',help:'Solved with help',ok:'Correct',no:'Not yet',half:'Half',none:'Not answered',again:'More questions on my mistakes',nw:'New worksheet',back:'Back to the revision',nextS:'Next worksheet',solved:'Solved example',read:'1. Read it quickly',readP:'The main ideas of every lesson, in one place.',solve:'2. Solve',solveP:(q,s)=>`${q} chosen questions in ${s} worksheets.`,sh:n=>'Worksheet '+n,start:'Start',cont:'Continue',fixT:'3. My mistakes',fixP:n=>`${n} questions you got wrong before.`,fixB:'Solve them again',fixN:'No mistakes yet. They will appear here after you solve.',newSet:'Choose new questions',nl:n=>n+' lessons',tot:(a,b)=>`${a} of ${b}`,wh:n=>`${n} with help`,left:n=>`${n} question${n>1?'s are':' is'} empty. Correct it now?`,all:'You solved this set',min:'min'},
+ar:{sheet:'ورقة أسئلة',mix:'أعطني ورقة أسئلة',mixP:`${SN} أسئلة من كل الدروس. اكتب إجاباتك ثم اضغط: صحّح.`,mid:'مراجعة نصف الفصل',fin:'المراجعة النهائية',one:'اختر درسًا واحدًا',ex:'اشرح لي',hide:'إغلاق',idea:'الفكرة',steps:'أرني الحل خطوة خطوة',stepsM:'سيُحسب السؤال محلولًا بمساعدة، وسيعود إليك لاحقًا.',ch:'أظهر الاختيارات',cor:'صحّح ورقتي',write:'اكتب إجابتك',ways:'اكتبها بأسلوبك',yours:'كتبتَ',ans:'الإجابة الصحيحة',model:'الإجابة النموذجية',miss:'فكرة ناقصة',have:'إجابتك فيها الأفكار الأساسية.',part:'بداية جيدة، وينقصها جزء من الفكرة.',doubt:'لستُ متأكدًا من هذه الإجابة. قارنها بالإجابة النموذجية.',same:'كتبتُ المعنى نفسه',help:'محلول بمساعدة',ok:'صحيحة',no:'ليس بعد',half:'نصف الدرجة',none:'لا توجد إجابة',again:'أسئلة أخرى على أخطائي',nw:'ورقة جديدة',back:'العودة إلى المراجعة',nextS:'الورقة التالية',solved:'مثال محلول',read:'1. اقرأ سريعًا',readP:'أهم أفكار الدروس كلها في مكان واحد.',solve:'2. حُلّ',solveP:(q,s)=>`${q} سؤالًا مختارًا في ${s} أوراق.`,sh:n=>'الورقة '+n,start:'ابدأ',cont:'أكمل',fixT:'3. أخطائي',fixP:n=>`عدد الأسئلة التي أخطأتَ فيها من قبل: ${n}`,fixB:'حُلّها مرة أخرى',fixN:'لا توجد أخطاء بعد. ستظهر هنا بعد أن تحل.',newSet:'اختر أسئلة جديدة',nl:n=>'الدروس: '+n,tot:(a,b)=>`${a} من ${b}`,wh:n=>`بمساعدة: ${n}`,left:n=>`عدد الأسئلة الفارغة: ${n}. هل تريد التصحيح الآن؟`,all:'حللتَ هذه المجموعة',min:'د'}};
+const big=()=>me.g>=5;
+
+/* ---- أمثلة محلولة لدروس الرياضيات ---- */
+const HOW={'Ratio and proportion':['Share 60 pounds in the ratio 2 : 3.','Add the parts: `2 + 3 = 5` parts.','One part: `60 ÷ 5 = 12`.','Multiply: `2 × 12 = 24` and `3 × 12 = 36`.','Check: `24 + 36 = 60`.'],
+'Scale drawing':['A road is 3 km. It is 6 cm on the map. Find the scale.','Use the same unit: `3 km = 300,000 cm`.','Scale = drawing ÷ real = `6 ÷ 300,000`.','Simplify: `1 : 50,000`.'],
+'Percentage applications':['A shirt costs 200 pounds. The discount is 20%. What do you pay?','You pay `100% − 20% = 80%`.','`80 ÷ 100 × 200 = 160` pounds.','Check: the discount is 40, and `200 − 40 = 160`.'],
+'Sets':['X = {1, 2, 3} and Y = {2, 3, 4}.','**Intersection** (in both): `{2, 3}`.','**Union** (in either, no repeats): `{1, 2, 3, 4}`.','**X − Y** (in X but not in Y): `{1}`.'],
+'Integers and operations':['Find `−3 + 5 × (−2)`.','Multiply first: `5 × (−2) = −10`. Different signs give a negative.','Then add: `−3 + (−10) = −13`.'],
+'Algebraic terms and expressions':['Simplify `3x + 2y + 5x − y`.','Collect like terms: `3x + 5x` and `2y − y`.','Add the numbers in front: `8x` and `y`.','The answer is `8x + y`.'],
+'Solving equations':['Solve `2x + 3 = 11`.','Subtract 3 from both sides: `2x = 8`.','Divide both sides by 2: `x = 4`.','Check: `2 × 4 + 3 = 11`.'],
+'Angles and parallel lines':['Two parallel lines are cut by a third line. One angle is 70°.','Its corresponding angle is equal: 70°.','Its alternate angle is equal: 70°.','The interior angle on the same side: `180 − 70 = 110°`.'],
+'Triangles':['Two angles of a triangle are 50° and 60°. Find the third.','The three angles add up to 180°.','Add the two you know: `50 + 60 = 110`.','Subtract: `180 − 110 = 70°`.'],
+'Quadrilaterals and polygons':['One angle of a parallelogram is 65°. Find the others.','The opposite angle is equal: 65°.','The next angle: `180 − 65 = 115°`.','The angles are 65°, 115°, 65°, 115°.'],
+'Coordinate plane':['Find the midpoint of A(2, 3) and B(6, 9).','x: `(2 + 6) ÷ 2 = 4`.','y: `(3 + 9) ÷ 2 = 6`.','The midpoint is (4, 6).'],
+'Mean, median, mode and charts':['Values: 7, 3, 9, 3, 8.','Put them in order: 3, 3, 7, 8, 9.','**Mean**: `30 ÷ 5 = 6`. **Median** (the middle): 7.','**Mode** (the most repeated): 3. **Range**: `9 − 3 = 6`.']};
+/* ---- إزاي تقرا الشكل ---- */
+const sl='**Stem = tens, leaf = ones.** So stem 3 with leaf 8 means 38.';
+const FHOW={stem1:[sl,'All the values: 9, 10, 12, 12, 13, 13, 14, 15, 16, 16, 20, 21, 21, 25, 27, 28, 29, 31, 32, 33.'],stem2:[sl,'All the values: 7, 8, 9, 10, 12, 12, 12, 13, 14, 15, 20, 21, 21, 25, 27.'],stem3:[sl,'All the values: 38, 39, 41, 42, 42, 42, 45, 46, 50, 53, 54.'],mass:['**Frequency** means how many times the value is repeated.'],drinks:['First find the total: `150 + 350 + 100 = 600`.'],pie:['The whole circle is 100%, which is 360°.']};
+
+/* ---- التصحيح بالمعنى: كل إجابة مقالية لها أفكار لازمة. [جزء من السؤال، أفكار، ممنوع] ---- */
+const nq='(?:not|n\'t|never)';
+const RB=[
+['electrically neutral',[['protons (positive)',/proton|positive/],['electrons (negative)',/electron|negative/],['their numbers are equal',/equal|same|as many/]],/(?:not|n't) (?:be )?(?:equal|the same)|\bmore\b|\bless\b|fewer/],
+['concentrated in its nucleus',[['the electrons',/electron/],['their mass is very small',/negligib|small|tiny|light|less|neglect|ignor|almost (?:no|zero)/]]],
+['Energy level (L)',[['the rule 2n²',/2 ?\(?n\)? ?(?:²|\^? ?2|squared)|2 ?[x×*] ?\(?2\)? ?(?:²|\^ ?2)|2 ?[x×*] ?4/],['L is level number 2',/n ?= ?2|second|(?:number|level) 2|2 ?[x×*] ?\(?2|2 ?[x×*] ?4/]]],
+['different atomic masses',[['the neutrons',/neutron/],['their number is different',/differ|vary|vari|not (?:the )?same|n't (?:the )?same|more|isotop/]]],
+['inert gases is zero',[['the outermost energy level',/outer|last|valence/],['it is completely full',/full|fill|complete|satur|(?:8|eight) elec|stable/]],/(?:not|n't) (?:completely )?(?:full|fill|complete|satur)/],
+['halogen',[['the outermost energy level',/outer|last|valence/],['7 electrons',/\b7\b|seven/]]],
+['alkaline earth',[['the outermost energy level',/outer|last|valence/],['2 electrons',/\b2\b|two/]]],
+['Seawater',[['we can\'t tell apart',/(?:can ?not|can't|cant|unable|hard|impossible|n't|not).*(?:distinguish|see|tell|separate|differentiate|identif|notice)|indistinguish|uniform|same (?:all|every)|looks? (?:like )?(?:one|the same)/],['its components (salt and water)',/component|part|salt|substance|material|them|content|one|same/]]],
+['Wood floats',[['the density',/dens/],['wood is less dense than water',/wood(?:(?!iron).)*(?:less|light|low|small)/],['iron is denser than water',/iron(?:(?!wood).)*(?:more|great|high|heav|larg|bigger|denser)/]]],
+['Iron filings',[['iron is attracted to a magnet',/iron.*magnet|magnet.*iron|(?:they|it).*magnet/],['flour is not',/flour(?:(?!iron).)*(?:not|n't)|only (?:the )?iron|(?:not|n't).*flour/]]],
+['Helium',[['its density is less than air',/less dens|lower? dens|light|dens.*(?:less|low|small)/],['it does not burn',/(?:not|n't|non|\bin|never).{0,12}(?:flam|burn|explo|fire|react)|safe|inert|noble/]]],
+['metal loses an electron',[['protons',/proton|positive (?:charge|part)/],['electrons',/electron/],['protons become more',/more|great|exceed|larg|higher|less|fewer/]],/electrons? (?:is |are |become |becomes )?(?:more|greater)|more electrons|(?:less|fewer) protons/],
+['sodium chloride is ionic',[['attraction (or electron transfer)',/attract|force|transfer|los|gain|give/],['a positive ion',/positive|na ?\+|cation|sodium/],['a negative ion',/negative|cl ?-|anion|chlor/]]],
+['oxygen molecule is double',[['sharing',/shar/],['two electrons from each atom',/\b2\b|two|pair/]]],
+['glass rod',[['glass loses',/los|give|transfer|leave|move/],['electrons',/electron/]],/silk (?:loses|gives)|glass gains/],
+['Iron is a magnetic',[['it is attracted',/attract|pull|stick/],['to the magnet',/magnet/]],/(?:not|n't) attract/],
+['Satellites',[['gravity (attraction)',/gravit|attract|pull/],['the Earth',/earth|planet|gravit/]]],
+['field forces',[['electrostatic force',/electr/],['gravitational force',/gravit/]]],
+['Bacteria differ',[['bacteria are prokaryotes',/bacteria(?:(?!euglena).)*(?:prokary|no (?:true |real )?nucle|without|(?:not|n't) have)/],['Euglena is a eukaryote',/euglena(?:(?!bacteria).)*(?:eukary|nucle)/]]],
+['stem cells',[['a single cell',/single|one cell|unicell/],['not specialized, it does everything',/unspeciali|(?:not|n't|no) speciali|(?:all|every).*(?:process|function|activit|job|thing)/]]],
+['organisms are classified',[['to make it easier',/eas|simpl|facilit|help/],['studying and identifying them',/stud|identif|know|recogni|learn/]]],
+['Green algae',[['they make their own food',/(?:make|produc|manufactur|prepar).*food|own food/],['photosynthesis',/photosynth|sunlight|light|chloroph/]],/(?:not|n't) (?:make|produce)/],
+['Rabbits',[['they depend on',/depend|eat|feed|rely|get/],['other organisms',/plant|organism|other|living|producer|grass/]]],
+['shadow length at noon',[['the Sun',/sun/],['it is at its highest',/high|max|overhead|top|above/]],/lowest|minimum height/],
+['four seasons',[['the Earth goes around the Sun',/revol|around the sun|orbit/],['its axis is tilted',/tilt|inclin|slant/]]],
+['new moon phase',[['the side facing the Earth',/fac|toward|near side|our side|side/],['it is dark',/dark|not (?:lit|illumin)|no light|unlit|n't (?:lit|reflect|illumin)/]]],
+['every full moon',[['the Moon\'s orbit',/orbit|path|plane/],['it is tilted (5 degrees)',/tilt|inclin|\b5\b|angle|slant/]]],
+['Shadow is formed',[['an opaque object',/opaque|object|body/],['it blocks the light',/block|path|stop|prevent|way|front|pass/],['light',/light|ray/]]],
+['عرّف علم النحو',[['قواعد وضبط',/قواعد|قانون|ضبط/],['أواخر الكلمات',/اواخر|اخر|نهاي/],['الإعراب والبناء',/اعراب|بناء|معرب|مبني/]]],
+['سبب وضع علم النحو',[['ظهور اللحن (الخطأ)',/لحن|خطا|اخطاء/],['الاختلاط بالأعاجم',/اعاجم|عجم|اختلاط|غير العرب/],['الخوف على القرآن والسنة',/قران|قرءان|سنه/]]],
+['عرّف التنوين',[['نون ساكنة',/نون/],['تُنطق ولا تُكتب',/لفظ|تنطق|ننطق|نسمع|لا تكتب|لا نكتب/],['يدخل على الأسماء',/اسم|اسماء/]]],
+['(الأمانة) اسم مظهر',[['دل على معناه',/معن|دل/],['بغير واسطة',/واسط|بنفسه|وحده|بدون|من غير|بلا/]]],
+['ما أنواع الإعراب',[['الرفع والضمة',/رفع.*ضم|ضم.*رفع/],['النصب والفتحة',/نصب.*فتح|فتح.*نصب/],['الجر والكسرة',/جر.*كسر|كسر.*جر/],['الجزم والسكون',/جزم.*سكون|سكون.*جزم/]]],
+['إعراب (فو)',[['خالية من الميم',/ميم/]]],
+['شروط إعراب الأسماء الستة',[['مفردة',/مفرد/],['مكبرة',/مكبر|غير مصغر|ليست مصغر/],['مضافة',/مضاف|اضاف/],['لغير ياء المتكلم',/ياء/],['ذو بمعنى صاحب',/صاحب/],['فو بلا ميم',/ميم/]]],
+['المعتل الآخر بالياء',[['الفتحة',/فتح/],['في حالة النصب',/نصب|منصوب/]]]];
+const SW=new Set('because the and are was were that this with from its their than have has which when they them there into also only very more some لان انه انها التي الذي على الى هذا هذه وهو وهي كان من في عن او ثم'.split(' '));
+const stemW=w=>w.replace(/^(?:ال|وال|بال|لل|و)(?=.{3})/,'').replace(/(?:ing|ed|es|s|ly)$/,'');
+function meaning(q,t){const n=norm(t);if(!n)return{r:0,miss:[]};const R=RB.find(x=>q.q.includes(x[0]));let hit,miss,tot;
+ if(R&&!q.a2){const bad=R[2]&&R[2].test(n);hit=bad?0:R[1].filter(x=>x[1].test(n)).length;tot=R[1].length;miss=R[1].filter(x=>bad||!x[1].test(n)).map(x=>x[0])}
+ else{const W=x=>[...new Set(norm(x).split(/[^a-z0-9\u0621-\u064a]+/).filter(w=>w.length>2&&!SW.has(w)).map(stemW))],k=W(q.a),h=W(t);const f=k.filter(w=>h.some(y=>y===w||(w.length>4&&lev(w,y)<=1)));tot=k.length||1;hit=f.length;miss=[];if(hit/tot>=.6)hit=tot}
+ return{r:hit>=tot?2:hit/tot>=.5?1:0,miss,doubt:hit<tot&&n.length>8}}
+
+/* ---- شكل السؤال في الشيت: الكتابة أولًا ---- */
+const bare=x=>norm(x).replace(/ ?(cm|mm|km|kg|m|pounds?|le)$/,''),canType=q=>q.k==='m'&&!isNaN(num(bare(q.o[q.a])))&&!/which|following|nearest|closest|best|except|ما يلي|الآتي/i.test(q.q)&&!q.o.some(x=>/all|both|none|كل|لا شيء/i.test(x));
+function sv(q){if(sess.ch[q.id])return q.k==='w'?view(q):q;if(q.k==='w')return{...q,k:'f'};if(canType(q))return{...q,k:'f',a:[q.o[q.a],bare(q.o[q.a])]};return q}
+
+/* ---- اختيار الأسئلة: من كل الدروس، واللي غلط فيه أو ماشافوش الأول ---- */
+function pickSet(L,n,only){const p=prog(me.id),sc=q=>{const e=p['q:'+q.id];return(!e?1:e.b===0?0:e.b===1?.8:2.5+e.b)*10+Math.random()*7-(q.v===2?2:0)};
+ const by=L.map(l=>qsOf(l.id).filter(q=>!only||only(q)).map(q=>[sc(q),q]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])).filter(x=>x.length),all=by.flat(),out=[],has=new Set,add=q=>{if(q&&!has.has(q.id)&&out.length<n){has.add(q.id);out.push(q);return 1}};
+ const S=all.filter(q=>q.k==='s'),ns=big()?Math.min(S.length,Math.max(L.length>1?1:0,Math.round(n*.2))):0;S.map(q=>[sc(q),q]).sort((a,b)=>a[0]-b[0]).slice(0,ns).forEach(x=>add(x[1]));
+ const G=shuf(by.map(x=>x.filter(q=>q.k!=='s')));for(let go=1;go&&out.length<n;){go=0;for(const g of G){while(g.length){if(add(g.shift())){go=1;break}}}}
+ return out}
+const byLv=a=>[...a].sort((x,y)=>x.v-y.v);
+function sheetStart(o){sess=null;LS.del('cur_'+me.id);if(!o.qs.length)return toast(TL(langOf(o)).noQ);start({mode:'sheet',help:{},ch:{},...o,qs:byLv(o.qs)})}
+
+/* ---- نطاق المراجعة ---- */
+const midN=s=>{const ls=lessons(s),v=DB.get('extra')['m:'+s]?.n;if(v)return Math.min(v,ls.length);const U=[...units(ls).values()];return U.slice(0,Math.ceil(U.length/2)).flat().length};
+const scope=(s,k)=>k==='m'?lessons(s).slice(0,midN(s)):lessons(s);
+const wrongs=L=>{const p=prog(me.id);return L.flatMap(l=>qsOf(l.id)).filter(q=>{const e=p['q:'+q.id];return e&&e.w>0&&e.b<2})};
+const RS={m:20,f:30};
+const plan=(s,k)=>{const L=scope(s,k),e=prog(me.id)['r:'+s+k];if(e?.ids){const q=e.ids.map(i=>C.Q.get(i)).filter(q=>q&&L.some(l=>l.id===q.l));if(q.length)return{qs:q,d:e.d||{},n:e.n||SN}}return newPlan(s,k)};
+function newPlan(s,k){const n=big()?SN:8,t=big()?RS[k]:k==='m'?16:24,q=pickSet(scope(s,k),t),m=Math.max(1,Math.ceil(q.length/n)),b=[...Array(m)].map(()=>[]);byLv(q).forEach((x,i)=>b[i%m].push(x));const o=b.flat();DB.put('p_'+me.id,'r:'+s+k,{ids:o.map(x=>x.id),d:{},n:b[0].length});return{qs:o,d:{},n:b[0].length}}
+const chunks=P=>{const o=[];for(let i=0;i<P.qs.length;i+=P.n)o.push(P.qs.slice(i,i+P.n));return o};
+const notesHtml=l=>`<ul class="notes">${l.notes.map(x=>`<li dir="${dirOf(x)}">${rich(x)}</li>`).join('')}</ul>${howHtml(l)}`;
+const howHtml=l=>{const h=l.s==='g7-math'&&HOW[l.t];return h?`<div class="how" dir="ltr"><b>${SX.en.solved}: ${rich(h[0])}</b><ol>${h.slice(1).map(x=>`<li>${rich(x)}</li>`).join('')}</ol></div>`:''};
+function runPart(s,k,i){const P=plan(s,k),c=chunks(P)[i];if(!c)return;const X=SX[C.S.get(s).lang==='en'?'en':'ar'],t=(k==='m'?X.mid:X.fin)+' · '+X.sh(i+1);if(big())return sheetStart({title:t,qs:c,s,rv:k,part:i});sess=null;start({mode:'practice',title:t,qs:c,fixed:1,s,rv:k,part:i})}
+function revision(h){const[,s,k]=h.match(/^r-(.+)-([mf])$/)||[],S=C.S.get(s);if(!S||S.g!=me.g)return go('home');const X=SX[S.lang==='en'?'en':'ar'],L=scope(s,k),P=plan(s,k),K=chunks(P),W=wrongs(L),cur=LS.get('cur_'+me.id),all=K.every((_,i)=>P.d[i]);
+ shell(k==='m'?X.mid:X.fin,`<div class="q" style="gap:26px"><section class="hero"><h1>${k==='m'?X.mid:X.fin}</h1><p><bdi>${esc(nm(S))}</bdi> · ${X.nl(L.length)}</p></section>
+ <section class="card g"><h2>${X.read}</h2><p class="m">${X.readP}</p>${L.map(l=>`<details><summary><span dir="auto">${esc(lt(l))}</span></summary><div class="g" style="padding-bottom:12px">${notesHtml(l)}</div></details>`).join('')}</section>
+ <section class="card g"><h2>${X.solve}</h2><p class="m">${X.solveP(P.qs.length,K.length)}</p>${K.map((c,i)=>{const on=cur?.mode==='sheet'&&cur.s===s&&cur.rv===k&&cur.part===i;return`<div class="row sp prt"><b>${X.sh(i+1)}${P.d[i]?` · ${esc(X.tot(P.d[i][0],P.d[i][1]))}`:''}</b><button data-pt="${i}" class="${!P.d[i]&&(on||K.findIndex((_,j)=>!P.d[j])===i)?'p':''}">${on?X.cont:P.d[i]?X.nw&&TL(S.lang).test:X.start}</button></div>`}).join('')}${all?`<p>${X.all}</p>`:''}<div class="row"><button class="t" id="np">${X.newSet}</button></div></section>
+ <section class="card g"><h2>${X.fixT}</h2>${W.length?`<p class="m">${X.fixP(W.length)}</p><div class="row"><button class="y" id="fx">${X.fixB}</button></div>`:`<p class="m">${X.fixN}</p>`}</section></div>`,'s-'+s,S.lang);
+ $$('[data-pt]').forEach(b=>b.onclick=()=>{const i=+b.dataset.pt;if(cur?.mode==='sheet'&&cur.s===s&&cur.rv===k&&cur.part===i)return resume(cur);runPart(s,k,i)});
+ $('#np').onclick=()=>{newPlan(s,k);if(cur?.rv===k&&cur.s===s)LS.del('cur_'+me.id);revision(h);toast(X.newSet+' ✓')};
+ $('#fx')&&($('#fx').onclick=()=>{const q=shuf(W).slice(0,SN);big()?sheetStart({title:X.fixT.slice(3),qs:q,s,rv:k}):start({mode:'practice',title:X.fixT.slice(3),qs:q,fixed:1,s,rv:k})})}
+const resume=cur=>{sess={...cur,qs:cur.ids.map(i=>C.Q.get(i)).filter(Boolean)};go('run')};
+
+/* ---- الشيت نفسه ---- */
+function sheet(){const s=sess,lang=langOf(s)||'en',en=lang==='en',X=SX[en?'en':'ar'],T=TL(lang),d=en?'ltr':'rtl',D=s.done,home=s.rv?`r-${s.s}-${s.rv}`:s.l?'l-'+s.l:'s-'+s.s;
+ const save=()=>{if(!s.done)LS.set('cur_'+me.id,pack())};
+ const inp=q=>{const v=s.ans[q.id],x=sv(q),dis=D?' disabled':'';
+  if(x.k==='m')return`<div class="op" dir="${d}">${order(x).map(i=>`<button data-o="${i}" class="${D?(i===x.a?'ok':x.o[i]===v?'no':''):x.o[i]===v?'sel':''}"${dis}>${rich(x.o[i])}</button>`).join('')}</div>`;
+  if(x.k==='t')return`<div class="op tf" dir="${d}">${[1,0].map(b=>`<button data-o="${b}" class="${D?(!!b===x.a?'ok':v===!!b?'no':''):v===!!b?'sel':''}"${dis}>${tf(x)[b?0:1]}</button>`).join('')}</div>`;
+  if(x.k==='s')return`<textarea data-i rows="3" dir="${d}" aria-label="${X.ways}" placeholder="${X.ways}"${dis}>${esc(v??'')}</textarea>`;
+  return`<input data-i dir="${x.k==='o'?d:/[\u0621-\u064a]/.test(x.a[0])?'rtl':'ltr'}" value="${esc(v??'')}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="${X.write}" placeholder="${X.write}"${dis}>`};
+ const words=q=>q.k==='o'?`<p class="m">${order(q).map(i=>esc(q.a[i])).join(' / ')}</p>`:'';
+ const steps=q=>{const F=(q.fig&&FHOW[q.fig]||[]),E=(q.e||'').split(/(?<=[.!؟])\s+(?=\S)/).filter(Boolean),A=[...F,...E];return`${A.length>1?`<ol dir="${dirOf(A.join(''))}">${A.map(x=>`<li>${rich(x)}</li>`).join('')}</ol>`:A.length?`<p dir="${dirOf(A[0])}">${rich(A[0])}</p>`:''}`};
+ const idea=q=>{const l=C.L.get(q.l),w=new Set(norm(q.q+' '+(q.e||'')).split(/[^a-z0-9\u0621-\u064a]+/).filter(x=>x.length>3).map(stemW)),N=(l.notes||[]).map(x=>[norm(x).split(/[^a-z0-9\u0621-\u064a]+/).filter(y=>w.has(stemW(y))).length,x]).sort((a,b)=>b[0]-a[0]).slice(0,1).map(x=>x[1]);return`${N.length?`<b class="h">${X.idea}</b>${N.map(x=>`<p dir="${dirOf(x)}">${rich(x)}</p>`).join('')}`:''}${(h=>h?`<details><summary>${X.solved}</summary>${h}</details>`:'')(howHtml(l))}`};
+ const right=q=>`<p>${q.k==='s'?X.model:X.ans}: <b><bdi dir="${dirOf(ansTxt(q))}">${rich(ansTxt(q))}</bdi></b></p>`;
+ const verdict=(q,r)=>{const c=r.r===2?(r.help?'hi':'ok'):r.r===1?'hi':'no',tt=r.help&&r.r===2?X.help:r.r===2?X.ok:r.r===1?X.half:X.no,emp=r.a==null||r.a==='';
+  return`<div class="fb ${c}"><b class="h">${tt}</b>${q.k==='s'&&!emp?`<p>${r.r===2?X.have:r.r===1?X.part:X.doubt}</p>${r.miss?.length&&r.r<2?`<p>${X.miss}: <b>${r.miss.map(esc).join(en?', ':'، ')}</b></p>`:''}`:''}${emp?`<p>${X.none}</p>`:''}${r.near?`<p>${esc(r.near)}</p>`:''}${r.r<2||q.k==='s'?right(q):''}${steps(q)}${q.k==='s'&&!emp&&r.r<2&&!r.self?`<div class="row"><button data-same>${X.same}</button></div>`:''}</div>`};
+ const res=D&&s.res,sc=D&&score(s);
+ shell(s.title,`${D?`<section class="hero" style="margin-bottom:18px"><div class="sc"><b>${X.tot(sc,s.qs.length)}</b>${res.some(r=>r.help&&r.r===2)?`<span>${X.wh(res.filter(r=>r.help&&r.r===2).length)}</span>`:''}</div><h2>${T.msg[sc/s.qs.length>=.9?0:sc/s.qs.length>=.75?1:sc/s.qs.length>=.5?2:3]}</h2><div class="row" id="top"></div></section>`:''}
+ <div class="sh">${s.qs.map((q,n)=>{const x=sv(q);return`<article class="card" data-q="${q.id}"><div class="row sp"><b class="qnm">${n+1}</b>${D?'':`<button class="t" data-e aria-expanded="false">${X.ex}</button>`}</div>${qHead(q)}${words(q)}${inp(q)}${!D&&x.k==='f'&&(q.k==='m'||q.k==='w')?`<button class="t ch" data-c>${X.ch}</button>`:''}<div class="xp">${D?verdict(q,res[n]):''}</div></article>`}).join('')}</div>
+ ${D?`<div class="row ctr" id="bot" style="margin-top:20px"></div>`:`<div class="bar2"><span id="cnt" class="m"></span><button class="p" id="cor">${X.cor}</button></div>`}`,home,lang);
+ $('main').classList.add('wide');
+ if(D){const wr=res.filter(r=>r.r<2||r.help),P=s.rv&&s.part!=null?plan(s.s,s.rv):null,nx=P?chunks(P).findIndex((_,i)=>!P.d[i]):-1,B=`${nx>=0?`<button class="p" data-n>${X.nextS}</button>`:''}${wr.length?`<button class="${nx>=0?'':'p'}" data-w>${X.again}</button>`:''}${s.rv?`<button data-go="${home}">${X.back}</button>`:`<button data-nw>${X.nw}</button><button data-go="home">${T.home}</button>`}`;
+  for(const e of['#top','#bot'])$(e).innerHTML=B;wire();$$('[data-n]').forEach(b=>b.onclick=()=>runPart(s.s,s.rv,nx));
+  $$('[data-nw]').forEach(b=>b.onclick=()=>mixSheet(s.s,s.l));
+  $$('[data-w]').forEach(b=>b.onclick=()=>{const L=[...new Set(wr.map(r=>r.q.l))].map(i=>C.L.get(i)),old=new Set(s.qs.map(q=>q.id)),a=pickSet(L,SN-Math.min(4,wr.length),q=>!old.has(q.id));sheetStart({title:X.again,qs:[...shuf(wr).slice(0,SN-a.length).map(r=>r.q),...a],s:s.s||C.L.get(s.qs[0].l).s,rv:s.rv})});
+  $$('[data-same]').forEach(b=>b.onclick=()=>{const q=b.closest('[data-q]').dataset.q,r=res.find(x=>x.q.id===q);r.r=2;r.self=1;mark(me.id,r.q,1);log(s);const y=scrollY;sheet();scrollTo(0,y)});return}
+ const cnt=()=>{const n=s.qs.filter(q=>s.ans[q.id]!=null&&s.ans[q.id]!=='').length;$('#cnt').textContent=X.tot(n,s.qs.length)};cnt();
+ const bind=c=>{const q=C.Q.get(c.dataset.q),x=sv(q),I=$('[data-i]',c),xp=$('.xp',c);
+  if(I)I.oninput=()=>{s.ans[q.id]=I.value;save();cnt()};
+  $$('[data-o]',c).forEach(b=>b.onclick=()=>{const i=+b.dataset.o;s.ans[q.id]=x.k==='m'?x.o[i]:!!i;$$('[data-o]',c).forEach(z=>z.classList.toggle('sel',z===b));save();cnt()});
+  const cb=$('[data-c]',c);if(cb)cb.onclick=()=>{s.ch[q.id]=1;delete s.ans[q.id];const w=document.createElement('div');w.innerHTML=inp(q);I.replaceWith(w.firstElementChild);cb.remove();save();cnt();bind(c)};
+  const e=$('[data-e]',c);e.onclick=()=>{const o=e.getAttribute('aria-expanded')==='true';e.setAttribute('aria-expanded',!o);e.textContent=o?X.ex:X.hide;if(o)return xp.innerHTML='';
+   const sol=()=>{xp.innerHTML=`<div class="fb hi">${steps(q)}${right(q)}</div>`};if(s.help[q.id])return sol();
+   xp.innerHTML=`<div class="fb hi">${idea(q)}<div class="row"><button class="y" data-st>${X.steps}</button></div><p class="m">${X.stepsM}</p></div>`;$('[data-st]',xp).onclick=()=>{s.help[q.id]=1;save();sol()}}};
+ $$('[data-q]').forEach(bind);save();
+ $('#cor').onclick=()=>{const left=s.qs.filter(q=>s.ans[q.id]==null||s.ans[q.id]==='').length;if(!left)return grade();dlg.dir=d;dlg.onclose=()=>dlg.dir='rtl';dlg.className='';dlg.innerHTML=`<div class="g"><h2>${X.left(left)}</h2><div class="row"><button class="p" id="dn">${T.keep}</button><button id="dy">${X.cor}</button></div></div>`;dlg.showModal();$('#dn').onclick=()=>{dlg.close();const q=s.qs.find(q=>s.ans[q.id]==null||s.ans[q.id]==='');$(`[data-q="${q.id}"]`).scrollIntoView({block:'center'})};$('#dy').onclick=()=>{dlg.close();grade()}}}
+const score=s=>s.res.reduce((t,r)=>t+(r.r===2?(r.help||r.self?.5:1):r.r===1?.5:0),0);
+/* السجل بيحفظ إجاباته المكتوبة عشان ولي الأمر يشوفها */
+function log(s){DB.put('p_'+me.id,s.log,{t:s.title,m:'sheet',sc:score(s),tot:s.qs.length,sec:s.sec,s:s.s||'',wa:s.res.filter(r=>r.q.k==='s'&&r.a).map(r=>({q:r.q.id,a:String(r.a).slice(0,240),r:r.self?3:r.r}))});if(s.rv&&s.part!=null){const k='r:'+s.s+s.rv,e=prog(me.id)[k];if(e)DB.put('p_'+me.id,k,{ids:e.ids,n:e.n,d:{...e.d,[s.part]:[score(s),s.qs.length]}})}}
+function grade(){const s=sess;s.res=s.qs.map(q=>{const a=s.ans[q.id],x=sv(q),help=!!s.help[q.id],o={q,a,help};if(q.k==='s')Object.assign(o,meaning(q,a||''));else{const c=a==null||a===''?{ok:false}:check(x,x.k==='m'?x.o.indexOf(a):x.k==='o'?String(a).trim().split(/\s+/):a);o.r=c.ok?2:0;o.near=c.near}mark(me.id,q,o.r===2?(help?1:2):o.r);return o});
+ s.sec=Math.min(7200,Math.round((now()-s.t0)/1e3));s.done=1;s.log='t:'+id();LS.del('cur_'+me.id);log(s);sheet()}
+function mixSheet(sid,l){const L=l?[C.L.get(l)]:lessons(sid),S=C.S.get(sid||C.L.get(l).s),X=SX[S.lang==='en'?'en':'ar'];sheetStart({title:(l?lt(L[0]):nm(S))+' · '+X.sheet,qs:pickSet(L,SN),...(l?{l,s:S.id}:{s:S.id})})}
+
 /* صوت */
 const say=self.speechSynthesis&&self.SpeechSynthesisUtterance;
 function speak(t,l){if(!say)return;if(l!=='en')return;speechSynthesis.cancel();const x=new SpeechSynthesisUtterance(t.replace(/[*`]/g,'').replace(/_+/g,' … ').replace(/\p{Extended_Pictographic}/gu,''));x.lang='en-US';x.rate=.85;speechSynthesis.speak(x)}
 
 /* ============ الجلسات ============ */
-const pack=()=>({mode:sess.mode,title:sess.title,ids:sess.qs.map(q=>q.id),i:sess.i,ans:sess.ans,ord:sess.ord,t0:sess.t0,s:sess.s});
+const pack=()=>({mode:sess.mode,title:sess.title,ids:sess.qs.map(q=>q.id),i:sess.i,ans:sess.ans,ord:sess.ord,t0:sess.t0,s:sess.s,l:sess.l,help:sess.help,ch:sess.ch,rv:sess.rv,part:sess.part});
 function start(o){sess={i:0,ans:{},ord:{},st:[],t0:now(),pool:[],...o};go('run')}
 function practice(l){const p=prog(me.id),q=qsOf(l.id),m=mastery(me.id,q),n=Math.min(me.g<4?8:10,q.length);
  if(!q.length)return toast(TL(langOf({l:l.id})).noQ);
@@ -378,7 +526,7 @@ function exam(t,qs,n,sid){const by={};for(const q of shuf(qs.filter(auto)))(by[q
  pick.sort((a,b)=>a.v-b.v);sess=null;start({mode:'exam',title:t,qs:pick,s:sid})}
 /* المصطلحات: اختيار في الأول، وكتابة لما يتقن */
 function view(q){if(q.k!=='w')return q;const k=sess.mode+q.id;if(sess.ord[k]==='f')return{...q,k:'f'};
- if(!sess.ord[k]){if(sess.mode!=='exam'&&(prog(me.id)['q:'+q.id]?.b||0)>=2&&me.g>3){sess.ord[k]='f';return{...q,k:'f'}}
+ if(!sess.ord[k]){if(sess.mode==='practice'&&(prog(me.id)['q:'+q.id]?.b||0)>=2&&me.g>3){sess.ord[k]='f';return{...q,k:'f'}}
   const s=C.L.get(q.l).s,o=shuf([...new Set([...qsOf(q.l),...shuf(lessons(s).flatMap(l=>qsOf(l.id)))].filter(x=>x.k==='w'&&x.id!==q.id&&!x.a.some(y=>q.a.includes(y))).map(x=>x.a[0]))].slice(0,6)).slice(0,3);sess.ord[k]=shuf([q.a[0],...o])}
  const o=sess.ord[k];return{...q,k:'m',o,a:o.indexOf(q.a[0])}}
 const order=q=>q.k==='m'?(sess.ord['o'+q.id]??=q.o.every(x=>/^[<>=]$/.test(x))?q.o.map((_,i)=>i):shuf(q.o.map((_,i)=>i))):q.k==='o'?(sess.ord['o'+q.id]??=(()=>{let s,n=0;do s=shuf(q.a.map((_,i)=>i));while(s.every((x,i)=>x===i)&&n++<9);return s})()):null;
@@ -392,7 +540,7 @@ function ask(){const s=sess,raw=s.mode==='exam'?s.qs[s.i]:nextQ();if(!raw)return
  shell(s.title,`<div class="q"><div class="seg" role="img" aria-label="${T.q(s.i+1,tot)}">${[...Array(tot)].map((_,i)=>`<i class="${ex?(s.ans[s.qs[i].id]!=null?'d':''):s.st[i]===2?'o':s.st[i]!=null?'x':''}"></i>`).join('')}</div>
  <div class="row sp"><span class="m">${T.q(s.i+1,tot)} · ${kn} · ${T.lv[raw.v]}${raw.x?' · '+T.extra:''}</span>${say&&ltr(raw)?`<button class="t" id="spk">${T.hear}</button>`:''}</div>
  ${qHead(q)}${body}<div id="fb"></div><div class="row" id="act"></div></div>`,'quit',lang);
- $('[data-go=quit]').onclick=()=>{if(ex)LS.set('cur_'+me.id,pack());const t=s.l?'l-'+s.l:s.s?'s-'+s.s:'home';if(!ex&&s.st.length)return finish();sess=null;go(t)};
+ $('[data-go=quit]').onclick=()=>{if(ex)LS.set('cur_'+me.id,pack());const t=s.rv?`r-${s.s}-${s.rv}`:s.l?'l-'+s.l:s.s?'s-'+s.s:'home';if(!ex&&s.st.length)return finish();sess=null;go(t)};
  $('#spk')&&($('#spk').onclick=()=>speak((q.p?q.p+' ':'')+q.q+(q.k==='m'?'. '+wo.map(i=>q.o[i]).join('. '):''),d==='ltr'?'en':'ar'));
  const act=$('#act');let val=ex?s.ans[raw.id]??null:null;
  const read=()=>{if($('#ansF'))val=$('#ansF').value};
@@ -413,12 +561,12 @@ function ask(){const s=sess,raw=s.mode==='exam'?s.qs[s.i]:nextQ();if(!raw)return
 function submit(){const left=sess.qs.filter(q=>sess.ans[q.id]==null||sess.ans[q.id]==='').length;const f=()=>{dlg.close();finish()},T=TL(langOf(sess));dlg.dir=langOf(sess)==='en'?'ltr':'rtl';dlg.onclose=()=>dlg.dir='rtl';if(!left)return finish();dlg.className='';dlg.innerHTML=`<div class="g"><h2>${T.left(left)}</h2><p>${T.leftP}</p><div class="row"><button class="p" id="dn">${T.keep}</button><button id="dy">${T.yes}</button></div></div>`;dlg.showModal();$('#dn').onclick=()=>{dlg.close();const k=sess.qs.findIndex(q=>sess.ans[q.id]==null||sess.ans[q.id]==='');sess.i=k;ask()};$('#dy').onclick=f}
 function finish(){const s=sess;if(s.mode==='exam'){s.res=s.qs.map(q=>{const vq=view(q),a=s.ans[q.id],v=vq.k==='m'?(a==null?-1:vq.o.indexOf(a)):a??(vq.k==='o'?[]:'');const ok=a!=null&&check(vq,v).ok;mark(me.id,q,ok?2:0);return{q,ok,a}});s.sc=s.res.filter(r=>r.ok).length;s.tot=s.qs.length;LS.del('cur_'+me.id)}
  else{if(!s.st.length){sess=null;return go(s.l?'l-'+s.l:'home')}s.sc=s.st.filter(x=>x===2).length;s.tot=s.st.length}
- s.done=1;const lid=s.l||'';DB.put('p_'+me.id,'t:'+id(),{t:s.title,m:s.mode,sc:s.sc,tot:s.tot,sec:Math.min(7200,Math.round((now()-s.t0)/1e3)),s:s.s||C.L.get(lid)?.s||''});result()}
+ s.done=1;if(s.rv&&s.part!=null){const k='r:'+s.s+s.rv,e=prog(me.id)[k];if(e)DB.put('p_'+me.id,k,{ids:e.ids,n:e.n,d:{...e.d,[s.part]:[s.sc,s.tot]}})}const lid=s.l||'';DB.put('p_'+me.id,'t:'+id(),{t:s.title,m:s.mode,sc:s.sc,tot:s.tot,sec:Math.min(7200,Math.round((now()-s.t0)/1e3)),s:s.s||C.L.get(lid)?.s||''});result()}
 function result(){const s=sess,lang=langOf(s)||'ar',T=TL(lang),p=Math.round(100*s.sc/s.tot),msg=T.msg[p>=90?0:p>=75?1:p>=50?2:3];
  let weak=[];if(s.mode==='exam'){const m={};for(const r of s.res){const x=m[r.q.l]??={n:0,ok:0};x.n++;x.ok+=r.ok}weak=Object.entries(m).filter(([,x])=>x.ok<x.n).sort((a,b)=>a[1].ok/a[1].n-b[1].ok/b[1].n).slice(0,3)}
  shell(T.res,`<div class="q"><section class="hero"><div class="sc"><b>${p}%</b><span>${T.of(s.sc,s.tot,s.mode==='exam')}</span></div><h2>${msg}</h2></section>
  ${weak.length?`<section class="card"><h3>${T.focus}</h3>${weak.map(([l,x])=>`<button class="ls" data-go="l-${esc(l)}"><span><b dir="auto">${esc(C.L.get(l).t)}</b><br><span class="m">${T.fx(x.ok,x.n)}</span></span></button>`).join('')}</section>`:''}
- <div class="row"><button class="p" data-go="${s.l?'l-'+s.l:s.s?'s-'+s.s:'home'}">${T.toL}</button><button data-go="home">${T.home}</button></div>
+ <div class="row"><button class="p" data-go="${s.rv?`r-${s.s}-${s.rv}`:s.l?'l-'+s.l:s.s?'s-'+s.s:'home'}">${s.rv?SX[lang==='en'?'en':'ar'].back:T.toL}</button><button data-go="home">${T.home}</button></div>
  <div dir="rtl">${taleCard()}</div>
  ${s.mode==='exam'?`<section><h2>${T.fix}</h2>${s.res.map((r,i)=>{const d=ltr(r.q)?'ltr':'rtl';return`<div class="it" style="gap:10px"><div class="row"><b style="color:var(--${r.ok?'ok':'no'})">${i+1}. ${r.ok?T.R:T.W}</b></div>${qHead(r.q).replace('class="qt"','class="qt" style="font-size:17px"')}<div class="fb ${r.ok?'ok':'no'}">${r.ok?'':`<p>${T.yours}: <bdi dir="${d}">${esc(r.a==null||r.a===''?T.none:r.q.k==='t'?tf(r.q)[r.a?0:1]:Array.isArray(r.a)?r.a.join(' '):r.a)}</bdi></p>`}<p>${T.cor}: <bdi dir="${d}"><b>${rich(ansTxt(r.q))}</b></bdi></p>${r.q.e?`<p dir="${dirOf(r.q.e)}"><b>${T.why}</b> ${rich(r.q.e)}</p>`:''}</div></div>`}).join('')}</section>`:''}</div>`,0,lang)}
 
@@ -433,7 +581,8 @@ function track(el){el.innerHTML=`<div class="g" style="gap:34px">${kids().map(([
  <div class="card g">${S.map(s=>{const q=lessons(s.id).flatMap(l=>qsOf(l.id)),m=mastery(k,q);return`<div><div class="row sp"><b>${esc(s.ar)}</b><span class="m">جاوب ${seen(k,q)} من ${q.length} · فاهم ${m}%</span></div><div class="bar"><i style="width:${m}%"></i></div></div>`}).join('')||'مفيش مواد'}</div>
  ${weak.length?`<div class="card"><h3>دروس محتاجة قعدة معاه</h3>${weak.map(([l,m])=>`<p style="margin-top:6px"><bdi>${esc(l.t)}</bdi> <span class="m">${esc(l.ta)}</span></p>`).join('')}</div>`:''}
  ${hard.length?`<div class="card"><h3>أسئلة بيغلط فيها</h3>${hard.map(([q,e])=>`<div class="it"><p dir="auto">${rich(q.q)}</p><p class="m">الصح: ${ansB(q)} · مرات الغلط: ${e.w}</p>${q.e?`<p class="m">${rich(q.e)}</p>`:''}</div>`).join('')}</div>`:''}
- ${L.length?`<details><summary>آخر النتايج</summary>${L.slice(0,20).map(x=>`<div class="it row sp"><span>${esc(x.t)} <span class="m">${x.m==='exam'?'اختبار':'تدريب'} · ${new Date(x.u).toLocaleDateString('ar-EG',{day:'numeric',month:'long'})}</span></span><b>${esc(x.sc)}/${esc(x.tot)}</b></div>`).join('')}</details>`:''}</section>`}).join('')}<p class="m">${esc(Sync.st)}</p></div>`}
+ ${(W=>W.length?`<details><summary>إجاباته المكتوبة</summary><p class="m">المنصة بتصححها بالكلمات والأفكار، فبص عليها كل فترة.</p>${W.map(w=>{const q=C.Q.get(w.q);return`<div class="it"><p dir="auto"><b>${rich(q.q)}</b></p><p dir="auto">${esc(w.a)}</p><p class="m">${['المنصة شايفاها ناقصة','نص الدرجة','اتحسبت صح','هو قال إنها نفس المعنى'][w.r]} · النموذجية: <bdi>${rich(q.a)}</bdi></p></div>`}).join('')}</details>`:'')(L.flatMap(x=>x.wa||[]).filter(w=>C.Q.has(w.q)).slice(0,15))}
+ ${L.length?`<details><summary>آخر النتايج</summary>${L.slice(0,20).map(x=>`<div class="it row sp"><span>${esc(x.t)} <span class="m">${x.m==='exam'?'اختبار':x.m==='sheet'?'شيت':'تدريب'} · ${new Date(x.u).toLocaleDateString('ar-EG',{day:'numeric',month:'long'})}</span></span><b>${esc(x.sc)}/${esc(x.tot)}</b></div>`).join('')}</details>`:''}</section>`}).join('')}<p class="m">${esc(Sync.st)}</p></div>`}
 
 /* المعاني: اختياراته في الحكايات + اللي شافه الأب والأم بنفسهم */
 function meanings(el){const X=DB.get('extra');el.innerHTML=`<div class="g" style="gap:34px"><p>كل يوم بيظهر للولد حكاية واحدة. اختياره بيكمّلها ومابيشوفش درجات. حكايات الصغيرين بالصور: النجمة هي البنت، والوردة ماما، والكتاب بابا، والكورة الأخ الكبير، والقلب المنوّر أو اللي عليه غيمة هو النتيجة. الاختيار بيقول هو فاهم إيه، واللي بتشوفه في البيت هو التقييم الحقيقي.</p>${kids().map(([k,v])=>{const p=prog(k),T=tales(+v.g),ms=[...new Set(T.map(s=>s.m))];
@@ -535,7 +684,8 @@ async function copy(t){try{await navigator.clipboard.writeText(t);toast('اتن�
 const backup=()=>JSON.stringify({app:'fahem',v:1,at:new Date().toISOString(),docs:Object.fromEntries(['users','extra',...kids().map(([k])=>'p_'+k)].map(n=>[n,DB.get(n)]))});
 function settings(el){const art=!!self.claude||/claude/.test(location.hostname);el.innerHTML=`<div class="g" style="gap:26px"><section class="card g"><h2>الحفظ</h2><p>${esc(Sync.st)}</p><p class="m">الأكواد مكتوبة في الشيت بتاعك، صفحة Codes. لو غيّرت كود هناك، الأجهزة اللي بالكود القديم هتطلب الجديد.</p>
  <div class="row"><button class="p" id="bc">انسخ نسخة احتياطية</button>${art?'':'<button id="bd">نزّلها ملف</button>'}</div><label>استرجاع: الصق النسخة هنا<textarea id="br" dir="ltr"></textarea></label><label>أو افتح ملف النسخة<input type="file" id="bf" accept=".json,.txt"></label><div class="row"><button id="bg">استرجع</button></div></section>
- <section class="card g"><h2>المستخدمين</h2>${Object.entries(DB.get('users')).filter(([,v])=>!v.del).map(([k,v])=>`<div class="it"><div class="row sp"><b>${esc(v.n)} <span class="m">${v.r==='p'?'ولي أمر':'Grade '+esc(v.g)}</span></b><span class="row"><button data-n="${esc(k)}">تعديل</button>${v.r==='s'||k===me.id?`<button data-p="${esc(k)}">${v.pin||v.hasPin?'غيّر الرقم السري':'حط رقم سري'}</button>`:''}</span></div></div>`).join('')}<div class="row"><button id="nu">أضف طالب</button></div></section><section class="card g"><h2>الجهاز ده</h2><p>امسح الكود والبيانات من الجهاز لو مش هتستخدمه تاني.</p><div class="row"><button id="fg">افصل الجهاز</button></div></section></div>`;
+ <section class="card g"><h2>المستخدمين</h2>${Object.entries(DB.get('users')).filter(([,v])=>!v.del).map(([k,v])=>`<div class="it"><div class="row sp"><b>${esc(v.n)} <span class="m">${v.r==='p'?'ولي أمر':'Grade '+esc(v.g)}</span></b><span class="row"><button data-n="${esc(k)}">تعديل</button>${v.r==='s'||k===me.id?`<button data-p="${esc(k)}">${v.pin||v.hasPin?'غيّر الرقم السري':'حط رقم سري'}</button>`:''}</span></div></div>`).join('')}<div class="row"><button id="nu">أضف طالب</button></div></section><section class="card g"><h2>مراجعة الـ Midterm</h2><p class="m">اختار آخر درس داخل في امتحان نص الترم لكل مادة. الـ Final دايمًا فيها المنهج كله.</p>${[...C.S.values()].map(s=>`<label>${esc(s.ar)} <span class="m">(Grade ${esc(s.g)})</span><select data-md="${esc(s.id)}">${lessons(s.id).map((l,i)=>`<option value="${i+1}"${i+1===midN(s.id)?' selected':''}>${i+1}. ${esc(l.ta||l.t)}</option>`).join('')}</select></label>`).join('')}</section><section class="card g"><h2>الجهاز ده</h2><p>امسح الكود والبيانات من الجهاز لو مش هتستخدمه تاني.</p><div class="row"><button id="fg">افصل الجهاز</button></div></section></div>`;
+ $$('[data-md]',el).forEach(x=>x.onchange=()=>{DB.put('extra','m:'+x.dataset.md,{n:+x.value});toast('اتحفظ')});
  $('#fg').onclick=e=>{const b=e.target;if(b.dataset.sure)forget();else{b.dataset.sure=1;b.textContent='متأكد؟ دوس تاني'}};
  $('#bc').onclick=()=>copy(backup());$('#bd')&&($('#bd').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([backup()],{type:'application/json'}));a.download='fahem-backup.json';a.click()});
  $('#bf').onchange=async e=>{if(e.target.files[0])$('#br').value=await e.target.files[0].text()};
