@@ -248,7 +248,7 @@ const wire=(r=app)=>$$('[data-go]',r).forEach(b=>b.onclick=()=>go(b.dataset.go))
 const ICON={math:'2+x',sci:'H₂O',eng:'Aa',ar:'ض',rel:'<svg width="34" height="34" viewBox="0 0 34 34"><path d="M22 4a14 14 0 1 0 8 20A12 12 0 0 1 22 4z" fill="#fff"/></svg>'},icon=s=>{const k=Object.keys(ICON).find(k=>s.id.endsWith('-'+k));return k?ICON[k]:esc((s.ar||s.en)[0])};
 function route(){if(!me)return login();const h=location.hash.slice(1)||'home';
  if(h!=='run'&&sess&&!sess.done&&sess.mode==='exam')LS.set('cur_'+me.id,pack());
- if(me.r==='p')return parent(h);
+ if(me.r==='p')return h.startsWith('pv-')?story(h.slice(3)):parent(h);
  if(h==='run')return sess?(sess.done?result():ask()):go('home');
  if(h.startsWith('v-'))return story(h.slice(2));if(h.startsWith('s-'))return subject(h.slice(2));if(h.startsWith('l-'))return lesson(h.slice(2));home()}
 addEventListener('hashchange',route);
@@ -283,27 +283,29 @@ const tales=g=>STORIES.filter(s=>s.g===(g<5?2:7)),shown=g=>tales(g).filter(s=>!D
 function nextTale(){const p=prog(me.id),L=shown(me.g),e=s=>p['v:'+s.id];if(L.some(s=>e(s)&&dk(e(s).u)===dk(now())))return;
  return L.find(s=>!e(s))||L.filter(s=>e(s).u<now()-21*DAY).sort((a,b)=>e(a).u-e(b).u)[0]}
 const taleCard=()=>{const s=nextTale();return s?`<button class="sub tale" data-go="v-${s.id}">${s.art?`<span class="pic">${ART[s.art]}</span>`:'<span class="ic"><svg width="34" height="34" viewBox="0 0 34 34"><path d="M5 6h24q3 0 3 3v13q0 3-3 3H17l-8 6v-6H5q-3 0-3-3V9q0-3 3-3z" fill="#fff"/></svg></span>'}<span><span class="m">${s.g===2?'حكاية النهارده':'موقف النهارده'}</span><h3>${esc(s.t)}</h3></span></button>`:''};
-function story(i){const s=tales(me.g).find(x=>x.id===i);if(!s)return go('home');if(s.p)return listen(s);let first=true;const ord=shuf(s.o.map((_,k)=>k)),ps=x=>x.split('\n').filter(Boolean).map(y=>`<p>${rich(y)}</p>`).join('');
- shell(s.t,`<div class="q tl">${s.art?ART[s.art]:''}<div class="g" id="tx">${ps(s.x)}</div><div id="nx" class="g"></div></div>`,'home');
+/* ولي الأمر بيجرّب الحكاية من غير ما تتسجل */
+const pv=()=>me.r==='p',hm=()=>pv()?'mean':'home',keep=(s,v)=>{if(!pv())DB.put('p_'+me.id,'v:'+s.id,v)};
+function story(i){const s=(pv()?STORIES:tales(me.g)).find(x=>x.id===i);if(!s)return go('home');if(s.p)return listen(s);let first=true;const ord=shuf(s.o.map((_,k)=>k)),ps=x=>x.split('\n').filter(Boolean).map(y=>`<p>${rich(y)}</p>`).join('');
+ shell(s.t,`<div class="q tl">${s.art?ART[s.art]:''}<div class="g" id="tx">${ps(s.x)}</div><div id="nx" class="g"></div></div>`,hm());
  const hear=t=>say?`<button class="t" data-h>اسمعها</button>`:'',wh=t=>$$('[data-h]',$('#nx')).forEach(b=>b.onclick=()=>speak(t,'ar'));
  const open=()=>{$('#nx').innerHTML=`<div class="op">${ord.map(k=>`<button data-k="${k}">${esc(s.o[k][0])}</button>`).join('')}</div><div class="row">${hear()}</div>`;wh(s.x+' … '+ord.map(k=>s.o[k][0]).join(' … '));
-  $$('[data-k]').forEach(b=>b.onclick=()=>{const k=+b.dataset.k,o=s.o[k];if(first){first=false;const e=prog(me.id)['v:'+s.id];DB.put('p_'+me.id,'v:'+s.id,{c:k,s:o[2],n:(e?.n||0)+1})}
-   $('#nx').innerHTML=`<p class="pick">${esc(o[0])}</p><div>${ps(o[1])}</div>${o[2]===2?`<div class="hook" style="font-size:19px">${ps(s.e)}</div>`:''}<div class="row">${o[2]===2?`<button class="p" data-go="home">الرئيسية</button>`:`<button class="p" id="bk">نرجع للحظة دي ونغيّر الطريق</button>`}${hear()}</div>`;
+  $$('[data-k]').forEach(b=>b.onclick=()=>{const k=+b.dataset.k,o=s.o[k];if(first){first=false;const e=prog(me.id)['v:'+s.id];keep(s,{c:k,s:o[2],n:(e?.n||0)+1})}
+   $('#nx').innerHTML=`<p class="pick">${esc(o[0])}</p><div>${ps(o[1])}</div>${o[2]===2?`<div class="hook" style="font-size:19px">${ps(s.e)}</div>`:''}<div class="row">${o[2]===2?`<button class="p" data-go="${hm()}">${pv()?'رجوع للمعاني':'الرئيسية'}</button>`:`<button class="p" id="bk">نرجع للحظة دي ونغيّر الطريق</button>`}${hear()}</div>`;
    wh(o[1]+(o[2]===2?' … '+s.e:''));wire($('#nx'));$('#bk')&&($('#bk').onclick=()=>{ord.splice(ord.indexOf(k),1);open()});$('#nx').scrollIntoView({block:'nearest'})})};open()}
 
 /* حكاية بتتسمع: جملة في كل شاشة، والكلمة اللي تدوس عليها تتنطق، وفي الآخر جملة واحدة تقراها بنفسها */
 const EAR='<svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 9h5l7-6v20l-7-6H3z" fill="currentColor"/><path d="M18 8q4 5 0 10M21 5q6 8 0 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>';
 function listen(s){let first=true;const ord=shuf(s.o.map((_,k)=>k)),wd=x=>x.split(' ').map(w=>`<span class="wd">${esc(w)}</span>`).join(' ');
- const scr=(body,btns)=>{speechSynthesis?.cancel?.();shell(s.t,`<div class="q ls2">${ART[s.art]}${body}<div class="row ctr">${btns}</div></div>`,'home');$$('.wd').forEach(w=>w.onclick=()=>speak(w.textContent,'ar',.7))};
+ const scr=(body,btns)=>{speechSynthesis?.cancel?.();shell(s.t,`<div class="q ls2">${ART[s.art]}${body}<div class="row ctr">${btns}</div></div>`,hm());$$('.wd').forEach(w=>w.onclick=()=>speak(w.textContent,'ar',.7))};
  const ear=t=>say?`<button class="ear" id="er" aria-label="${t}">${EAR} ${t}</button>`:'';
  const lines=(L,i,then)=>{scr(`<p class="big">${wd(L[i])}</p>`,`${ear('سمّعني')}<button class="p" id="nx">كمّل</button>`);speak(L[i],'ar');$('#er')&&($('#er').onclick=()=>speak(L[i],'ar'));$('#nx').onclick=()=>i+1<L.length?lines(L,i+1,then):then()};
  const pick=()=>{scr(`<div class="op">${ord.map(k=>`<div class="ch"><button data-k="${k}">${esc(s.o[k][0])}</button>${say?`<button class="ear" data-e="${k}" aria-label="سمّعني: ${esc(s.o[k][0])}">${EAR}</button>`:''}</div>`).join('')}</div>`,'');speak(ord.map(k=>s.o[k][0]).join(' … '),'ar');
   $$('[data-e]').forEach(b=>b.onclick=()=>speak(s.o[b.dataset.e][0],'ar'));
-  $$('[data-k]').forEach(b=>b.onclick=()=>{const k=+b.dataset.k,o=s.o[k];if(first){first=false;const e=prog(me.id)['v:'+s.id];DB.put('p_'+me.id,'v:'+s.id,{c:k,s:o[2],n:(e?.n||0)+1,rd:e?.rd||0})}
+  $$('[data-k]').forEach(b=>b.onclick=()=>{const k=+b.dataset.k,o=s.o[k];if(first){first=false;const e=prog(me.id)['v:'+s.id];keep(s,{c:k,s:o[2],n:(e?.n||0)+1,rd:e?.rd||0})}
    lines(o[1].split('\n'),0,()=>{if(o[2]===2)return gold();ord.splice(ord.indexOf(k),1);back()})})};
  const back=()=>{scr('<p class="big">نرجع ونغيّر الطريق؟</p>','<button class="p" id="nx">يلا نرجع</button>');speak('نرجع ونغيّر الطريق؟','ar');$('#nx').onclick=pick};
  const gold=()=>{scr(`<p class="m" style="text-align:center">اقريها بصوتك</p><p class="big gd">${wd(s.gold)}</p>`,`${ear('ساعديني')}<button class="p" id="nx">قريتها</button>`);$('#er')&&($('#er').onclick=()=>speak(s.gold,'ar',.65));
-  $('#nx').onclick=()=>{const e=prog(me.id)['v:'+s.id];DB.put('p_'+me.id,'v:'+s.id,{c:e.c,s:e.s,n:e.n,rd:(e.rd||0)+1});toast('برافو عليكي!');go('home')}};
+  $('#nx').onclick=()=>{const e=prog(me.id)['v:'+s.id]||{};keep(s,{c:e.c,s:e.s,n:e.n,rd:(e.rd||0)+1});toast('برافو عليكي!');go(hm())}};
  lines(s.p,0,pick)}
 
 /* صوت */
@@ -386,9 +388,9 @@ function meanings(el){const X=DB.get('extra');el.innerHTML=`<div class="g" style
  return`<section class="g"><div class="hero"><div class="row sp"><h1>${esc(v.n)}</h1><span>شاف ${T.filter(s=>p['v:'+s.id]).length} من ${T.length}</span></div></div>${ms.map(m=>{const S=T.filter(s=>s.m===m),d=S.map(s=>p['v:'+s.id]).filter(Boolean),a=d.reduce((t,x)=>t+x.s,0)/d.length,b=p['b:'+m];
   return`<div class="card g"><div class="row sp"><h3>${MEAN[m]}</h3><span class="m">${!d.length?'لسه ماشافش حكايتها':a>=1.5?'اختياره قريب من المعنى':a>=.75?'في النص، كلمة منك تفرق':'محتاجة قعدة كلام هادية'}</span></div>
   <div class="row" role="group" aria-label="اللي شفته في البيت"><span class="m">شفتها في البيت:</span>${['لسه','أحيانًا','كتير'].map((t,r)=>`<button data-b="${esc(k)}|${m}|${r}" aria-pressed="${b?.r===r}" class="${b?.r===r?'p':''}">${t}</button>`).join('')}</div>
-  ${S.map(s=>{const e=p['v:'+s.id],off=X['h:'+s.id]?.off;return`<details><summary><span>${esc(s.t)}${off?' <span class="m">(مخفية)</span>':''}</span></summary><div class="g" style="padding-bottom:10px">${s.art?`<div style="max-width:260px">${ART[s.art]}</div>`:''}<p style="white-space:pre-line">${rich(s.x)}</p>${s.o.map((o,i)=>`<div class="it"><b>${esc(o[0])}${e?.c===i?' <span class="m">(اختياره)</span>':''}</b><span class="m">${esc(o[1]).replace(/\n/g,' ')}</span></div>`).join('')}<p style="white-space:pre-line">${rich(s.e)} <span class="m">(${esc(s.r)})</span></p>${s.gold?`<p><b>جملة القراية:</b> ${esc(s.gold)} <span class="m">${e?.rd?'(قالت إنها قرتها)':'(لسه)'}</span></p>`:''}<p><b>افتح كلام معاه:</b> ${esc(s.k)}</p><p class="m">المرجع في المعنى: ${esc(BK[s.b])}. الحكاية نفسها مؤلفة للمنصة.</p><div class="row"><button data-hd="${s.id}">${off?'رجّع الحكاية':'اخفي الحكاية'}</button></div></div></details>`}).join('')}</div>`}).join('')}</section>`}).join('')}</div>`;
+  ${S.map(s=>{const e=p['v:'+s.id],off=X['h:'+s.id]?.off;return`<details><summary><span>${esc(s.t)}${off?' <span class="m">(مخفية)</span>':''}</span></summary><div class="g" style="padding-bottom:10px">${s.art?`<div style="max-width:260px">${ART[s.art]}</div>`:''}<p style="white-space:pre-line">${rich(s.x)}</p>${s.o.map((o,i)=>`<div class="it"><b>${esc(o[0])}${e?.c===i?' <span class="m">(اختياره)</span>':''}</b><span class="m">${esc(o[1]).replace(/\n/g,' ')}</span></div>`).join('')}<p style="white-space:pre-line">${rich(s.e)} <span class="m">(${esc(s.r)})</span></p>${s.gold?`<p><b>جملة القراية:</b> ${esc(s.gold)} <span class="m">${e?.rd?'(قالت إنها قرتها)':'(لسه)'}</span></p>`:''}<p><b>افتح كلام معاه:</b> ${esc(s.k)}</p><p class="m">المرجع في المعنى: ${esc(BK[s.b])}. الحكاية نفسها مؤلفة للمنصة.</p><div class="row"><button class="p" data-go="pv-${s.id}">جرّبها زي ما بتظهر</button><button data-hd="${s.id}">${off?'رجّع الحكاية':'اخفي الحكاية'}</button></div></div></details>`}).join('')}</div>`}).join('')}</section>`}).join('')}</div>`;
  const re=()=>{const o=$$('details[open]',el).map(d=>$$('details',el).indexOf(d)),y=scrollY;meanings(el);o.forEach(i=>$$('details',el)[i].open=true);scrollTo(0,y)};
- $$('[data-b]',el).forEach(b=>b.onclick=()=>{const[k,m,r]=b.dataset.b.split('|');DB.put('p_'+k,'b:'+m,{r:+r});re()});
+ wire(el);$$('[data-b]',el).forEach(b=>b.onclick=()=>{const[k,m,r]=b.dataset.b.split('|');DB.put('p_'+k,'b:'+m,{r:+r});re()});
  $$('[data-hd]',el).forEach(b=>b.onclick=()=>{const i='h:'+b.dataset.hd;DB.put('extra',i,{off:DB.get('extra')[i]?.off?0:1});re()})}
 
 let libF={s:'',t:'',fix:0};
