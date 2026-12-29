@@ -31,6 +31,8 @@ main{padding-block:22px 70px}
 .sub{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;text-align:start;width:100%;background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:14px;font-weight:400}.sub .ic{width:64px;height:64px;border-radius:18px;background:var(--a);color:#fff;display:grid;place-items:center;font:800 25px "Baloo Bhaijaan 2",Tahoma;direction:ltr}
 .un{margin-top:26px}.ls{display:flex;gap:12px;align-items:center;width:100%;text-align:start;background:none;color:var(--ink);border-radius:0;border-bottom:1px solid var(--line);padding:12px 2px;font-weight:400}.ring{flex:none;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font:700 13px "Readex Pro";background:radial-gradient(closest-side,var(--card) 76%,#0000 78%),conic-gradient(var(--a) calc(var(--p)*1%),var(--line) 0)}
 .hook{background:var(--a);color:#fff;border-radius:22px;padding:20px;font:600 21px/1.5 "Baloo Bhaijaan 2",Tahoma}.notes{padding:0;margin:0;list-style:none;display:grid;gap:10px}.notes li{background:var(--al);border-radius:14px;padding:12px 14px}
+/* حكايات */
+.tale:has(.pic){grid-template-columns:minmax(0,480px)}.tale .m{display:block}.tale h3{font-size:22px}.tl{font-size:18px;line-height:1.9}.kid .tl{font-size:21px}.pick{background:var(--al);color:var(--at);font-weight:700;border-radius:16px;padding:10px 16px}
 /* quiz */
 .q{max-width:720px;margin:auto;display:grid;gap:16px}.qt{font-size:20px;font-weight:600;line-height:1.55;white-space:pre-line;overflow-wrap:anywhere}.kid .qt{font-size:25px}.pas{background:var(--al);border-radius:14px;padding:14px;line-height:1.8}
 .fig{background:#fff;color:#1c1a2b;border:1px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-wrap:wrap;gap:12px;justify-content:safe center;direction:ltr;overflow-x:auto}.fig img{max-width:100%;max-height:260px;height:auto}.fig svg{width:100%;height:auto}.veg{font-size:clamp(17px,5.4vw,30px);line-height:1.5;text-align:center;white-space:nowrap}.ft{border-collapse:collapse;font-size:15px}.ft td{border:1px solid #777;padding:5px 6px;text-align:center}
@@ -115,9 +117,9 @@ const ansB=q=>`<bdi dir="${dirOf(ansTxt(q))}">${rich(ansTxt(q))}</bdi>`;
 /* ============ الدخول ============ */
 let me=null,pinH='',sess=null;
 const app=$('#app'),dlg=$('#dlg');
-const face=(c,h,x)=>`<circle r="30" cy="2" fill="${c}"/>${h}<circle cx="-10" cy="0" r="3.4"/><circle cx="10" cy="0" r="3.4"/><path d="M-9 12q9 9 18 0" fill="none" stroke="#1c1a2b" stroke-width="3" stroke-linecap="round"/>${x||''}`;
-const FACES={dad:face('#e9b68c','<path d="M-31-2q0-34 31-34t31 34q-6-16-20-17-22 2-42 17z" fill="#2b2230"/>','<path d="M-22 14q22 30 44 0-6 22-22 22t-22-22z" fill="#2b2230"/>'),mom:face('#f0c29c','<path d="M-38 34q-8-74 38-74t38 74q-12 8-16-8 14-44-22-44t-22 44q-4 16-16 8z" fill="#c92a62"/>'),boy:face('#eab88f','<path d="M-31 0q-4-38 31-38 34 0 31 36-8-20-14-20l-8-8-6 9-8-8-6 9-8-6q-8 8-12 26z" fill="#4a2b18"/>'),girl:face('#f3c8a2','<path d="M-31 6q-6-42 31-42t31 42q-4-22-18-26-26 14-44 26z" fill="#5a3218"/><circle cx="-36" cy="6" r="13" fill="#5a3218"/><circle cx="36" cy="6" r="13" fill="#5a3218"/><path d="M12-36l14-8v16zM12-36l-14-8v16z" fill="#c92a62"/>')};
-const anyFace=k=>FACES[k]||face('#eab88f','<path d="M-31 0q0-36 31-36t31 36q-14-18-31-18T-31 0z" fill="#33261f"/>');
+/* رمز كل شباك: أشياء بس، من غير أشخاص ولا وشوش */
+const FACES={dad:'<path d="M0-18q-16-12-36-8v44q20-4 36 8 16-12 36-8v-44q-20-4-36 8z" fill="#fff" stroke="#1f5fd6" stroke-width="5" stroke-linejoin="round"/><path d="M0-18v44M-26-10q10-1 18 4M-26 2q10-1 18 4M26-10q-10-1-18 4M26 2q-10-1-18 4" fill="none" stroke="#1f5fd6" stroke-width="3" stroke-linecap="round"/>',mom:'<path d="M0 8v32M0 30q-18 2-20-12 16-2 20 12zM0 34q16 0 18-12-14-2-18 12z" fill="#58b368" stroke="#3d8b4d" stroke-width="4"/><g fill="#e4577f"><circle cy="-30" r="12"/><circle cx="15" cy="-19" r="12"/><circle cx="9" cy="-2" r="12"/><circle cx="-9" cy="-2" r="12"/><circle cx="-15" cy="-19" r="12"/></g><circle cy="-15" r="10" fill="#ffc83d"/>',boy:'<circle r="35" cy="-3" fill="#fff" stroke="#1c1a2b" stroke-width="3"/><path d="M0-17l14 10-5 16H-9l-5-16z"/><path d="M0-17v-20M14-7l19-7M9 9l12 17M-9 9l-12 17M-14-7l-19-7" stroke="#1c1a2b" stroke-width="3"/><path d="M-10-36h20l-10 8zM32-16l2 18-9-6zM-32-16l-2 18 9-6zM12 29l12-8-2-6zM-12 29l-12-8 2-6z"/>',girl:'<path d="M0-40l11 24 26 3-19 18 5 26L0 18l-23 13 5-26-19-18 26-3z" fill="#ffc83d" stroke="#e09a00" stroke-width="4" stroke-linejoin="round"/><path d="M-12-6q4-9 10-14" stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"/>'};
+const anyFace=k=>FACES[k]||'<circle r="26" cy="-3" fill="#7a5cd6"/><ellipse rx="42" ry="10" cy="-3" fill="none" stroke="#ffc83d" stroke-width="6" transform="rotate(-18)"/>';
 function askCode(msg=''){document.body.removeAttribute('data-u');app.innerHTML=`<div class="in" style="justify-content:center;padding:20px"><form class="card g" style="width:100%;max-width:400px;margin:auto;background:var(--card);color:var(--ink)"><h1>فاهم</h1><p>${cloud?'اكتب الكود لتفتح المنصة. ستحتاج إليه مرة واحدة على هذا الجهاز.':'الموقع لم يُربط بقاعدة البيانات بعد.'}</p>${cloud?'<input id="fc" dir="ltr" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="الكود" style="text-align:center;font-size:22px"><p id="fcE" role="alert" style="color:var(--no)"></p><button class="p">ادخل</button>':''}${code?'<button type="button" class="t" id="fcB">رجوع</button>':''}</form></div>`;if(!cloud)return;if(code)$('#fcB').onclick=login;$('#fcE').textContent=msg;$('form').onsubmit=e=>{e.preventDefault();useCode($('#fc').value)}}
 async function useCode(c){c=c.trim().toLowerCase().replace(/[^a-z0-9]/g,'');if(!c)return;const b=$('form button');if(b){b.disabled=true;b.textContent='لحظة…'}const old=LS.get('code')||'';code=c;const e=await Sync.pull();if(e)code=old;if(e==='CODE')return askCode('الكود غير صحيح. راجعه وحاول مرة أخرى.');if(e){return askCode('لا يوجد اتصال بالإنترنت. حاول مرة أخرى.')}LS.set('code',c);login()}
 function login(){app.dir='rtl';app.lang='ar';me=null;pinH='';sess=null;try{sessionStorage.removeItem('fahem')}catch{}document.body.removeAttribute('data-u');if(!code)return askCode();
@@ -152,7 +154,7 @@ function route(){if(!me)return login();const h=location.hash.slice(1)||'home';
  if(h!=='run'&&sess&&!sess.done&&sess.mode==='exam')LS.set('cur_'+me.id,pack());
  if(me.r==='p')return parent(h);
  if(h==='run')return sess?(sess.done?result():ask()):go('home');
- if(h.startsWith('s-'))return subject(h.slice(2));if(h.startsWith('l-'))return lesson(h.slice(2));home()}
+ if(h.startsWith('v-'))return story(h.slice(2));if(h.startsWith('s-'))return subject(h.slice(2));if(h.startsWith('l-'))return lesson(h.slice(2));home()}
 addEventListener('hashchange',route);
 
 /* ============ الطالب ============ */
@@ -162,6 +164,7 @@ function home(){const u=me.id,d=due(u),L=logs(u),days=new Set(L.map(x=>dk(x.u)))
  shell('فاهم',`<section class="hero"><div class="row sp"><h1>أهلًا يا ${esc(me.n)}</h1><div class="wk" aria-label="أيام المذاكرة آخر أسبوع">${wk}</div></div>
  ${hk?`<div><p class="m">سؤال اليوم</p><p dir="${dirOf(hk.hook)}" style="font:600 20px/1.5 'Baloo Bhaijaan 2',Tahoma">${rich(hk.hook)}</p></div><div class="row"><button class="p" data-go="l-${hk.id}">${TL(C.S.get(hk.s).lang).know}</button>${d.length?`<button id="rev" style="background:#fff;color:#1c1a2b">راجع أسئلة سابقة (${Math.min(d.length,10)})</button>`:''}</div>`:''}</section>
  ${cur?`<div class="card row sp" style="margin-top:14px"><span>لديك اختبار لم يكتمل: <bdi>${esc(cur.title)}</bdi></span><button class="y" id="res">أكمله</button></div>`:''}
+ ${(x=>x?`<div style="margin-top:14px">${x}</div>`:'')(taleCard())}
  <h2 class="un" style="margin-bottom:12px">موادي</h2><div class="g g2">${all.map(s=>{const q=lessons(s.id).flatMap(l=>qsOf(l.id)),m=mastery(u,q);return`<button class="sub" data-go="s-${esc(s.id)}"><span class="ic">${icon(s)}</span><span><h3>${esc(nm(s))}</h3><span class="m">الدروس: ${lessons(s.id).length} · الأسئلة: ${q.length} · أتقنتَ ${m}%</span><span class="bar" style="display:block;margin-top:6px"><i style="width:${m}%"></i></span></span></button>`}).join('')||'<p>لا توجد مواد لهذا الصف بعد. يستطيع ولي الأمر أن يضيفها.</p>'}</div>`);
  $('#rev')&&($('#rev').onclick=()=>start({mode:'practice',title:'مراجعة الأسئلة السابقة',qs:d.slice(0,10),fixed:1}));
  $('#res')&&($('#res').onclick=()=>{sess={...cur,qs:cur.ids.map(i=>C.Q.get(i)).filter(Boolean)};go('run')})}
@@ -178,6 +181,19 @@ function lesson(i){const l=C.L.get(i);if(!l)return go('home');const q=qsOf(i),m=
  <p class="m">${T.lv.slice(1).map((t,k)=>n[k].length?`${t} ${mastery(me.id,n[k])}%`:'').filter(Boolean).join(' · ')}</p>
  <div class="row"><button class="p" id="pr">${seen(me.id,q)?T.cont:T.begin}</button><button id="ex">${T.test}</button></div></section></div>`,'s-'+l.s,s.lang);
  $('#pr').onclick=()=>practice(l);$('#ex').onclick=()=>exam(lt(l),q,10,l.s);$('#spk')&&($('#spk').onclick=()=>speak(l.notes.join('. '),s.lang))}
+
+/* ============ مواقف وحكايات: اختيار بيكمّل الحكاية، من غير صح وغلط ولا درجات قدام الطالب ============ */
+const tales=g=>STORIES.filter(s=>s.g===(g<5?2:7)),shown=g=>tales(g).filter(s=>!DB.get('extra')['h:'+s.id]?.off);
+function nextTale(){const p=prog(me.id),L=shown(me.g),e=s=>p['v:'+s.id];if(L.some(s=>e(s)&&dk(e(s).u)===dk(now())))return;
+ return L.find(s=>!e(s))||L.filter(s=>e(s).u<now()-21*DAY).sort((a,b)=>e(a).u-e(b).u)[0]}
+const taleCard=()=>{const s=nextTale();return s?`<button class="sub tale" data-go="v-${s.id}">${s.art?`<span class="pic">${ART[s.art]}</span>`:'<span class="ic"><svg width="34" height="34" viewBox="0 0 34 34"><path d="M5 6h24q3 0 3 3v13q0 3-3 3H17l-8 6v-6H5q-3 0-3-3V9q0-3 3-3z" fill="#fff"/></svg></span>'}<span><span class="m">${s.g===2?'حكاية النهارده':'موقف النهارده'}</span><h3>${esc(s.t)}</h3></span></button>`:''};
+function story(i){const s=tales(me.g).find(x=>x.id===i);if(!s)return go('home');let first=true;const ord=shuf(s.o.map((_,k)=>k)),ps=x=>x.split('\n').filter(Boolean).map(y=>`<p>${rich(y)}</p>`).join('');
+ shell(s.t,`<div class="q tl">${s.art?ART[s.art]:''}<div class="g" id="tx">${ps(s.x)}</div><div id="nx" class="g"></div></div>`,'home');
+ const hear=t=>say?`<button class="t" data-h>اسمعها</button>`:'',wh=t=>$$('[data-h]',$('#nx')).forEach(b=>b.onclick=()=>speak(t,'ar'));
+ const open=()=>{$('#nx').innerHTML=`<div class="op">${ord.map(k=>`<button data-k="${k}">${esc(s.o[k][0])}</button>`).join('')}</div><div class="row">${hear()}</div>`;wh(s.x+' … '+ord.map(k=>s.o[k][0]).join(' … '));
+  $$('[data-k]').forEach(b=>b.onclick=()=>{const k=+b.dataset.k,o=s.o[k];if(first){first=false;const e=prog(me.id)['v:'+s.id];DB.put('p_'+me.id,'v:'+s.id,{c:k,s:o[2],n:(e?.n||0)+1})}
+   $('#nx').innerHTML=`<p class="pick">${esc(o[0])}</p><div>${ps(o[1])}</div>${o[2]===2?`<div class="hook" style="font-size:19px">${ps(s.e)}</div>`:''}<div class="row">${o[2]===2?`<button class="p" data-go="home">الرئيسية</button>`:`<button class="p" id="bk">نرجع للحظة دي ونغيّر الطريق</button>`}${hear()}</div>`;
+   wh(o[1]+(o[2]===2?' … '+s.e:''));wire($('#nx'));$('#bk')&&($('#bk').onclick=()=>{ord.splice(ord.indexOf(k),1);open()});$('#nx').scrollIntoView({block:'nearest'})})};open()}
 
 /* صوت */
 const say=self.speechSynthesis&&self.SpeechSynthesisUtterance;
@@ -238,11 +254,12 @@ function result(){const s=sess,lang=langOf(s)||'ar',T=TL(lang),p=Math.round(100*
  shell(T.res,`<div class="q"><section class="hero"><div class="sc"><b>${p}%</b><span>${T.of(s.sc,s.tot,s.mode==='exam')}</span></div><h2>${msg}</h2></section>
  ${weak.length?`<section class="card"><h3>${T.focus}</h3>${weak.map(([l,x])=>`<button class="ls" data-go="l-${esc(l)}"><span><b dir="auto">${esc(C.L.get(l).t)}</b><br><span class="m">${T.fx(x.ok,x.n)}</span></span></button>`).join('')}</section>`:''}
  <div class="row"><button class="p" data-go="${s.l?'l-'+s.l:s.s?'s-'+s.s:'home'}">${T.toL}</button><button data-go="home">${T.home}</button></div>
+ <div dir="rtl">${taleCard()}</div>
  ${s.mode==='exam'?`<section><h2>${T.fix}</h2>${s.res.map((r,i)=>{const d=ltr(r.q)?'ltr':'rtl';return`<div class="it" style="gap:10px"><div class="row"><b style="color:var(--${r.ok?'ok':'no'})">${i+1}. ${r.ok?T.R:T.W}</b></div>${qHead(r.q).replace('class="qt"','class="qt" style="font-size:17px"')}<div class="fb ${r.ok?'ok':'no'}">${r.ok?'':`<p>${T.yours}: <bdi dir="${d}">${esc(r.a==null||r.a===''?T.none:r.q.k==='t'?tf(r.q)[r.a?0:1]:Array.isArray(r.a)?r.a.join(' '):r.a)}</bdi></p>`}<p>${T.cor}: <bdi dir="${d}"><b>${rich(ansTxt(r.q))}</b></bdi></p>${r.q.e?`<p dir="${dirOf(r.q.e)}"><b>${T.why}</b> ${rich(r.q.e)}</p>`:''}</div></div>`}).join('')}</section>`:''}</div>`,0,lang)}
 
 /* ============ ولي الأمر ============ */
-const TABS={home:'المتابعة',lib:'المواد',add:'إضافة',set:'الإعدادات'};
-function parent(h){const t=TABS[h]?h:'home';shell('فاهم',`<nav class="tabs">${Object.entries(TABS).map(([k,v])=>`<button data-go="${k}" class="${k===t?'on':''}">${v}</button>`).join('')}</nav><div id="pg"></div>`);({home:track,lib:library,add:adder,set:settings})[t]($('#pg'))}
+const TABS={home:'المتابعة',mean:'المعاني',lib:'المواد',add:'إضافة',set:'الإعدادات'};
+function parent(h){const t=TABS[h]?h:'home';shell('فاهم',`<nav class="tabs">${Object.entries(TABS).map(([k,v])=>`<button data-go="${k}" class="${k===t?'on':''}">${v}</button>`).join('')}</nav><div id="pg"></div>`);({home:track,mean:meanings,lib:library,add:adder,set:settings})[t]($('#pg'))}
 const kids=()=>Object.entries(DB.get('users')).filter(([,v])=>v.r==='s'&&!v.del);
 function track(el){el.innerHTML=`<div class="g" style="gap:34px">${kids().map(([k,v])=>{const L=logs(k),wkL=L.filter(x=>x.u>now()-7*DAY),mins=Math.round(wkL.reduce((a,x)=>a+x.sec,0)/60),p=prog(k),S=subs(v.g);
  const hard=Object.entries(p).filter(([i,e])=>i.startsWith('q:')&&e.w>0&&e.b<2&&C.Q.has(i.slice(2))).sort((a,b)=>b[1].w-a[1].w).slice(0,5).map(([i,e])=>[C.Q.get(i.slice(2)),e]);
@@ -252,6 +269,16 @@ function track(el){el.innerHTML=`<div class="g" style="gap:34px">${kids().map(([
  ${weak.length?`<div class="card"><h3>دروس محتاجة قعدة معاه</h3>${weak.map(([l,m])=>`<p style="margin-top:6px"><bdi>${esc(l.t)}</bdi> <span class="m">${esc(l.ta)}</span></p>`).join('')}</div>`:''}
  ${hard.length?`<div class="card"><h3>أسئلة بيغلط فيها</h3>${hard.map(([q,e])=>`<div class="it"><p dir="auto">${rich(q.q)}</p><p class="m">الصح: ${ansB(q)} · مرات الغلط: ${e.w}</p>${q.e?`<p class="m">${rich(q.e)}</p>`:''}</div>`).join('')}</div>`:''}
  ${L.length?`<details><summary>آخر النتايج</summary>${L.slice(0,20).map(x=>`<div class="it row sp"><span>${esc(x.t)} <span class="m">${x.m==='exam'?'اختبار':'تدريب'} · ${new Date(x.u).toLocaleDateString('ar-EG',{day:'numeric',month:'long'})}</span></span><b>${esc(x.sc)}/${esc(x.tot)}</b></div>`).join('')}</details>`:''}</section>`}).join('')}<p class="m">${esc(Sync.st)}</p></div>`}
+
+/* المعاني: اختياراته في الحكايات + اللي شافه الأب والأم بنفسهم */
+function meanings(el){const X=DB.get('extra');el.innerHTML=`<div class="g" style="gap:34px"><p>كل يوم بيظهر للولد حكاية واحدة. اختياره بيكمّلها ومابيشوفش درجات. الاختيار بيقول هو فاهم إيه، واللي بتشوفه في البيت هو التقييم الحقيقي.</p>${kids().map(([k,v])=>{const p=prog(k),T=tales(+v.g),ms=[...new Set(T.map(s=>s.m))];
+ return`<section class="g"><div class="hero"><div class="row sp"><h1>${esc(v.n)}</h1><span>شاف ${T.filter(s=>p['v:'+s.id]).length} من ${T.length}</span></div></div>${ms.map(m=>{const S=T.filter(s=>s.m===m),d=S.map(s=>p['v:'+s.id]).filter(Boolean),a=d.reduce((t,x)=>t+x.s,0)/d.length,b=p['b:'+m];
+  return`<div class="card g"><div class="row sp"><h3>${MEAN[m]}</h3><span class="m">${!d.length?'لسه ماشافش حكايتها':a>=1.5?'اختياره قريب من المعنى':a>=.75?'في النص، كلمة منك تفرق':'محتاجة قعدة كلام هادية'}</span></div>
+  <div class="row" role="group" aria-label="اللي شفته في البيت"><span class="m">شفتها في البيت:</span>${['لسه','أحيانًا','كتير'].map((t,r)=>`<button data-b="${esc(k)}|${m}|${r}" aria-pressed="${b?.r===r}" class="${b?.r===r?'p':''}">${t}</button>`).join('')}</div>
+  ${S.map(s=>{const e=p['v:'+s.id],off=X['h:'+s.id]?.off;return`<details><summary><span>${esc(s.t)}${off?' <span class="m">(مخفية)</span>':''}</span></summary><div class="g" style="padding-bottom:10px">${s.art?`<div style="max-width:260px">${ART[s.art]}</div>`:''}<p style="white-space:pre-line">${rich(s.x)}</p>${s.o.map((o,i)=>`<div class="it"><b>${esc(o[0])}${e?.c===i?' <span class="m">(اختياره)</span>':''}</b><span class="m">${esc(o[1])}</span></div>`).join('')}<p style="white-space:pre-line">${rich(s.e)} <span class="m">(${esc(s.r)})</span></p><p><b>افتح كلام معاه:</b> ${esc(s.k)}</p><p class="m">المرجع في المعنى: ${esc(BK[s.b])}. الحكاية نفسها مؤلفة للمنصة.</p><div class="row"><button data-hd="${s.id}">${off?'رجّع الحكاية':'اخفي الحكاية'}</button></div></div></details>`}).join('')}</div>`}).join('')}</section>`}).join('')}</div>`;
+ const re=()=>{const o=$$('details[open]',el).map(d=>$$('details',el).indexOf(d)),y=scrollY;meanings(el);o.forEach(i=>$$('details',el)[i].open=true);scrollTo(0,y)};
+ $$('[data-b]',el).forEach(b=>b.onclick=()=>{const[k,m,r]=b.dataset.b.split('|');DB.put('p_'+k,'b:'+m,{r:+r});re()});
+ $$('[data-hd]',el).forEach(b=>b.onclick=()=>{const i='h:'+b.dataset.hd;DB.put('extra',i,{off:DB.get('extra')[i]?.off?0:1});re()})}
 
 let libF={s:'',t:'',fix:0};
 function library(el){const S=[...C.S.values()].sort((a,b)=>a.g-b.g);libF.s||=S[0]?.id;
