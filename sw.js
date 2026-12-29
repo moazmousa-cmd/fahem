@@ -1,5 +1,5 @@
 // يفتح أحدث نسخة، ولو مفيش إنترنت يفتح آخر نسخة محفوظة
-const C = 'fahem-7', F = ['./', 'config.js', 'manifest.webmanifest', 'icon.png'];
+const C = 'fahem-8', F = ['./', 'config.js', 'manifest.webmanifest', 'icon.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(F)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
